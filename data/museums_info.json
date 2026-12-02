@@ -99,8 +99,8 @@
    }
   },
   "refresh_group": "A",
-  "last_refreshed_extras": "2026-11-11",
-  "next_due": "2026-11-25",
+  "last_refreshed_extras": "2026-12-02",
+  "next_due": "2026-12-16",
   "_meta": {
    "sources": [
     {
@@ -113,13 +113,16 @@
     },
     {
      "fact": "hours",
-     "url": "https://www.rijksmuseum.nl/en/visit/practical-info/opening-hours-and-prices",
-     "checked": "2026-11-11"
+     "url": "https://www.rijksmuseum.nl/nl/bezoek/praktische-info/prijzen-en-openingstijden",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.rijksmuseum.nl/en/visit/practical-info/opening-hours-and-prices"
+     ]
     },
     {
      "fact": "pricing",
      "url": "https://www.rijksmuseum.nl/nl/bezoek/praktische-info/prijzen-en-openingstijden",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "cards",
@@ -128,21 +131,29 @@
     {
      "fact": "transit",
      "url": "https://www.rijksmuseum.nl/nl/bezoek/praktische-info/adres-en-route",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "parking",
-     "url": "https://www.rijksmuseum.nl/en/visit/practical-info/address-and-directions",
-     "checked": "2026-11-11"
+     "url": "https://www.rijksmuseum.nl/nl/bezoek/praktische-info/adres-en-route",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.rijksmuseum.nl/en/visit/practical-info/address-and-directions"
+     ]
     },
     {
      "fact": "access",
      "url": "https://www.rijksmuseum.nl/nl/bezoek/toegankelijk",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "coordinates",
      "url": "https://www.rijksmuseum.nl/en/visit/practical-info/address-and-directions"
+    },
+    {
+     "fact": "offers",
+     "url": "https://www.rijksmuseum.nl/nl/bezoek/praktische-info/prijzen-en-openingstijden",
+     "checked": "2026-12-02"
     }
    ],
    "notes": [
@@ -152,9 +163,10 @@
     "Pricing page announces a future increase: adults € 26,50 from 2027 (NL and EN pages).",
     "EN pricing page quotes CJP/EYCA half price as €11,25 while the NL page says € 12,50 (50% of € 25); site is internally inconsistent, stored text ('50% korting') left as is.",
     "Hours page unchanged: daily 9–17 including all public holidays; shop/café 9–18 (no ticket needed after 17:00); gardens 9–18, summer only.",
-    "Accessibility page unchanged: wheelchair/scooter accessible, lifts on all floors, assistance dogs, changing place with hoist, guided tours € 30 instead of € 125."
+    "Accessibility page unchanged: wheelchair/scooter accessible, lifts on all floors, assistance dogs, changing place with hoist, guided tours € 30 instead of € 125.",
+    "Prijzen NL-pagina: CJP/EYCA 50% korting (€ 12,50; vanaf 2027 € 13,25); EN-pagina noemt € 11,25 - daarom geen bedrag in de prijstekst."
    ],
-   "verified": "2026-11-11"
+   "verified": "2026-12-02"
   }
  },
  "van-gogh-museum": {
@@ -236,8 +248,8 @@
   ],
   "_visitor": {
    "hours": {
-    "nl": "Dagelijks open vanaf 9.00 uur; sluitingstijd verschilt per periode (volledige dagkalender op de site).\nNovember: 1 nov 9.00–18.00; 2 t/m 30 nov 9.00–17.00, vrijdag tot 21.00 (behalve 27 nov; 'Vincent on Friday').\nDecember: 1 t/m 18 dec 9.00–17.00, vrijdag tot 21.00.\nFeestdagen: 24, 25, 26 en 31 december 9.00–17.00; 19–23 en 27–30 december tot 18.00.",
-    "en": "Open daily from 9:00; closing time varies by period (full day-by-day schedule on the site).\nNovember: 1 Nov 9:00–18:00; 2–30 Nov 9:00–17:00, Fridays until 21:00 (except 27 Nov; 'Vincent on Friday').\nDecember: 1–18 Dec 9:00–17:00, Fridays until 21:00.\nHolidays: 24, 25, 26 and 31 December 9:00–17:00; 19–23 and 27–30 December until 18:00."
+    "nl": "Dagelijks open vanaf 9.00 uur; sluitingstijd verschilt per periode (volledige dagkalender op de site).\nDecember: 1 t/m 18 dec 9.00–17.00, vrijdag tot 21.00; 19 t/m 23 dec 9.00–18.00; 24, 25 en 26 dec 9.00–17.00; 27 t/m 30 dec 9.00–18.00; 31 dec 9.00–17.00.\nJanuari 2027: 1 jan 11.00–18.00; 2 t/m 10 jan 9.00–18.00, vrijdag tot 21.00; 11 t/m 31 jan 9.00–17.00, vrijdag tot 21.00.",
+    "en": "Open daily from 9:00; closing time varies by period (full day-by-day schedule on the site).\nDecember: 1–18 Dec 9:00–17:00, Fridays until 21:00; 19–23 Dec 9:00–18:00; 24, 25 and 26 Dec 9:00–17:00; 27–30 Dec 9:00–18:00; 31 Dec 9:00–17:00.\nJanuary 2027: 1 Jan 11:00–18:00; 2–10 Jan 9:00–18:00, Fridays until 21:00; 11–31 Jan 9:00–17:00, Fridays until 21:00."
    },
    "transit": {
     "nl": "Dichtstbijzijnde haltes: Museumplein (tram 2, 5 of 24; bus 357 of 397) of Concertgebouw (tram 5, 12 of 24; bus 347 of 357).\nVanaf Amsterdam Centraal: tram 2, 5 of 24 (halte Museumplein); tram 12 (halte Concertgebouw).\nVanaf Leidseplein: tram 19, overstappen op tram 2, 5 of 12 en uitstappen bij halte Museumplein.\nReis plannen via 9292 (website/app of +31 900 9292).",
@@ -257,8 +269,8 @@
    }
   },
   "refresh_group": "A",
-  "last_refreshed_extras": "2026-11-11",
-  "next_due": "2026-11-25",
+  "last_refreshed_extras": "2026-12-02",
+  "next_due": "2026-12-16",
   "_meta": {
    "sources": [
     {
@@ -271,38 +283,56 @@
     },
     {
      "fact": "hours",
-     "url": "https://www.vangoghmuseum.nl/en/visit/address-and-opening-hours",
-     "checked": "2026-11-11"
+     "url": "https://www.vangoghmuseum.nl/nl/bezoek/adres-en-openingstijden",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.vangoghmuseum.nl/en/visit/address-and-opening-hours"
+     ]
     },
     {
      "fact": "transit",
-     "url": "https://www.vangoghmuseum.nl/en/visit/address-and-opening-hours",
-     "checked": "2026-11-11"
+     "url": "https://www.vangoghmuseum.nl/nl/bezoek/adres-en-openingstijden",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.vangoghmuseum.nl/en/visit/address-and-opening-hours"
+     ]
     },
     {
      "fact": "parking",
-     "url": "https://www.vangoghmuseum.nl/en/visit/address-and-opening-hours",
-     "checked": "2026-11-11"
+     "url": "https://www.vangoghmuseum.nl/nl/bezoek/adres-en-openingstijden",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.vangoghmuseum.nl/en/visit/address-and-opening-hours"
+     ]
     },
     {
      "fact": "access",
-     "url": "https://www.vangoghmuseum.nl/en/visit/accessibility/overview-accessibility-provisions",
-     "checked": "2026-11-11"
+     "url": "https://www.vangoghmuseum.nl/nl/bezoek/toegankelijkheid",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.vangoghmuseum.nl/en/visit/accessibility/overview-accessibility-provisions"
+     ]
     },
     {
      "fact": "access - begeleider en hulpmiddelen",
-     "url": "https://www.vangoghmuseum.nl/nl/bezoek/adres-en-openingstijden",
-     "checked": "2026-11-11"
+     "url": "https://www.vangoghmuseum.nl/nl/bezoek/toegankelijkheid",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.vangoghmuseum.nl/nl/bezoek/adres-en-openingstijden"
+     ]
     },
     {
      "fact": "pricing",
-     "url": "https://www.vangoghmuseum.nl/en/visit/tickets-and-ticket-prices",
-     "checked": "2026-11-11"
+     "url": "https://www.vangoghmuseum.nl/nl/bezoek/tickets-en-toegangsprijzen",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.vangoghmuseum.nl/en/visit/tickets-and-ticket-prices"
+     ]
     },
     {
      "fact": "pricing - CJP",
      "url": "https://www.vangoghmuseum.nl/nl/bezoek/tickets-en-toegangsprijzen",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "cards",
@@ -312,6 +342,11 @@
     {
      "fact": "coordinates",
      "url": "https://www.openstreetmap.org/node/9036429955"
+    },
+    {
+     "fact": "offers",
+     "url": "https://www.vangoghmuseum.nl/nl/bezoek/tickets-en-toegangsprijzen",
+     "checked": "2026-12-02"
     }
    ],
    "notes": [
@@ -323,9 +358,11 @@
     "Pricing gains the announced increase: adults € 26 from 1 January 2027 (Euro 25 today).",
     "Student rate € 16 is explicitly time-limited: valid until 31 December 2026 for EU/EEA institutions, so it needs a decision before 2027.",
     "Access unchanged (free companion, loan wheelchairs/mobility aids, assistance dogs, Sunflower keycord, lifts, wheelchair-friendly restroom, audio description).",
-    "Transit unchanged; note the NL page lists bus 357/397 at Concertgebouw while the EN page says 347/357 - stored text follows the EN list."
+    "Transit unchanged; note the NL page lists bus 357/397 at Concertgebouw while the EN page says 347/357 - stored text follows the EN list.",
+    "November-uurrooster (incl. 'Vincent on Friday'-uitzondering 27 nov) van de site verdwenen; decemberrooster en januari 2027 staan er nu.",
+    "Prijzen: € 25, vanaf 1 januari 2027 € 26; studenten € 16 alleen t/m 31 december 2026 (EU/EER); CJP € 11 staat in de prijslijst, niet als los aanbod."
    ],
-   "verified": "2026-11-11"
+   "verified": "2026-12-02"
   }
  },
  "stedelijk-museum": {
@@ -623,8 +660,8 @@
    }
   },
   "refresh_group": "A",
-  "last_refreshed_extras": "2026-11-11",
-  "next_due": "2026-11-25",
+  "last_refreshed_extras": "2026-12-02",
+  "next_due": "2026-12-16",
   "_meta": {
    "sources": [
     {
@@ -639,37 +676,43 @@
     {
      "fact": "hours",
      "url": "https://www.hartmuseum.nl/plan-je-bezoek/",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "transit",
-     "url": "https://www.hartmuseum.nl/en/plan-your-visit/",
-     "checked": "2026-11-11"
+     "url": "https://www.hartmuseum.nl/plan-je-bezoek/",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.hartmuseum.nl/en/plan-your-visit/"
+     ]
     },
     {
      "fact": "parking",
      "url": "https://www.hartmuseum.nl/en/plan-your-visit/",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "parking - toegankelijk",
      "url": "https://www.hartmuseum.nl/en/home/accessibility/",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "access",
      "url": "https://www.hartmuseum.nl/en/home/accessibility/",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "pricing",
      "url": "https://www.hartmuseum.nl/plan-je-bezoek/",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "pricing - toeslag",
-     "url": "https://www.hartmuseum.nl/toeslag/",
-     "checked": "2026-11-11"
+     "url": "https://www.hartmuseum.nl/plan-je-bezoek/",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.hartmuseum.nl/toeslag/"
+     ]
     },
     {
      "fact": "cards",
@@ -683,7 +726,7 @@
     {
      "fact": "offers",
      "url": "https://www.hartmuseum.nl/toeslag/",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     }
    ],
    "notes": [
@@ -692,9 +735,10 @@
     "Let op: de Chez Matisse-bedragen op de planpagina's (bv. € 29,50 voor volwassenen) sluiten niet naadloos aan op het huidige basistarief (€ 12,50) plus toeslag van € 7 — controleer de actuele prijs bij het boeken.",
     "Prijzentabel toont alleen bedragen inclusief de toeslag Chez Matisse (€ 7; CJP/Student € 3,50, https://www.hartmuseum.nl/toeslag/); de basisprijs zonder toeslag wordt niet meer gepubliceerd, de oude basisprijzen (€ 12,50 / € 7,50) zijn daarmee vervallen.",
     "Doorlopende actie: met de VriendenLoterij VIP-KAART mag één introducé gratis mee.",
-    "Tarief geldt t/m 14 februari 2027 (einde Chez Matisse); daarna vervalt de toeslag en moeten de basisprijzen opnieuw worden vastgesteld."
+    "Tarief geldt t/m 14 februari 2027 (einde Chez Matisse); daarna vervalt de toeslag en moeten de basisprijzen opnieuw worden vastgesteld.",
+    "Chez Matisse loopt 3 oktober 2026 t/m 14 februari 2027; toeslag € 7 (CJP/Student € 3,50) geldt zolang de tentoonstelling duurt."
    ],
-   "verified": "2026-11-11",
+   "verified": "2026-12-02",
    "generatedNameVariant": "H'ART Museum (ex-Hermitage Amsterdam)"
   }
  },
@@ -1135,12 +1179,12 @@
   ],
   "_visitor": {
    "hours": {
-    "nl": "Depot: dinsdag t/m zondag 11.00–17.00 uur.\nOpen op feestdagen (2026): Goede Vrijdag 3 april, Pasen 5 en 6 april, Bevrijdingsdag 5 mei, Hemelvaartsdag 14 mei, Pinksteren 24 en 25 mei; donderdag 24 december tot 16.00 uur; Tweede Kerstdag 26 december; oudejaarsdag 31 december tot 16.00 uur; maandagen in de kerstvakantie.\nGesloten: Koningsdag (maandag 27 april), Eerste Kerstdag (vrijdag 25 december) en Nieuwjaarsdag (vrijdag 1 januari 2027).\nDak van het Depot: 11.00–17.00 uur met geldig entreeticket, als de weersomstandigheden het toelaten.",
-    "en": "Depot: Tuesday to Sunday 11.00–17.00.\nOpen on public holidays (2026): Good Friday 3 April, Easter 5 and 6 April, Liberation Day 5 May, Ascension Day 14 May, Whitsun 24 and 25 May; Thursday 24 December until 16.00; Boxing Day 26 December; New Year's Eve 31 December until 16.00; Mondays during the Christmas holidays.\nClosed: King's Day (Monday 27 April), Christmas Day (Friday 25 December) and New Year's Day (Friday 1 January 2027).\nDepot rooftop: 11.00–17.00 with a valid entry ticket, weather permitting."
+    "nl": "Depot: dinsdag t/m zondag 11.00–17.00 uur; maandag gesloten.\nExtra open in de kerstvakantie 2026: maandag 21 en maandag 28 december, 11.00–17.00 uur.\nKerstavond (donderdag 24 december 2026) en oudejaarsdag (donderdag 31 december 2026): 11.00–16.00 uur.\nGesloten: Eerste Kerstdag (vrijdag 25 december 2026), Nieuwjaarsdag (1 januari 2027) en Koningsdag (dinsdag 27 april 2027).\nGeopend op feestdagen (2027), steeds 11.00–17.00 uur: Goede Vrijdag (vrijdag 26 maart), Eerste en Tweede Paasdag (zondag 28 en maandag 29 maart), Bevrijdingsdag (woensdag 5 mei), Hemelvaartsdag (donderdag 6 mei), Eerste en Tweede Pinksterdag (zondag 16 en maandag 17 mei) en Tweede Kerstdag (zondag 26 december).\nDak van het Depot: dinsdag t/m zondag vanaf 17.15 uur, met geldig entreeticket en als de weersomstandigheden het toelaten (€ 2,50; kinderen t/m 12 jaar gratis).",
+    "en": "Depot: Tuesday to Sunday 11.00–17.00; closed on Mondays.\nExtra opening during the Christmas holidays 2026: Monday 21 and Monday 28 December, 11.00–17.00.\nChristmas Eve (Thursday 24 December 2026) and New Year's Eve (Thursday 31 December 2026): 11.00–16.00.\nClosed: Christmas Day (Friday 25 December 2026), New Year's Day (1 January 2027) and King's Day (Tuesday 27 April 2027).\nOpen on public holidays (2027), always 11.00–17.00: Good Friday (Friday 26 March), Easter Sunday and Monday (28 and 29 March), Liberation Day (Wednesday 5 May), Ascension Day (Thursday 6 May), Whit Sunday and Monday (16 and 17 May) and Boxing Day (Sunday 26 December).\nDepot rooftop: Tuesday to Sunday from 17.15, with a valid entry ticket and weather permitting (€ 2.50; children up to 12 free)."
    },
    "transit": {
-    "nl": "Metro A, B of C, halte Eendrachtsplein (ca. 350 m lopen); tram, halte Museumpark (ca. 290 m lopen). Plan je route via 0900-9292 of de routeplanner op de site.",
-    "en": "Metro lines A, B or C, stop Eendrachtsplein (approx. 350 m walk); tram, stop Museumpark (approx. 290 m walk). Plan your route via 0900-9292 or the planner on the website."
+    "nl": "Metro A, B of C, halte Eendrachtsplein (ca. 350 m lopen); tram 14, halte Mathenesserlaan; tram 28, halte Museumpark (ca. 290 m lopen).\nVanaf Rotterdam Centraal Station is het ongeveer 17 minuten lopen.\nPlan je route via 0900-9292 of de routeplanner op de site.",
+    "en": "Metro lines A, B or C, stop Eendrachtsplein (approx. 350 m walk); tram 14, stop Mathenesserlaan; tram 28, stop Museumpark (approx. 290 m walk).\nRotterdam Centraal station is about a 17-minute walk away.\nPlan your route via 0900-9292 or the planner on the website."
    },
    "parking": {
     "nl": "Parkeergarage Museumpark ligt onder het Depot (entree via Museumpark 32, 3015 CX Rotterdam); door werkzaamheden is parkeren daar beperkt mogelijk. Bussen kunnen parkeren op het Willemsplein. Het Depot is alleen bereikbaar via de Wytemaweg.",
@@ -1156,8 +1200,8 @@
    }
   },
   "refresh_group": "A",
-  "last_refreshed_extras": "2026-11-11",
-  "next_due": "2026-11-25",
+  "last_refreshed_extras": "2026-12-02",
+  "next_due": "2026-12-16",
   "_meta": {
    "sources": [
     {
@@ -1178,37 +1222,59 @@
     },
     {
      "fact": "hours",
-     "url": "https://www.boijmans.nl/openingstijden",
-     "checked": "2026-11-11"
+     "url": "https://www.boijmans.nl/nl/bezoek/openingstijden-en-tickets",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.boijmans.nl/openingstijden"
+     ]
     },
     {
      "fact": "transit",
-     "url": "https://www.boijmans.nl/Praktische%20informatie",
-     "checked": "2026-09-13"
+     "url": "https://www.boijmans.nl/nl/bezoek/bereikbaarheid",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.boijmans.nl/Praktische%20informatie"
+     ]
     },
     {
      "fact": "transit",
-     "url": "https://www.boijmans.nl/en/accessibility"
+     "url": "https://www.boijmans.nl/nl/bezoek/bereikbaarheid",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.boijmans.nl/en/accessibility"
+     ]
     },
     {
      "fact": "parking",
-     "url": "https://www.boijmans.nl/Praktische%20informatie",
-     "checked": "2026-11-11"
+     "url": "https://www.boijmans.nl/nl/bezoek/bereikbaarheid",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.boijmans.nl/Praktische%20informatie"
+     ]
     },
     {
      "fact": "parking",
-     "url": "https://www.boijmans.nl/toegankelijkheid",
-     "checked": "2026-11-11"
+     "url": "https://www.boijmans.nl/nl/bezoek/bereikbaarheid",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.boijmans.nl/toegankelijkheid"
+     ]
     },
     {
      "fact": "access",
-     "url": "https://www.boijmans.nl/toegankelijkheid",
-     "checked": "2026-11-11"
+     "url": "https://www.boijmans.nl/nl/bezoek/toegankelijkheid",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.boijmans.nl/toegankelijkheid"
+     ]
     },
     {
      "fact": "access",
-     "url": "https://www.boijmans.nl/en/accessibility",
-     "checked": "2026-11-11"
+     "url": "https://www.boijmans.nl/nl/bezoek/toegankelijkheid",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.boijmans.nl/en/accessibility"
+     ]
     },
     {
      "fact": "cards",
@@ -1221,18 +1287,27 @@
     },
     {
      "fact": "pricing",
-     "url": "https://www.boijmans.nl/Entreeprijzen",
-     "checked": "2026-11-11"
+     "url": "https://www.boijmans.nl/nl/bezoek/openingstijden-en-tickets",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.boijmans.nl/Entreeprijzen"
+     ]
     },
     {
      "fact": "pricing",
-     "url": "https://www.boijmans.nl/en/Entry%20prices",
-     "checked": "2026-11-11"
+     "url": "https://www.boijmans.nl/nl/bezoek/openingstijden-en-tickets",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.boijmans.nl/en/Entry%20prices"
+     ]
     },
     {
      "fact": "pricing",
-     "url": "https://www.boijmans.nl/Praktische%20informatie",
-     "checked": "2026-11-11"
+     "url": "https://www.boijmans.nl/nl/bezoek/openingstijden-en-tickets",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.boijmans.nl/Praktische%20informatie"
+     ]
     },
     {
      "fact": "coordinates",
@@ -1241,8 +1316,11 @@
     },
     {
      "fact": "offers",
-     "url": "https://www.boijmans.nl/Entreeprijzen",
-     "checked": "2026-11-11"
+     "url": "https://www.boijmans.nl/nl/bezoek/openingstijden-en-tickets",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.boijmans.nl/Entreeprijzen"
+     ]
     }
    ],
    "notes": [
@@ -1254,9 +1332,11 @@
     "Tegenspraak op eigen site: Praktische informatie zegt nog 'Met een Museumkaart bezoek je het Depot gratis', de entreeprijzenpagina noemt € 2,50 — prijzenpagina gevolgd.",
     "Tarieven gelden t/m 29 maart 2027 (einde Marisol); daarna basisprijzen opnieuw controleren.",
     "Geen EN-openingstijdenpagina (404); EN-wijziging is gespiegeld op de NL-pagina.",
-    "Rembrandtkaart, Rotterdampas en ICOM blijven gratis en zijn uitgezonderd van de toeslag."
+    "Rembrandtkaart, Rotterdampas en ICOM blijven gratis en zijn uitgezonderd van de toeslag.",
+    "Basistarieven zijn € 20 (volwassenen) en € 10,50 (studenten/CJP); de vermelde € 22,50/€ 13,00 zijn inclusief de Marisol-toeslag van € 2,50 (9 oktober 2026 t/m 29 maart 2027).",
+    "Dak van het Depot is 's winters alleen vanaf 17.15 uur open (€ 2,50, kinderen t/m 12 jaar gratis)."
    ],
-   "verified": "2026-11-11",
+   "verified": "2026-12-02",
    "generatedNameVariant": "Museum Boijmans Van Beuningen (Depot)"
   }
  },
@@ -2052,8 +2132,8 @@
   ],
   "_visitor": {
    "hours": {
-    "nl": "Dinsdag t/m zondag: 10.00 - 17.00 uur\nMaandag: gesloten\nFeestdagen: 24 dec (Kerstavond) 10.00 - 16.00; 25 dec (Eerste Kerstdag) gesloten; 26 dec (Tweede Kerstdag) 10.00 - 17.00; 31 dec (Oudjaarsdag) 10.00 - 16.00; 1 jan 2027 (Nieuwjaarsdag) gesloten; 28 & 29 mrt (Pasen), 27 apr (Koningsdag), 5 mei (Bevrijdingsdag), 6 mei (Hemelvaartsdag), 16 & 17 mei (Pinksteren): 10.00 - 17.00 uur",
-    "en": "Tuesday to Sunday: 10.00 - 17.00\nMonday: closed\nPublic holidays: 24 Dec (Christmas Eve) 10.00 - 16.00; 25 Dec (Christmas Day) closed; 26 Dec (Boxing Day) 10.00 - 17.00; 31 Dec (New Year's Eve) 10.00 - 16.00; 1 Jan 2027 (New Year's Day) closed; 28 & 29 Mar (Easter), 27 Apr (King's Day), 5 May (Liberation Day), 6 May (Ascension Day), 16 & 17 May (Whitsun): 10.00 - 17.00"
+    "nl": "Dinsdag t/m zondag: 10.00 - 17.00 uur\nMaandag: gesloten\nExtra open: 21 en 28 dec (kerstvakantie) 10.00 - 17.00 uur\nFeestdagen: 24 dec (Kerstavond) 10.00 - 16.00; 25 dec (Eerste Kerstdag) gesloten; 26 dec (Tweede Kerstdag) 10.00 - 17.00; 31 dec (Oudjaarsdag) 10.00 - 16.00; 1 jan 2027 (Nieuwjaarsdag) gesloten; 28 & 29 mrt (Pasen), 27 apr (Koningsdag), 5 mei (Bevrijdingsdag), 6 mei (Hemelvaartsdag), 16 & 17 mei (Pinksteren): 10.00 - 17.00 uur",
+    "en": "Tuesday to Sunday: 10.00 - 17.00\nMonday: closed\nExtra opening days: 21 and 28 Dec (Christmas holidays) 10.00 - 17.00\nPublic holidays: 24 Dec (Christmas Eve) 10.00 - 16.00; 25 Dec (Christmas Day) closed; 26 Dec (Boxing Day) 10.00 - 17.00; 31 Dec (New Year's Eve) 10.00 - 16.00; 1 Jan 2027 (New Year's Day) closed; 28 & 29 Mar (Easter), 27 Apr (King's Day), 5 May (Liberation Day), 6 May (Ascension Day), 16 & 17 May (Whitsun): 10.00 - 17.00"
    },
    "transit": {
     "nl": "Tram 17 en bus 24 (HTM) vanaf Den Haag Centraal.\nTramhalte op ca. 50 m van de hoofdingang; bushalte van bus 24 op ca. 130 m.\nTram 17 en bus 24 zijn rolstoeltoegankelijk; scootmobiels en elektrische rolstoelen kunnen niet mee in de HTM-bussen.",
@@ -2068,13 +2148,13 @@
     "en": "The museum aims to welcome everyone, but the Berlage building does not have good disabled access throughout.\nWheelchairs, rollators and the Rollz Motion can be borrowed at the information desk; advance reservation advised via 070 - 338 12 19.\nAssistants accompanying visitors receive a free ticket.\nTwo adapted toilets (ground floor and level -1); all floors accessible by lift (central lift 107 x 155 cm).\nSome galleries have heavy doors and raised thresholds (up to 4 cm); staff are happy to help. Assistance dogs are welcome.\nMobile induction loops are available in the auditorium; generally quieter times are 15.00 - 17.00."
    },
    "pricing": {
-    "nl": "Voltarief: € 22,00\nJeugd t/m 18 jaar: gratis\nJongeren 19 t/m 25 jaar: € 12,00\nStudent: € 12,00\nCJP: € 9,00\nMuseumkaart: gratis\nCombiticket Fotomuseum Den Haag/KM21: € 32,00\nCombiticket Escher in het Paleis (alleen aan de kassa): € 30,00\nRotterdampas, Rembrandtkaart, ICOM, VriendenLoterij VIP-kaart, Ooievaarspas, Museumvrienden, Donateurs, MBC en AICA Press Card: gratis\nMuseumkaart te koop: € 75,00 (vanaf 19 jaar) / € 39,00 (t/m 18 jaar)",
-    "en": "Standard rate: € 22.00\nYouth up to 18: free\nYoung adults 19-25: € 12.00\nStudent: € 12.00\nCJP: € 9.00\nMuseumkaart: free\nCombiticket Fotomuseum Den Haag/KM21: € 32.00\nCombiticket Escher in Het Paleis (ticket desk only): € 30.00\nRotterdampas, Rembrandt card, ICOM, VriendenLoterij VIP card, Ooievaarspas, museum friends, donors, MBC and AICA Press Card: free\nMuseumkaart for sale: € 75.00 (from age 19) / € 39.00 (up to 18)"
+    "nl": "Voltarief: € 22,00 (vanaf 2027: € 22,50)\nJeugd t/m 18 jaar: gratis\nJongeren 19 t/m 25 jaar: € 12,00\nStudent: € 12,00\nCJP: € 9,00 (vanaf 2027: € 12,00)\nMuseumkaart: gratis\nCombiticket Fotomuseum Den Haag/KM21: € 32,00 (vanaf 2027: € 32,50)\nCombiticket Escher in het Paleis (alleen aan de kassa): € 30,00 (vanaf 2027: € 30,50)\nRotterdampas, Rembrandtkaart, ICOM, VriendenLoterij VIP-kaart, Ooievaarspas, Museumvrienden, Donateurs, MBC en AICA Press Card: gratis\nMuseumkaart te koop: € 75,00 (vanaf 19 jaar) / € 39,00 (t/m 18 jaar)",
+    "en": "Standard rate: € 22.00 (from 2027: € 22.50)\nYouth up to 18: free\nYoung adults 19-25: € 12.00\nStudent: € 12.00\nCJP: € 9.00 (from 2027: € 12.00)\nMuseumkaart: free\nCombiticket Fotomuseum Den Haag/KM21: € 32.00 (from 2027: € 32.50)\nCombiticket Escher in Het Paleis (ticket desk only): € 30.00 (from 2027: € 30.50)\nRotterdampas, Rembrandt card, ICOM, VriendenLoterij VIP card, Ooievaarspas, museum friends, donors, MBC and AICA Press Card: free\nMuseumkaart for sale: € 75.00 (from age 19) / € 39.00 (up to 18)"
    }
   },
   "refresh_group": "A",
-  "last_refreshed_extras": "2026-11-11",
-  "next_due": "2026-11-25",
+  "last_refreshed_extras": "2026-12-02",
+  "next_due": "2026-12-16",
   "_meta": {
    "sources": [
     {
@@ -2093,22 +2173,25 @@
     {
      "fact": "hours",
      "url": "https://www.kunstmuseum.nl/nl/bezoek",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "transit",
-     "url": "https://www.kunstmuseum.nl/nl/bezoek/toegankelijkheid",
-     "checked": "2026-11-11"
+     "url": "https://www.kunstmuseum.nl/nl/bezoek",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.kunstmuseum.nl/nl/bezoek/toegankelijkheid"
+     ]
     },
     {
      "fact": "parking",
      "url": "https://www.kunstmuseum.nl/nl/bezoek",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "access",
      "url": "https://www.kunstmuseum.nl/nl/bezoek/toegankelijkheid",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "cards",
@@ -2118,7 +2201,7 @@
     {
      "fact": "pricing",
      "url": "https://www.kunstmuseum.nl/nl/bezoek",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "coordinates",
@@ -2127,7 +2210,7 @@
     {
      "fact": "offers",
      "url": "https://www.kunstmuseum.nl/nl/bezoek",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     }
    ],
    "notes": [
@@ -2139,9 +2222,11 @@
     "Prijzen onveranderd in 2026; site publiceert al 2027-tarieven (vanaf 1 jan 2027: voltarief € 22,50, CJP € 12,00, combi Fotomuseum € 32,50).",
     "Parkeertarief nog steeds inconsistent op de eigen site: NL-pagina € 2,75 per uur, EN-pagina € 2,50; beide vandaag gecontroleerd, waarde ongewijzigd.",
     "EN-feestdagentabel noemt minder dagen dan de NL-tabel (o.a. 1 januari en 28 maart ontbreken); EN-tekst volgt de NL-lijst.",
-    "OV-details (tram 17 ca. 50 m, bus 24 ca. 130 m, geen scootmobiel/elektrische rolstoel in de HTM-bus) staan nog op de toegankelijkheidspagina, niet meer in de bereikbaarheidstekst van /nl/bezoek."
+    "OV-details (tram 17 ca. 50 m, bus 24 ca. 130 m, geen scootmobiel/elektrische rolstoel in de HTM-bus) staan nog op de toegankelijkheidspagina, niet meer in de bereikbaarheidstekst van /nl/bezoek.",
+    "Kunstmuseum is extra open op maandag 21 en 28 december (kerstvakantie), 10.00 - 17.00 uur.",
+    "Parkeertarief wijkt af per taalversie: NL-pagina € 2,75 per uur, EN-pagina € 2,50 per uur; beide in de tekst vermeld."
    ],
-   "verified": "2026-11-11"
+   "verified": "2026-12-02"
   }
  },
  "fotomuseum-den-haag": {
@@ -2245,8 +2330,8 @@
   ],
   "_visitor": {
    "hours": {
-    "nl": "Fotomuseum Den Haag/KM21: dinsdag t/m zondag 11.00 - 17.00 uur\nMaandag: gesloten\nFeestdagen: 25 dec en 1 jan gesloten; 24 & 31 dec 11.00 - 16.00; 26 dec en overige feestdagen 11.00 - 17.00 (o.a. 28 & 29 mrt 2027, 27 apr, 5 mei, 6 mei, 16 & 17 mei 2027)\nRestaurant Gember: dinsdag t/m zondag 10.00 - 18.00 uur",
-    "en": "Fotomuseum Den Haag/KM21: Tuesday to Sunday 11.00 - 17.00\nMonday: closed\nPublic holidays: closed 25 Dec and 1 Jan; 24 & 31 Dec 11.00 - 16.00; 26 Dec and other public holidays 11.00 - 17.00 (incl. 28 & 29 Mar 2027, 27 Apr, 5 May, 6 May, 16 & 17 May 2027)\nRestaurant Gember: Tuesday to Sunday 10.00 - 18.00"
+    "nl": "Fotomuseum Den Haag/KM21: dinsdag t/m zondag 11.00 - 17.00 uur\nMaandag: gesloten, behalve maandag 21 en 28 december 2026 (kerstvakantie, extra geopend 11.00 - 17.00 uur)\nFeestdagen: 25 dec en 1 jan gesloten; 24 & 31 dec 11.00 - 16.00; 26 dec en overige feestdagen 11.00 - 17.00 (o.a. 28 & 29 mrt 2027, 27 apr, 5 mei, 6 mei, 16 & 17 mei 2027)\nRestaurant Gember: dinsdag t/m zondag 10.00 - 18.00 uur",
+    "en": "Fotomuseum Den Haag/KM21: Tuesday to Sunday 11.00 - 17.00\nMonday: closed, except Monday 21 and 28 December 2026 (Christmas holidays, extra opening 11.00 - 17.00)\nPublic holidays: closed 25 Dec and 1 Jan; 24 & 31 Dec 11.00 - 16.00; 26 Dec and other public holidays 11.00 - 17.00 (incl. 28 & 29 Mar 2027, 27 Apr, 5 May, 6 May, 16 & 17 May 2027)\nRestaurant Gember: Tuesday to Sunday 10.00 - 18.00"
    },
    "transit": {
     "nl": "Bus 24 en tram 17 vanaf Den Haag Centraal rijden rechtstreeks naar het museum; vanaf Station Hollands Spoor ook tram 17.\nTramhalte ca. 50 m van de hoofdingang; bushalte ca. 215 m.\nTram 17 en bus 24 zijn rolstoeltoegankelijk; scootmobiels en elektrische rolstoelen kunnen niet mee in de HTM-bussen.",
@@ -2257,8 +2342,8 @@
     "en": "You can park your car around the museum; paid parking applies from 1 pm.\nThe neighbouring Kunstmuseum has two disabled parking spaces (free with a disabled parking card), approx. 100 m from the Fotomuseum entrance; if occupied, only street parking remains.\nThere are no indoor car parks with adapted spaces nearby."
    },
    "access": {
-    "nl": "Het museum meldt dat het gebouw helaas niet overal goed toegankelijk is voor bezoekers met een beperking.\nEntree via een hellingbaan (geen rustplekken, 5,2% - 8,7%); hulp: bel 070 - 338 12 197. Buitendeur 87 cm, binnendeur 78 cm (kan worden verbreed).\nAangepast toilet op niveau -1 (via lift); centrale lift naar alle niveaus, extra lift achterin de zalen.\nBeperkte zitgelegenheid; geen museumstoeltjes. Vragen: info@fotomuseumdenhaag.nl.",
-    "en": "The museum notes it does not have good disabled access throughout the building.\nEntrance via a ramp (no resting places, gradient 5.2% - 8.7%); call 070 - 338 12 197 for assistance. Outer door 87 cm, inner door 78 cm (can be opened wider).\nAdapted toilet on level -1 (via lift); central lift to all levels, plus a lift at the back of the galleries.\nLimited seating; no portable chairs. Questions: info@fotomuseumdenhaag.nl."
+    "nl": "Het museum meldt dat het gebouw helaas niet overal goed toegankelijk is voor bezoekers met een beperking.\nEntree via een hellingbaan (geen rustplekken, 5,2% - 8,7%); hulp: bel 070 - 338 12 197. Buitendeur 87 cm, binnendeur 78 cm (kan worden verbreed).\nAangepast toilet op niveau -1 (via lift); centrale lift naar alle niveaus, extra lift achterin de zalen.\nBeperkte zitgelegenheid; geen museumstoeltjes. Vragen: info@fmdh.nl.",
+    "en": "The museum notes it does not have good disabled access throughout the building.\nEntrance via a ramp (no resting places, gradient 5.2% - 8.7%); call 070 - 338 12 197 for assistance. Outer door 87 cm, inner door 78 cm (can be opened wider).\nAdapted toilet on level -1 (via lift); central lift to all levels, plus a lift at the back of the galleries.\nLimited seating; no portable chairs. Questions: info@fmdh.nl."
    },
    "pricing": {
     "nl": "Voltarief: € 16,00\nJongeren 19 t/m 25 jaar: € 7,00\nCJP/Student: € 7,00\nCombikaart Fotomuseum/KM21 en Kunstmuseum: € 32,00 (2026), € 32,50 (vanaf 2027)\nJeugd t/m 18 jaar: gratis\nOoievaarspas: gratis | Rotterdampas: gratis | Museumvrienden: gratis\nMuseumkaart en Rembrandtkaart: gratis | ICOM/AICA: gratis | VriendenLoterij VIP-KAART: gratis\nLet op: tijdens Eva Besnyö - De bevrijde camera (5 sep 2026 - 31 jan 2027) geldt een toeslag: € 2,50 (voltarief, combikaart, museumkaart, Rotterdampas) en € 1,50 (19-25 jaar, CJP/student).",
@@ -2266,8 +2351,8 @@
    }
   },
   "refresh_group": "A",
-  "last_refreshed_extras": "2026-11-11",
-  "next_due": "2026-11-25",
+  "last_refreshed_extras": "2026-12-02",
+  "next_due": "2026-12-16",
   "_meta": {
    "sources": [
     {
@@ -2286,32 +2371,32 @@
     {
      "fact": "hours",
      "url": "https://www.fotomuseumdenhaag.nl/nl/plan-je-bezoek",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "transit",
      "url": "https://www.fotomuseumdenhaag.nl/nl/toegankelijkheid",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "parking",
      "url": "https://www.fotomuseumdenhaag.nl/nl/plan-je-bezoek",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "access",
      "url": "https://www.fotomuseumdenhaag.nl/nl/toegankelijkheid",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "cards",
      "url": "https://www.fotomuseumdenhaag.nl/nl/plan-je-bezoek",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "pricing",
      "url": "https://www.fotomuseumdenhaag.nl/nl/plan-je-bezoek",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "coordinates",
@@ -2329,9 +2414,13 @@
     "Toeslag Eva Besnyö - De bevrijde camera (5 sep 2026 - 31 jan 2027): € 2,50 voltarief/combikaart/Museumkaart/Rembrandtkaart/Rotterdampas, € 1,50 jongeren 19-25 en CJP/student — ongewijzigd.",
     "Toegankelijkheid ongewijzigd (hellingbaan 5,2-8,7% met hulp via 070 - 338 12 197, deuren 87/78 cm, aangepast toilet niveau -1, centrale lift + lift achterin de zalen, geen museumstoeltjes, geen taxistandplaats).",
     "Bereikbaarheid/parkeren ongewijzigd (bus 24 en tram 17 vanaf CS, tramhalte 50 m, bushalte 215 m, betaald parkeren vanaf 13.00, twee gehandicaptenplaatsen bij het Kunstmuseum).",
-    "De oude melding over de Hubertustunnel (heropening eind juli 2026) is verstreken en niet overgenomen."
+    "De oude melding over de Hubertustunnel (heropening eind juli 2026) is verstreken en niet overgenomen.",
+    "Maandag gesloten behalve 21 en 28 december 2026 (kerstvakantie), aldus de eigen openingspagina.",
+    "Toeslag Eva Besnyö (5 sep 2026 - 31 jan 2027): € 2,50 voltarief/combikaart/Museumkaart/Rotterdampas, € 1,50 jongeren 19-25 en CJP/student; VriendenLoterij VIP en ICOM/AICA zonder toeslag.",
+    "Contactadres op de toegankelijkheidspagina is info@fmdh.nl (footer vermeldt info@fotomuseumdenhaag.nl).",
+    "Engelse pagina noemt de Hubertustunnel-sluiting en NAVO-topdrukte nog als actueel; die zijn datumgebonden en niet overgenomen."
    ],
-   "verified": "2026-11-11"
+   "verified": "2026-12-02"
   }
  },
  "voorlinden": {
@@ -2592,13 +2681,13 @@
     "en": "Singer Laren is fully wheelchair accessible, including the garden.\nWheelchairs and rollators available on reservation (wheelchair via beveiliging@singerlaren.nl).\nOne free companion for visitors unable to move through the museum independently; assistance dogs welcome.\nDisabled parking spaces close to the entrance; wheelchair-accessible toilet opposite the cloakroom (key at the desk).\nLarge-print books available at the information desk; audiotours via the Bloomberg Connects app (with transcript, Knisper audio for the hard of hearing).\nLow-stimulus openings per exhibition (limited visitor numbers, reduced stimuli); quieter moments on weekdays after 3 pm.\nAccessibility questions: svalkenier@singerlaren.nl."
    },
    "pricing": {
-    "nl": "Volwassenen: € 19,50\nGroepen vanaf 15 personen: € 17,50 (per groep 1 gratis ticket voor begeleider/chauffeur)\nCJP, jongeren 13 t/m 18 jaar: € 9,50\nKinderen t/m 12 jaar: gratis\nMuseumkaart: gratis | VriendenLoterij VIP-KAART: gratis | Singer Supporters: gratis\nICOM, Vereniging Rembrandt: gratis | iAmsterdam kaart: gratis | AICA Nederland: gratis\nBeeldentuin: gratis toegankelijk\nStarttijd verplicht voor museumbezoek; betaling alleen cashloos (geen contant geld)",
-    "en": "Adults: € 19.50\nGroups (>15 adults): € 17.50 (1 free ticket per group for assistant/driver)\nCJP, youth 13-18 years: € 9.50\nChildren up to 12: free\nMuseumkaart: free | VriendenLoterij VIP card: free | Singer Supporters: free\nICOM, Rembrandt Society: free | iAmsterdam Card: free | AICA Netherlands: free\nSculpture garden: free\nStart time required for museum visits; cashless payments only"
+    "nl": "Volwassenen: € 19,50\nGroepen 15 t/m 20 personen: € 17,50 (per groep 1 gratis ticket voor begeleider/chauffeur, alleen zonder gids)\nCJP, jongeren 13 t/m 18 jaar: € 9,50\nKinderen t/m 12 jaar: gratis\nMuseumkaart: gratis | VriendenLoterij VIP-KAART: gratis | Singer Supporters: gratis\nICOM, Vereniging Rembrandt: gratis | iAmsterdam kaart: gratis | AICA Nederland: gratis\nBeeldentuin: gratis toegankelijk\nStarttijd verplicht voor museumbezoek; betaling alleen cashloos (geen contant geld)",
+    "en": "Adults: € 19.50\nGroups of 15 to 20 people: € 17.50 (1 free ticket per group for assistant/driver, groups without a guide only)\nCJP, youth 13-18 years: € 9.50\nChildren up to 12: free\nMuseumkaart: free | VriendenLoterij VIP card: free | Singer Supporters: free\nICOM, Rembrandt Society: free | iAmsterdam Card: free | AICA Netherlands: free\nSculpture garden: free\nStart time required for museum visits; cashless payments only"
    }
   },
   "refresh_group": "A",
-  "last_refreshed_extras": "2026-11-11",
-  "next_due": "2026-11-25",
+  "last_refreshed_extras": "2026-12-02",
+  "next_due": "2026-12-16",
   "_meta": {
    "sources": [
     {
@@ -2617,32 +2706,32 @@
     {
      "fact": "hours",
      "url": "https://www.singerlaren.nl/nl/openingstijden-en-entreeprijzen-ntvf",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "transit",
      "url": "https://www.singerlaren.nl/nl/pQo3BCw/met-openbaar-vervoer",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "parking",
      "url": "https://www.singerlaren.nl/nl/pQPNWcb/met-eigen-vervoer",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "access",
      "url": "https://www.singerlaren.nl/nl/toegankelijkheid-hctz",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "cards",
      "url": "https://www.singerlaren.nl/nl/openingstijden-en-entreeprijzen-ntvf",
-     "checked": "2026-09-13"
+     "checked": "2026-12-02"
     },
     {
      "fact": "pricing",
      "url": "https://www.singerlaren.nl/nl/openingstijden-en-entreeprijzen-ntvf",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "coordinates",
@@ -2659,9 +2748,13 @@
     "Holidays confirmed: open except New Year's Day, King's Day and Christmas Day; Easter/Pentecost Monday may be open.",
     "Pricing unchanged: adults € 19,50, groups from 15 € 17,50, CJP/13–18 € 9,50, children up to 12 and all listed cards free; start time required; cashless only.",
     "The English hours page says the garden/café/shop are open 'Monday to Sunday' while the Dutch page and both footers say Tue–Sun; treated as an EN typo, stored Tue–Sun kept.",
-    "Transit and parking pages unchanged (bus 109/108, R-net 321; free car park Hein Keverweg in the blue zone, five disabled spaces)."
+    "Transit and parking pages unchanged (bus 109/108, R-net 321; free car park Hein Keverweg in the blue zone, five disabled spaces).",
+    "Groepstarief geldt voor groepen van 15 tot 20 personen, niet onbeperkt vanaf 15; gratis begeleider/chauffeur alleen bij groepen zonder gids.",
+    "Starttijd reserveren is verplicht voor iedere bezoeker, ook met Museumkaart, CJP, ICOM, Rembrandtpas of iAmsterdam kaart; fysieke kaart meenemen.",
+    "Transdev-actie (gratis Gooi en Vechtstreek Dagkaart met code Singer25) is een tijdelijke promotie en niet in de gegevens opgenomen.",
+    "De oude bron-URL's /nl/pQo3BCw/met-openbaar-vervoer en /nl/pQPNWcb/met-eigen-vervoer redirecten naar /nl/met-openbaar-vervoer-b59t en /nl/met-eigen-vervoer-tr1j."
    ],
-   "verified": "2026-11-11"
+   "verified": "2026-12-02"
   }
  },
  "teylers-museum": {
@@ -2753,8 +2846,8 @@
    }
   },
   "refresh_group": "A",
-  "last_refreshed_extras": "2026-11-11",
-  "next_due": "2026-11-25",
+  "last_refreshed_extras": "2026-12-02",
+  "next_due": "2026-12-16",
   "_meta": {
    "sources": [
     {
@@ -2772,37 +2865,43 @@
     {
      "fact": "hours",
      "url": "https://teylersmuseum.nl/nl/plan-je-bezoek",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "hours_holidays",
-     "url": "https://teylersmuseum.nl/en/plan-your-visit/public-holidays-and-opening-hours-2026",
-     "checked": "2026-11-11"
+     "url": "https://teylersmuseum.nl/nl/plan-je-bezoek",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://teylersmuseum.nl/en/plan-your-visit/public-holidays-and-opening-hours-2026"
+     ]
     },
     {
      "fact": "transit",
      "url": "https://teylersmuseum.nl/nl/plan-je-bezoek",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "parking",
      "url": "https://teylersmuseum.nl/nl/plan-je-bezoek",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "access",
-     "url": "https://teylersmuseum.nl/en/plan-your-visit/accessibility",
-     "checked": "2026-11-11"
+     "url": "https://teylersmuseum.nl/nl/plan-je-bezoek/toegankelijkheid",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://teylersmuseum.nl/en/plan-your-visit/accessibility"
+     ]
     },
     {
      "fact": "cards",
      "url": "https://teylersmuseum.nl/nl/plan-je-bezoek",
-     "checked": "2026-09-13"
+     "checked": "2026-12-02"
     },
     {
      "fact": "pricing",
      "url": "https://teylersmuseum.nl/nl/plan-je-bezoek",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "coordinates",
@@ -2819,9 +2918,14 @@
     "Hours otherwise confirmed: Tue–Sun 10.00–17.00, Monday closed with extra Monday openings in school holidays; 5, 24 and 31 Dec 10.00–16.00.",
     "Pricing unchanged (€ 18,50 adults, € 2,50 children 6–17, € 9,25 18–24 incl. CJP, groups from 10 € 16,50, all listed cards free).",
     "Transit/parking unchanged: ~13 min walk from Haarlem station, bus 3 to Turfmarkt plus ~6 min walk; garages De Appelaar 170 m, De Kamp 500 m, Raaks 900 m.",
-    "The holiday page still carries a 2026 header; the Monday list and deviating times will need replacing for 2027."
+    "The holiday page still carries a 2026 header; the Monday list and deviating times will need replacing for 2027.",
+    "Bereikbaarheid en parkeren staan nu op /nl/plan-je-bezoek/toegankelijkheid; de oude bron-URL /nl/plan-je-bezoek bevat die tekst niet meer.",
+    "Wandelroute vanaf treinstation Haarlem ca. 13 minuten, met stap-voor-stap route via Jansweg, Jansstraat, Korte Jansstraat en Bakenessergracht — bevestigd.",
+    "Feestdagen 2026: 1 jan, 27 apr en 25 dec gesloten; 5 dec, 24 dec en 31 dec 10.00-16.00; 26 dec 10.00-17.00; extra maandagopenstellingen in vakanties.",
+    "Prijzen 2026 bevestigd: € 18,50 volwassenen, € 2,50 kinderen 6-17, € 9,25 jongeren 18-24 incl. CJP, € 16,50 groepen vanaf 10, begeleider gratis.",
+    "Scootmobielen zijn ook in opklapbare uitvoering niet toegestaan; elektrische rolstoelen wel."
    ],
-   "verified": "2026-11-11"
+   "verified": "2026-12-02"
   }
  },
  "centraal-museum": {
@@ -3500,8 +3604,8 @@
     "en": "Bus from the railway stations of Apeldoorn, Ede-Wageningen or Arnhem to Otterlo; there you transfer to the bus for the museum (this bus stops at the park entrance; show or buy your park ticket there).\nFrom Ede-Wageningen: bus 108 (towards Apeldoorn) → Otterlo, Rotonde stop, then bus 106 (towards De Hoge Veluwe National Park) → Kröller-Müller Museum stop.\nFrom Arnhem Centraal: bus 105 (towards Barneveld) → Otterlo, Rotonde stop, then bus 106 → Kröller-Müller Museum stop.\nFrom Apeldoorn: bus 108 (towards Ede-Wageningen) → Otterlo, Rotonde stop, then bus 106 → Kröller-Müller Museum stop."
    },
    "parking": {
-    "nl": "Parkeer bij één van de drie ingangen van het park (Otterlo 2,5 km; Hoenderloo 4 km; Schaarsbergen 10 km tot het museum) of bij het parkpaviljoen bij het Museonder. Daarna verder met een witte fiets (gratis, alle witte fietsen hebben een kinderzitje) of te voet.\nReistijden (auto/fiets/lopend): Otterlo 5/10/40 min.; Hoenderloo 10/25/90 min.; Schaarsbergen 15/40/ruim 150 min.; Museonder 3/5/15 min.\nLet op: ingang Schaarsbergen is van 16 november tot en met 10 januari gesloten voor autoverkeer (wandelaars en fietsers kunnen de ingang wel blijven gebruiken); de ingangen Otterlo en Hoenderloo zijn wel open voor auto's.",
-    "en": "Park at one of the three park entrances (Otterlo 2.5 km; Hoenderloo 4 km; Schaarsbergen 10 km to the museum) or at the park pavilion near the Museonder. Continue by white bike (free, all white bikes have a child seat) or on foot.\nTravel times (car/bike/on foot): Otterlo 5/10/40 min; Hoenderloo 10/25/90 min; Schaarsbergen 15/40/over 150 min; Museonder 3/5/15 min.\nPlease note: the Schaarsbergen entrance is closed to motor vehicles from 16 November until 10 January (pedestrians and cyclists can still use it); the Otterlo and Hoenderloo entrances remain open to motor traffic."
+    "nl": "Parkeer bij één van de drie ingangen van het park (Otterlo 2,5 km; Hoenderloo 4 km; Schaarsbergen 10 km tot het museum) of bij het parkpaviljoen bij het Museonder. Daarna verder met een witte fiets (gratis, alle witte fietsen hebben een kinderzitje) of te voet.\nReistijden (auto/fiets/lopend): Otterlo 5/10/40 min.; Hoenderloo 10/25/90 min.; Schaarsbergen 15/40/ruim 150 min.; Museonder 3/5/15 min.\nLet op: ingang Schaarsbergen is van 16 november tot en met 10 januari gesloten voor autoverkeer (wandelaars en fietsers kunnen de ingang wel blijven gebruiken); van 19 december tot en met 10 januari mogen auto's er wel uitrijden, maar niet inrijden; de ingangen Otterlo en Hoenderloo zijn wel open voor auto's.",
+    "en": "Park at one of the three park entrances (Otterlo 2.5 km; Hoenderloo 4 km; Schaarsbergen 10 km to the museum) or at the park pavilion near the Museonder. Continue by white bike (free, all white bikes have a child seat) or on foot.\nTravel times (car/bike/on foot): Otterlo 5/10/40 min; Hoenderloo 10/25/90 min; Schaarsbergen 15/40/over 150 min; Museonder 3/5/15 min.\nPlease note: the Schaarsbergen entrance is closed to motor vehicles from 16 November until 10 January (pedestrians and cyclists can still use it); from 19 December to 10 January cars may leave the park through this entrance but may not enter through it; the Otterlo and Hoenderloo entrances remain open to motor traffic."
    },
    "access": {
     "nl": "Goed toegankelijk met rolstoel, scootmobiel of loopfiets.\nGratis rolstoelen, rollators, krukjes en kinderbuggy's te leen bij de garderobe.\nBeeldentuin: paden vooraan geasfalteerd, achterin deels verhard/onverhard (aangegeven op de plattegrond); in de zomer mag je met een rolstoel het grasveld op; segway toegestaan, overige gemotoriseerde (e-)hulpmiddelen niet.\nHulphond mag mee in het museum, de beeldentuin en het park.\nZes rolstoelparkeerplaatsen op 175 m van de ingang; met GPK gratis toegang voor één begeleider in het museum (begeleider betaalt de normale parktoegang).",
@@ -3513,8 +3617,8 @@
    }
   },
   "refresh_group": "A",
-  "last_refreshed_extras": "2026-11-11",
-  "next_due": "2026-11-25",
+  "last_refreshed_extras": "2026-12-02",
+  "next_due": "2026-12-16",
   "_meta": {
    "sources": [
     {
@@ -3536,58 +3640,91 @@
     },
     {
      "fact": "hours",
-     "url": "https://krollermuller.nl/nl/bezoek/openingstijden",
-     "checked": "2026-11-11"
+     "url": "https://www.krollermuller.nl/nl/bezoek/openingstijden",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://krollermuller.nl/nl/bezoek/openingstijden"
+     ]
     },
     {
      "fact": "hours",
-     "url": "https://krollermuller.nl/en/visit/opening-hours",
-     "checked": "2026-11-11"
+     "url": "https://www.krollermuller.nl/nl/bezoek/openingstijden",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://krollermuller.nl/en/visit/opening-hours"
+     ]
     },
     {
      "fact": "transit",
-     "url": "https://krollermuller.nl/nl/bezoek/met-het-openbaar-vervoer-naar-het-museum",
-     "checked": "2026-11-11"
+     "url": "https://www.krollermuller.nl/nl/bezoek/met-het-openbaar-vervoer-naar-het-museum",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://krollermuller.nl/nl/bezoek/met-het-openbaar-vervoer-naar-het-museum"
+     ]
     },
     {
      "fact": "transit",
-     "url": "https://krollermuller.nl/en/getting-here-by-public-transport",
-     "checked": "2026-11-11"
+     "url": "https://www.krollermuller.nl/nl/bezoek/met-het-openbaar-vervoer-naar-het-museum",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://krollermuller.nl/en/getting-here-by-public-transport"
+     ]
     },
     {
      "fact": "parking",
-     "url": "https://krollermuller.nl/nl/bezoek/adres-route-en-parkeren",
-     "checked": "2026-11-11"
+     "url": "https://www.krollermuller.nl/nl/bezoek/adres-route-en-parkeren",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://krollermuller.nl/nl/bezoek/adres-route-en-parkeren"
+     ]
     },
     {
      "fact": "parking",
-     "url": "https://krollermuller.nl/en/visit/address-route-and-parking",
-     "checked": "2026-11-11"
+     "url": "https://www.krollermuller.nl/nl/bezoek/adres-route-en-parkeren",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://krollermuller.nl/en/visit/address-route-and-parking"
+     ]
     },
     {
      "fact": "access",
-     "url": "https://krollermuller.nl/nl/bezoek/toegankelijkheid",
-     "checked": "2026-11-11"
+     "url": "https://www.krollermuller.nl/nl/bezoek/toegankelijkheid",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://krollermuller.nl/nl/bezoek/toegankelijkheid"
+     ]
     },
     {
      "fact": "access",
-     "url": "https://krollermuller.nl/en/visit/accessibility",
-     "checked": "2026-11-11"
+     "url": "https://www.krollermuller.nl/nl/bezoek/toegankelijkheid",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://krollermuller.nl/en/visit/accessibility"
+     ]
     },
     {
      "fact": "cards",
-     "url": "https://krollermuller.nl/nl/bezoek/tickets-en-prijzen",
-     "checked": "2026-09-13"
+     "url": "https://www.krollermuller.nl/nl/bezoek/tickets-en-prijzen",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://krollermuller.nl/nl/bezoek/tickets-en-prijzen"
+     ]
     },
     {
      "fact": "pricing",
-     "url": "https://krollermuller.nl/nl/bezoek/tickets-en-prijzen",
-     "checked": "2026-11-11"
+     "url": "https://www.krollermuller.nl/nl/bezoek/tickets-en-prijzen",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://krollermuller.nl/nl/bezoek/tickets-en-prijzen"
+     ]
     },
     {
      "fact": "pricing",
-     "url": "https://krollermuller.nl/en/visit/tickets-and-prices",
-     "checked": "2026-11-11"
+     "url": "https://www.krollermuller.nl/nl/bezoek/tickets-en-prijzen",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://krollermuller.nl/en/visit/tickets-and-prices"
+     ]
     },
     {
      "fact": "coordinates",
@@ -3608,9 +3745,13 @@
     "NL-OV-pagina noemt geen directe zomerbus 106 meer; de EN-OV-pagina vermeldt die nog (za/zo 28 juni t/m 27 sept). Bij volgende refresh opnieuw controleren.",
     "Entreeprijzen 2026 onveranderd; museum publiceert al tarieven 2027 (vanaf 1 jan 2027: volwassene € 28,25, Museumkaart € 14,35).",
     "Toegankelijkheidspagina noemt nu ook twee aangepaste toiletten (museum en beeldentuin, in winter gesloten); niet in access overgenomen.",
-    "Sluiting ingang Schaarsbergen voor auto's (16 nov t/m 10 jan) is in parking opgenomen; na 10 januari weer verwijderen."
+    "Sluiting ingang Schaarsbergen voor auto's (16 nov t/m 10 jan) is in parking opgenomen; na 10 januari weer verwijderen.",
+    "Prijzen 2027 staan al op de site: volwassene € 28,25; jeugd 13-18 € 21,30; kind 6-12 € 7,20; Museumkaart/VIP/begeleider € 14,35; auto in het park € 10,15; parkeren bij de ingang € 5,10 (2026: € 9,80 / € 4,90).",
+    "De tentoonstelling Van Gogh, al onze schilderijen vraagt een extra ticket met starttijd, maar dat is gratis bovenop het dagkaartje.",
+    "Kerstvakantie: maandag 21 en 28 december 2026 extra open 10.00-17.00 uur, bevestigd op de openingstijdenpagina.",
+    "krollermuller.nl stuurt per 308 door naar www.krollermuller.nl; bron-URL's staan hieronder in de canonieke www-vorm."
    ],
-   "verified": "2026-11-11"
+   "verified": "2026-12-02"
   }
  },
  "museum-kranenburgh": {
@@ -3702,8 +3843,8 @@
    }
   },
   "refresh_group": "A",
-  "last_refreshed_extras": "2026-11-11",
-  "next_due": "2026-11-25",
+  "last_refreshed_extras": "2026-12-02",
+  "next_due": "2026-12-16",
   "_meta": {
    "sources": [
     {
@@ -3722,57 +3863,72 @@
     {
      "fact": "hours",
      "url": "https://kranenburgh.nl/bezoek/praktische-informatie/",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "hours",
-     "url": "https://kranenburgh.nl/en/visit/",
-     "checked": "2026-11-11"
+     "url": "https://kranenburgh.nl/bezoek/praktische-informatie/",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://kranenburgh.nl/en/visit/"
+     ]
     },
     {
      "fact": "transit",
      "url": "https://kranenburgh.nl/bezoek/",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "transit",
-     "url": "https://kranenburgh.nl/en/visit/",
-     "checked": "2026-11-11"
+     "url": "https://kranenburgh.nl/bezoek/",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://kranenburgh.nl/en/visit/"
+     ]
     },
     {
      "fact": "parking",
      "url": "https://kranenburgh.nl/bezoek/",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "parking",
      "url": "https://kranenburgh.nl/en/visit/",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "access",
-     "url": "https://kranenburgh.nl/toegankelijkheid/",
-     "checked": "2026-11-11"
+     "url": "https://kranenburgh.nl/bezoek/praktische-informatie/toegankelijkheid/",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://kranenburgh.nl/toegankelijkheid/"
+     ]
     },
     {
      "fact": "access",
-     "url": "https://kranenburgh.nl/en/accessibility/",
-     "checked": "2026-11-11"
+     "url": "https://kranenburgh.nl/bezoek/praktische-informatie/toegankelijkheid/",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://kranenburgh.nl/en/accessibility/"
+     ]
     },
     {
      "fact": "cards",
      "url": "https://kranenburgh.nl/bezoek/praktische-informatie/",
-     "checked": "2026-09-13"
+     "checked": "2026-12-02"
     },
     {
      "fact": "pricing",
      "url": "https://kranenburgh.nl/bezoek/praktische-informatie/",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "pricing",
-     "url": "https://kranenburgh.nl/en/visit/",
-     "checked": "2026-11-11"
+     "url": "https://kranenburgh.nl/bezoek/praktische-informatie/",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://kranenburgh.nl/en/visit/"
+     ]
     },
     {
      "fact": "coordinates",
@@ -3792,9 +3948,15 @@
     "Entreeprijzen verhoogd: volwassene € 16,50 → € 17,50, studenten/CJP € 6,50 → € 7,50; combiticket € 21,00 ongewijzigd.",
     "Combiticket staat niet meer op de Kranenburgh-prijslijst maar wel op de Het Sterkenhuis-pagina (https://kranenburgh.nl/museum-het-sterkenhuis/); daarom gehandhaafd.",
     "sterkenhuis.nl bestaat niet meer (NXDOMAIN); Het Sterkenhuis valt nu onder kranenburgh.nl.",
-    "Openingstijden, toegankelijkheid, OV en parkeren vandaag identiek aan de opgeslagen tekst (inclusief 'Gesloten'-lijst en extra Paas-/Pinksteropening)."
+    "Openingstijden, toegankelijkheid, OV en parkeren vandaag identiek aan de opgeslagen tekst (inclusief 'Gesloten'-lijst en extra Paas-/Pinksteropening).",
+    "Het museum draait alleen op kranenburgh.nl; museumkranenburgh.nl serveert een Combell-placeholder ('Please stand by while configuration is in progress') met self-signed certificaat en heeft geen inhoud.",
+    "Toegankelijkheidspagina is verhuisd: /toegankelijkheid/ geeft 301 naar /bezoek/praktische-informatie/toegankelijkheid/ (EN: /en/visit/practical-information/accessibility/).",
+    "Feestdagenlijst op de site is nog de 2026-editie (Pasen, Bevrijdingsdag, Pinksteren en Kunst10daagse zijn verstreken); zodra 2027 verschijnt moet die lijst vervangen worden.",
+    "Combinatieticket met Museum Het Sterkenhuis € 21,00 bevestigd op /museum-het-sterkenhuis/ (Sterkenhuis los € 5,50).",
+    "Praktische-informatie noemt als uitwijkparkeren ook de parkeerplaats achter Albert Heijn (Binnenhof), naast Parkeergarage Centrum Bergen (Plein 4); de Engelse pagina vermeldt alleen de garage.",
+    "VriendenLoterij VIP-KAART staat nog steeds niet op de site; de gratis lijst is Museumkaart, ICOM, Vrienden Kranenburgh en Rembrandtpas."
    ],
-   "verified": "2026-11-11"
+   "verified": "2026-12-02"
   }
  },
  "drents-museum": {
@@ -3886,8 +4048,8 @@
    }
   },
   "refresh_group": "A",
-  "last_refreshed_extras": "2026-11-11",
-  "next_due": "2026-11-25",
+  "last_refreshed_extras": "2026-12-02",
+  "next_due": "2026-12-16",
   "_meta": {
    "sources": [
     {
@@ -3906,62 +4068,80 @@
     {
      "fact": "hours",
      "url": "https://drentsmuseum.nl/plan-je-bezoek/openingstijden",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "hours",
-     "url": "https://drentsmuseum.nl/en/plan-your-visit/openingstijden",
-     "checked": "2026-11-11"
+     "url": "https://drentsmuseum.nl/plan-je-bezoek/openingstijden",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://drentsmuseum.nl/en/plan-your-visit/openingstijden"
+     ]
     },
     {
      "fact": "transit",
      "url": "https://drentsmuseum.nl/plan-je-bezoek/bereikbaarheid",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "transit",
-     "url": "https://drentsmuseum.nl/en/plan-your-visit/directions-and-parking",
-     "checked": "2026-11-11"
+     "url": "https://drentsmuseum.nl/plan-je-bezoek/bereikbaarheid",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://drentsmuseum.nl/en/plan-your-visit/directions-and-parking"
+     ]
     },
     {
      "fact": "parking",
      "url": "https://drentsmuseum.nl/plan-je-bezoek/bereikbaarheid",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "parking",
-     "url": "https://drentsmuseum.nl/en/plan-your-visit/directions-and-parking",
-     "checked": "2026-11-11"
-    },
-    {
-     "fact": "access",
-     "url": "https://drentsmuseum.nl/plan-je-bezoek/toegankelijk-bezoek",
-     "checked": "2026-11-11"
+     "url": "https://drentsmuseum.nl/plan-je-bezoek/bereikbaarheid",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://drentsmuseum.nl/en/plan-your-visit/directions-and-parking"
+     ]
     },
     {
      "fact": "access",
      "url": "https://drentsmuseum.nl/plan-je-bezoek/toegankelijk-bezoek/toegankelijkheid-van-het-gebouw",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://drentsmuseum.nl/plan-je-bezoek/toegankelijk-bezoek"
+     ]
     },
     {
      "fact": "access",
-     "url": "https://drentsmuseum.nl/en/plan-your-visit/accessibility/toegankelijkheid-van-het-gebouw",
-     "checked": "2026-11-11"
+     "url": "https://drentsmuseum.nl/plan-je-bezoek/toegankelijk-bezoek/toegankelijkheid-van-het-gebouw",
+     "checked": "2026-12-02"
+    },
+    {
+     "fact": "access",
+     "url": "https://drentsmuseum.nl/plan-je-bezoek/toegankelijk-bezoek/toegankelijkheid-van-het-gebouw",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://drentsmuseum.nl/en/plan-your-visit/accessibility/toegankelijkheid-van-het-gebouw"
+     ]
     },
     {
      "fact": "cards",
      "url": "https://drentsmuseum.nl/plan-je-bezoek/tickets-en-prijzen",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "pricing",
      "url": "https://drentsmuseum.nl/plan-je-bezoek/tickets-en-prijzen",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "pricing",
-     "url": "https://drentsmuseum.nl/en/plan-your-visit/tickets-and-prices",
-     "checked": "2026-11-11"
+     "url": "https://drentsmuseum.nl/plan-je-bezoek/tickets-en-prijzen",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://drentsmuseum.nl/en/plan-your-visit/tickets-and-prices"
+     ]
     },
     {
      "fact": "coordinates",
@@ -3977,9 +4157,11 @@
     "Museumkaart blijft geaccepteerd maar is tijdens Angkor niet meer gratis; ICOM, VriendenLoterij VIP, Vereniging Rembrandt, Vrienden, Young Culture Club en Relatiepas DM blijven gratis.",
     "Platform Drentse Musea is een nieuwe betaalde kortingskaart (€ 7,50) — niet als offers-item toegevoegd.",
     "Openingstijden: nog steeds de 2026-lijst (voorjaarsvakantie 16/23 feb, 6 apr, 25 mei, zomer 4 jul-30 aug, 12/19 okt, 21/28 dec); de pagina noemt nog geen 2027-data behalve dat de Kerstvakantie-maandagen 21 en 28 dec 2026 zijn.",
-    "Toegankelijkheid, bereikbaarheid (8 min. lopen vanaf station Assen, bushalte Zuidhaege) en parkeren (garages Drents Museum/Torenlaan en Stadhuis/Doevenkamp) ongewijzigd."
+    "Toegankelijkheid, bereikbaarheid (8 min. lopen vanaf station Assen, bushalte Zuidhaege) en parkeren (garages Drents Museum/Torenlaan en Stadhuis/Doevenkamp) ongewijzigd.",
+    "Prijs-FAQ bevestigt de staffel: regulier € 17,50, tijdens Angkor € 25,- (toeslag € 7,50), tentoonstellingswissel € 12,50; kinderen tot 18 jaar gratis.",
+    "Betaalwijze: alleen cashloos (pin/creditcard) bij entree en in de museumshop, aldus de FAQ op de tickets-pagina."
    ],
-   "verified": "2026-11-11"
+   "verified": "2026-12-02"
   }
  },
  "groninger-museum": {
@@ -4262,13 +4444,13 @@
     "en": "Modern building, easily accessible for the disabled; all floors reachable by lift; a disabled toilet on each floor.\nWheelchairs and small mobility scooters available free of charge (reserve via info@friesmuseum.nl).\nFree guide for visitors who cannot visit the museum on their own; guide dogs welcome.\nSign-language interpreter available on request; sign-language tours and a special dementia tour available.\nLow-stimulus visits on request (doors open one hour earlier)."
    },
    "pricing": {
-    "nl": "Volwassenen € 17,50; kinderen t/m 17 jaar gratis; studenten/CJP/ISIC € 8,00; groepen (min. 10 personen) € 14,00 p.p.\nGratis: Museumkaart, Rembrandtkaart, Vrienden van het Fries Museum, Vriendenloterij VIP-kaart, begeleiders van rolstoelgebruikers.\nMet de Vriendenloterij VIP-kaart neem je gratis één gast mee.\nReserveren is niet verplicht.",
-    "en": "Adults € 17.50; children up to 17 free; students/CJP/ISIC € 8; groups (min. 10) € 14 p.p.\nFree: Museumkaart, Rembrandtkaart, Friends of the Fries Museum, Vriendenloterij VIP card, companions of wheelchair users.\nThe Vriendenloterij VIP card admits one guest free of charge.\nReservation not required."
+    "nl": "Volwassenen € 17,50; kinderen t/m 17 jaar gratis; studenten/CJP/ISIC € 8,00; groepen (min. 10 personen) € 14,00 p.p.\nGratis: Museumkaart, Rembrandtkaart, Vrienden van het Fries Museum, Vriendenloterij VIP-kaart, ICOM, Leden Fries Genootschap, Veteranenpas, begeleiders van rolstoelgebruikers.\nMet de Vriendenloterij VIP-kaart neem je gratis één gast mee.\nReserveren is niet verplicht.",
+    "en": "Adults € 17.50; children up to 17 free; students/CJP/ISIC € 8; groups (min. 10) € 14 p.p.\nFree: Museumkaart, Rembrandtkaart, Friends of the Fries Museum, Vriendenloterij VIP card, ICOM, members of the Fries Genootschap, Veterans Pass, companions of wheelchair users.\nThe Vriendenloterij VIP card admits one guest free of charge.\nReservation not required."
    }
   },
   "refresh_group": "A",
-  "last_refreshed_extras": "2026-11-11",
-  "next_due": "2026-11-25",
+  "last_refreshed_extras": "2026-12-02",
+  "next_due": "2026-12-16",
   "_meta": {
    "sources": [
     {
@@ -4287,57 +4469,72 @@
     {
      "fact": "hours",
      "url": "https://www.friesmuseum.nl/bezoekinfo/openingstijden-en-entreeprijzen",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "hours",
-     "url": "https://www.friesmuseum.nl/en/visit",
-     "checked": "2026-11-11"
+     "url": "https://www.friesmuseum.nl/bezoekinfo/openingstijden-en-entreeprijzen",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.friesmuseum.nl/en/visit"
+     ]
     },
     {
      "fact": "transit",
      "url": "https://www.friesmuseum.nl/bezoekinfo/route",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "transit",
-     "url": "https://www.friesmuseum.nl/en/visit/getting-here",
-     "checked": "2026-11-11"
+     "url": "https://www.friesmuseum.nl/bezoekinfo/route",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.friesmuseum.nl/en/visit/getting-here"
+     ]
     },
     {
      "fact": "parking",
      "url": "https://www.friesmuseum.nl/bezoekinfo/route",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "parking",
-     "url": "https://www.friesmuseum.nl/en/visit/getting-here",
-     "checked": "2026-11-11"
+     "url": "https://www.friesmuseum.nl/bezoekinfo/route",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.friesmuseum.nl/en/visit/getting-here"
+     ]
     },
     {
      "fact": "access",
      "url": "https://www.friesmuseum.nl/bezoekinfo/toegankelijkheid",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "access",
-     "url": "https://www.friesmuseum.nl/en/visit/accessibility",
-     "checked": "2026-11-11"
+     "url": "https://www.friesmuseum.nl/bezoekinfo/toegankelijkheid",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.friesmuseum.nl/en/visit/accessibility"
+     ]
     },
     {
      "fact": "cards",
      "url": "https://www.friesmuseum.nl/bezoekinfo/openingstijden-en-entreeprijzen",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "pricing",
      "url": "https://www.friesmuseum.nl/bezoekinfo/openingstijden-en-entreeprijzen",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "pricing",
-     "url": "https://www.friesmuseum.nl/en/visit/students",
-     "checked": "2026-11-11"
+     "url": "https://www.friesmuseum.nl/bezoekinfo/openingstijden-en-entreeprijzen",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.friesmuseum.nl/en/visit/students"
+     ]
     },
     {
      "fact": "coordinates",
@@ -4353,9 +4550,11 @@
     "Rolstoel/scootmobiel reserveren gaat via info@friesmuseum.nl (niet infobalie@friesmuseum.nl); overige toegankelijkheidsfeiten (lift naar alle verdiepingen, invalidentoilet per verdieping, gratis begeleider, hulphonden, NGT-tolk, prikkelarm bezoek) kloppen.",
     "EN hours-string noemde Bevrijdingsdag (5 mei) niet en sprak van 'Pentecost' i.p.v. tweede pinksterdag; rechtgetrokken met de NL-pagina.",
     "Openingstijden: di t/m zo 11.00-17.00, extra open op Bevrijdingsdag, beide paasdagen, tweede pinksterdag en tweede kerstdag, gesloten Nieuwjaarsdag/Koningsdag/1e kerstdag — ongewijzigd; café Thús ma gesloten.",
-    "Route/parkeren ongewijzigd (5 min. lopen vanaf station Leeuwarden; garage Zaailand onder het museum, 24/7, directe opgang de museumhal in, meerdere mindervalidenplaatsen; alternatieven Oldehove, De Klanderij, Hoeksterend)."
+    "Route/parkeren ongewijzigd (5 min. lopen vanaf station Leeuwarden; garage Zaailand onder het museum, 24/7, directe opgang de museumhal in, meerdere mindervalidenplaatsen; alternatieven Oldehove, De Klanderij, Hoeksterend).",
+    "ICOM, Leden Fries Genootschap en Veteranenpas staan op de prijzenpagina bij de gratis kaarten maar hadden geen offers[]-entry; alleen de prijslijst is aangevuld (extra offers toevoegen kan extras_apply niet).",
+    "Parkeergarage Zaailand: de pagina noemt geen dagtarief meer, alleen 24/7, directe ingang en mindervalidenplaatsen."
    ],
-   "verified": "2026-11-11"
+   "verified": "2026-12-02"
   }
  },
  "de-buitenplaats": {
@@ -4458,8 +4657,8 @@
    }
   },
   "refresh_group": "A",
-  "last_refreshed_extras": "2026-11-11",
-  "next_due": "2026-11-25",
+  "last_refreshed_extras": "2026-12-02",
+  "next_due": "2026-12-16",
   "_meta": {
    "sources": [
     {
@@ -4478,57 +4677,72 @@
     {
      "fact": "hours",
      "url": "https://dmdebuitenplaats.nl/plan-je-bezoek/openingstijden",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "hours",
-     "url": "https://dmdebuitenplaats.nl/en/plan-je-bezoek/openingstijden",
-     "checked": "2026-11-11"
+     "url": "https://dmdebuitenplaats.nl/plan-je-bezoek/openingstijden",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://dmdebuitenplaats.nl/en/plan-je-bezoek/openingstijden"
+     ]
     },
     {
      "fact": "transit",
      "url": "https://dmdebuitenplaats.nl/plan-je-bezoek/bereikbaarheid",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "transit",
-     "url": "https://dmdebuitenplaats.nl/en/plan-je-bezoek/toegankelijkheid",
-     "checked": "2026-11-11"
+     "url": "https://dmdebuitenplaats.nl/plan-je-bezoek/bereikbaarheid",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://dmdebuitenplaats.nl/en/plan-je-bezoek/toegankelijkheid"
+     ]
     },
     {
      "fact": "parking",
      "url": "https://dmdebuitenplaats.nl/plan-je-bezoek/bereikbaarheid",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "parking",
-     "url": "https://dmdebuitenplaats.nl/en/plan-je-bezoek/toegankelijkheid",
-     "checked": "2026-11-11"
+     "url": "https://dmdebuitenplaats.nl/plan-je-bezoek/bereikbaarheid",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://dmdebuitenplaats.nl/en/plan-je-bezoek/toegankelijkheid"
+     ]
     },
     {
      "fact": "access",
      "url": "https://dmdebuitenplaats.nl/plan-je-bezoek/toegankelijkheid",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "access",
-     "url": "https://dmdebuitenplaats.nl/en/plan-je-bezoek/bereikbaarheid",
-     "checked": "2026-11-11"
+     "url": "https://dmdebuitenplaats.nl/plan-je-bezoek/toegankelijkheid",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://dmdebuitenplaats.nl/en/plan-je-bezoek/bereikbaarheid"
+     ]
     },
     {
      "fact": "cards",
      "url": "https://dmdebuitenplaats.nl/plan-je-bezoek/tickets-en-prijzen",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "pricing",
      "url": "https://dmdebuitenplaats.nl/plan-je-bezoek/tickets-en-prijzen",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "pricing",
-     "url": "https://dmdebuitenplaats.nl/en/plan-je-bezoek/entreeprijzen",
-     "checked": "2026-11-11"
+     "url": "https://dmdebuitenplaats.nl/plan-je-bezoek/tickets-en-prijzen",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://dmdebuitenplaats.nl/en/plan-je-bezoek/entreeprijzen"
+     ]
     },
     {
      "fact": "coordinates",
@@ -4544,9 +4758,11 @@
     "November 2026 is Museummaand: één extra persoon gratis op vertoon van de VriendenLoterij VIP-kaart — tijdelijke actie, niet in offers opgenomen.",
     "Cultuurkaart wordt alleen genoemd als betaalmiddel voor VO-schoolgroepen, niet als bezoekerskaart.",
     "EN openingstijden-pagina loopt achter (noemt nog maandag 25 mei/Pinksteren); NL-pagina is leidend, EN-string is daarop gespiegeld.",
-    "Toegankelijkheid, bereikbaarheid en parkeren (bus 9/50, gratis parkeren markt/Jumbo, Nijsinghhuis via Hoofdweg 80) ongewijzigd."
+    "Toegankelijkheid, bereikbaarheid en parkeren (bus 9/50, gratis parkeren markt/Jumbo, Nijsinghhuis via Hoofdweg 80) ongewijzigd.",
+    "Routepagina heet nu /plan-je-bezoek/bereikbaarheid; /plan-je-bezoek/route-en-parkeren geeft een 404.",
+    "NL-openingstijden noemen ook de voorjaarsvakantie-maandagen 15 en 22 februari 2027; de EN-pagina loopt achter en stopt bij 2026."
    ],
-   "verified": "2026-11-11",
+   "verified": "2026-12-02",
    "generatedNameVariant": "De Buitenplaats"
   }
  },
@@ -4640,8 +4856,8 @@
    }
   },
   "refresh_group": "A",
-  "last_refreshed_extras": "2026-11-11",
-  "next_due": "2026-11-25",
+  "last_refreshed_extras": "2026-12-02",
+  "next_due": "2026-12-16",
   "_meta": {
    "sources": [
     {
@@ -4660,57 +4876,72 @@
     {
      "fact": "hours",
      "url": "https://leiden.wereldmuseum.nl/nl/plan-je-bezoek-in-wereldmuseum-leiden/openingstijden-en-prijzen",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "hours",
-     "url": "https://leiden.wereldmuseum.nl/en/plan-your-visit-wereldmuseum-leiden/opening-hours-and-prices",
-     "checked": "2026-11-11"
+     "url": "https://leiden.wereldmuseum.nl/nl/plan-je-bezoek-in-wereldmuseum-leiden/openingstijden-en-prijzen",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://leiden.wereldmuseum.nl/en/plan-your-visit-wereldmuseum-leiden/opening-hours-and-prices"
+     ]
     },
     {
      "fact": "transit",
      "url": "https://leiden.wereldmuseum.nl/nl/plan-je-bezoek-in-wereldmuseum-leiden/adres-en-bereikbaarheid",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "transit",
-     "url": "https://leiden.wereldmuseum.nl/en/plan-your-visit-wereldmuseum-leiden/address-and-route",
-     "checked": "2026-11-11"
+     "url": "https://leiden.wereldmuseum.nl/nl/plan-je-bezoek-in-wereldmuseum-leiden/adres-en-bereikbaarheid",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://leiden.wereldmuseum.nl/en/plan-your-visit-wereldmuseum-leiden/address-and-route"
+     ]
     },
     {
      "fact": "parking",
      "url": "https://leiden.wereldmuseum.nl/nl/plan-je-bezoek-in-wereldmuseum-leiden/adres-en-bereikbaarheid",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "parking",
-     "url": "https://leiden.wereldmuseum.nl/en/plan-your-visit-wereldmuseum-leiden/address-and-route",
-     "checked": "2026-11-11"
+     "url": "https://leiden.wereldmuseum.nl/nl/plan-je-bezoek-in-wereldmuseum-leiden/adres-en-bereikbaarheid",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://leiden.wereldmuseum.nl/en/plan-your-visit-wereldmuseum-leiden/address-and-route"
+     ]
     },
     {
      "fact": "access",
      "url": "https://leiden.wereldmuseum.nl/nl/plan-je-bezoek-in-wereldmuseum-leiden/toegankelijkheid",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "access",
-     "url": "https://leiden.wereldmuseum.nl/en/plan-your-visit-wereldmuseum-leiden/accessibility",
-     "checked": "2026-11-11"
+     "url": "https://leiden.wereldmuseum.nl/nl/plan-je-bezoek-in-wereldmuseum-leiden/toegankelijkheid",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://leiden.wereldmuseum.nl/en/plan-your-visit-wereldmuseum-leiden/accessibility"
+     ]
     },
     {
      "fact": "cards",
      "url": "https://leiden.wereldmuseum.nl/nl/plan-je-bezoek-in-wereldmuseum-leiden/openingstijden-en-prijzen",
-     "checked": "2026-09-13"
+     "checked": "2026-12-02"
     },
     {
      "fact": "pricing",
      "url": "https://leiden.wereldmuseum.nl/nl/plan-je-bezoek-in-wereldmuseum-leiden/openingstijden-en-prijzen",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "pricing",
-     "url": "https://leiden.wereldmuseum.nl/en/tickets",
-     "checked": "2026-11-11"
+     "url": "https://leiden.wereldmuseum.nl/nl/plan-je-bezoek-in-wereldmuseum-leiden/openingstijden-en-prijzen",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://leiden.wereldmuseum.nl/en/tickets"
+     ]
     },
     {
      "fact": "coordinates",
@@ -4726,9 +4957,11 @@
     "Access page confirms barrier-free building, lift to all floors, wheelchair-friendly toilet, some push wheelchairs, no mobility scooter or bicycle trailer, assistance/guide dogs on a leash, one free companion, blind/low-vision tour and a sensory map.",
     "Transit/parking unchanged: five minutes' walk from Leiden Centraal; Morspoortgarage ~5 min walk, Haagweg car park with free shuttle; two free disabled spaces at the main entrance with a disability card.",
     "Not in the record but on the page: library open Tue–Fri 13.00–17.00 (optional addition).",
-    "The whole hours block is labelled 2026; the Monday list and holiday table will need replacing for 2027."
+    "The whole hours block is labelled 2026; the Monday list and holiday table will need replacing for 2027.",
+    "Entreeprijzen 2026 hebben online- en kassatarief (€ 16/€ 18; jeugd 6-18 € 6,50/€ 8); dat stond al zo in de tekst.",
+    "EN-pagina noemt bij Museumkaart 'no photos or digital versions', NL-pagina staat de officiële app juist toe; NL aangehouden."
    ],
-   "verified": "2026-11-11",
+   "verified": "2026-12-02",
    "generatedNameVariant": "Museum Volkenkunde"
   }
  },
@@ -5626,8 +5859,8 @@
    }
   },
   "refresh_group": "A",
-  "last_refreshed_extras": "2026-11-11",
-  "next_due": "2026-11-25",
+  "last_refreshed_extras": "2026-12-02",
+  "next_due": "2026-12-16",
   "_meta": {
    "sources": [
     {
@@ -5641,52 +5874,61 @@
     {
      "fact": "hours",
      "url": "https://www.bonnefanten.nl/en/see-and-do/practical-information/prices-address-and-route",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "hours_nl",
      "url": "https://www.bonnefanten.nl/nl/zien-en-doen/praktische-informatie/entreeprijzen-adres-en-bereikbaarheid",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "pricing",
      "url": "https://www.bonnefanten.nl/en/see-and-do/practical-information/prices-address-and-route",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "pricing_nl",
      "url": "https://www.bonnefanten.nl/nl/zien-en-doen/praktische-informatie/entreeprijzen-adres-en-bereikbaarheid",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "transit",
-     "url": "https://www.bonnefanten.nl/en/see-and-do/practical-information/prices-address-and-route",
-     "checked": "2026-11-11"
+     "url": "https://www.bonnefanten.nl/nl/zien-en-doen/praktische-informatie/entreeprijzen-adres-en-bereikbaarheid",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.bonnefanten.nl/en/see-and-do/practical-information/prices-address-and-route"
+     ]
     },
     {
      "fact": "transit_nl",
      "url": "https://www.bonnefanten.nl/nl/zien-en-doen/praktische-informatie/entreeprijzen-adres-en-bereikbaarheid",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "parking",
-     "url": "https://www.bonnefanten.nl/en/see-and-do/practical-information/prices-address-and-route",
-     "checked": "2026-11-11"
+     "url": "https://www.bonnefanten.nl/nl/zien-en-doen/praktische-informatie/entreeprijzen-adres-en-bereikbaarheid",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.bonnefanten.nl/en/see-and-do/practical-information/prices-address-and-route"
+     ]
     },
     {
      "fact": "parking_nl",
      "url": "https://www.bonnefanten.nl/nl/zien-en-doen/praktische-informatie/entreeprijzen-adres-en-bereikbaarheid",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "access",
-     "url": "https://www.bonnefanten.nl/en/see-and-do/practical-information/accesibility",
-     "checked": "2026-11-11"
+     "url": "https://www.bonnefanten.nl/nl/zien-en-doen/praktische-informatie/toegankelijkheid",
+     "checked": "2026-12-02",
+     "url_history": [
+      "https://www.bonnefanten.nl/en/see-and-do/practical-information/accesibility"
+     ]
     },
     {
      "fact": "access_nl",
      "url": "https://www.bonnefanten.nl/nl/zien-en-doen/praktische-informatie/toegankelijkheid",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     },
     {
      "fact": "address",
@@ -5700,7 +5942,7 @@
     {
      "fact": "cards",
      "url": "https://www.bonnefanten.nl/nl/zien-en-doen/praktische-informatie/entreeprijzen-adres-en-bereikbaarheid",
-     "checked": "2026-11-11"
+     "checked": "2026-12-02"
     }
    ],
    "notes": [
@@ -5712,13 +5954,15 @@
     "Openingstijden 2026-accoordgegevens NL en EN komen overeen met de opgeslagen waarden (open: carnaval 14/17 feb, Pasen 5/6 apr, Hemelvaart 14 mei, Pinksteren 24/25 mei, 2e kerstdag, oudjaarsdag; gesloten: carnavalszondag 15 feb, Koningsdag, 1e kerstdag, Nieuwjaarsdag).",
     "NL-reispagina noemt vijf buslijnen (1, 5, 57, 78, 350) plus een Arriva nextbike-station op de Avenue Céramique; het nextbike-station staat niet in transit.",
     "Q-park Bonnefantenmuseum: pagina noemt 2 aangepaste parkeerplekken maar geen lift (alleen trap); bestaande waarschuwing in parking blijft correct.",
-    "Geen verouderde, tijdgebonden aankondigingen op de gecontroleerde pagina's aangetroffen."
+    "Geen verouderde, tijdgebonden aankondigingen op de gecontroleerde pagina's aangetroffen.",
+    "Openingstijden 2026 staan in twee accorions (Open/Gesloten) en zijn identiek aan de opgeslagen lijst.",
+    "Parkeren: met Europese gehandicaptenparkeerkaart mag je onbeperkt gratis op aangewezen plaatsen en de eerste 3 uur gratis op reguliere betaalde plaatsen in Maastricht."
    ],
-   "verified": "2026-11-11"
+   "verified": "2026-12-02"
   }
  },
  "_cadence": {
-  "last_completed_a": "2026-11-11",
+  "last_completed_a": "2026-12-02",
   "last_completed_b": "2026-11-11"
  }
 }
