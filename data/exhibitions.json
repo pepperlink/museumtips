@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "compiled": "2026-11-26",
+ "compiled": "2026-12-03",
  "museums": [
   {
    "name": "Bonnefantenmuseum",
@@ -1558,7 +1558,7 @@
    "title": "A Chair and You",
    "museum": "Kunsthal",
    "city": "Rotterdam",
-   "start": "2026-09-26",
+   "start": "2026-09-25",
    "end": "2027-01-31",
    "description": "Chairs as you’ve never seen them before: in A Chair and You, these everyday objects become the stars of an immersive performance.",
    "url": "https://www.kunsthal.nl/en/plan-your-visit/exhibitions/a-chair-and-you/",
@@ -1739,7 +1739,7 @@
    "museum": "Foam",
    "city": "Amsterdam",
    "start": "2026-10-23",
-   "end": "2027-01-20",
+   "end": "2027-03-03",
    "description": "Foam presents the exhibition of Myriam Boulos (1992, Lebanon), the 19th winner of the Foam Paul Huf Award.",
    "url": "https://www.foam.org/events/myriam-boulos",
    "slug": "myriam-boulos"
@@ -2493,6 +2493,46 @@
    "museum": "Voorlinden",
    "city": "Wassenaar",
    "slug": "nicolas-party"
+  },
+  {
+   "title": "Forever for everyone",
+   "start": "2026-12-02",
+   "end": "2027-03-01",
+   "description": "The Dutch-Argentine artist Aimée Zito Lema is the Rijksmuseum's first Artist in Residence; a year of research into the museum's historical restoration practices and the restorers at work behind the scenes culminates in this presentation in Gallery 2.7.",
+   "url": "https://www.rijksmuseum.nl/en/whats-on/exhibitions/forever-for-everyone",
+   "museum": "Rijksmuseum",
+   "city": "Amsterdam",
+   "slug": "forever-for-everyone"
+  },
+  {
+   "title": "Lisetta Carmi: Kinship",
+   "start": "2027-01-29",
+   "end": null,
+   "description": "Photography exhibition at Foam.",
+   "url": "https://www.foam.org/events/lisetta-carmi",
+   "museum": "Foam",
+   "city": "Amsterdam",
+   "slug": "lisetta-carmi-kinship"
+  },
+  {
+   "title": "Philip Montgomery: American Cycles",
+   "start": "2027-03-12",
+   "end": null,
+   "description": "Photography exhibition at Foam.",
+   "url": "https://www.foam.org/events/philip-montgomery",
+   "museum": "Foam",
+   "city": "Amsterdam",
+   "slug": "philip-montgomery-american-cycles"
+  },
+  {
+   "title": "Shayan Sajadian",
+   "start": "2027-10-01",
+   "end": null,
+   "description": "Photography exhibition at Foam.",
+   "url": "https://www.foam.org/events/shayan-sajadian",
+   "museum": "Foam",
+   "city": "Amsterdam",
+   "slug": "shayan-sajadian"
   }
  ]
 }
