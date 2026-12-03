@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//NL
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-philip-montgomery-american-cycles@museumtips.pepperlink.nl
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270312
+SUMMARY:Philip Montgomery: American Cycles - Foam
+LOCATION:Foam\, Amsterdam
+DESCRIPTION:Photography exhibition at Foam.\nhttps://www.foam.org/events/ph
+ ilip-montgomery
+URL:https://www.foam.org/events/philip-montgomery
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-lisetta-carmi-kinship@museumtips.pepperlink.nl
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270129
+SUMMARY:Lisetta Carmi: Kinship - Foam
+LOCATION:Foam\, Amsterdam
+DESCRIPTION:Photography exhibition at Foam.\nhttps://www.foam.org/events/li
+ setta-carmi
+URL:https://www.foam.org/events/lisetta-carmi
+END:VEVENT
+END:VCALENDAR

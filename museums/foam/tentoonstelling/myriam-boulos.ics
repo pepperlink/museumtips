@@ -4,9 +4,9 @@ PRODID:-//Museumtips//Exhibition//NL
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:museumtips-myriam-boulos@museumtips.pepperlink.nl
-DTSTAMP:20261126T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270304
 SUMMARY:Myriam Boulos - Foam
 LOCATION:Foam\, Amsterdam
 DESCRIPTION:Foam presents the exhibition of Myriam Boulos (1992\, Lebanon)\

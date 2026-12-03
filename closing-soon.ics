@@ -9,75 +9,8 @@ X-WR-CALDESC:Exhibitions closing within 30 days. Subscribe: https://museumt
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:museum-5f4bbeb65271@hermes.museumtracker
-DTSTAMP:20261126T101055Z
-DTSTART;VALUE=DATE:20260918
-DTEND;VALUE=DATE:20261128
-SUMMARY:Last week: Keerthana Kunnath: Not What You Saw - Foam
-LOCATION:Foam\, Amsterdam
-DESCRIPTION:Foam 3h presents the first museum exhibition of photographer Ke
- erthana Kunnath.\\nhttps://www.foam.org/events/keerthana-kunnath
-URL:https://www.foam.org/events/keerthana-kunnath
-CATEGORIES:Museum,Amsterdam
-END:VEVENT
-BEGIN:VEVENT
-UID:museum-5f4bbeb65271-ld@hermes.museumtracker
-DTSTAMP:20261126T101055Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Last day: Keerthana Kunnath: Not What You Saw - Foam
-LOCATION:Foam\, Amsterdam
-DESCRIPTION:Foam 3h presents the first museum exhibition of photographer Ke
- erthana Kunnath.\\nhttps://www.foam.org/events/keerthana-kunnath
-URL:https://www.foam.org/events/keerthana-kunnath
-CATEGORIES:Museum,Amsterdam
-END:VEVENT
-BEGIN:VEVENT
-UID:museum-1f3dc90c4345@hermes.museumtracker
-DTSTAMP:20261126T101055Z
-DTSTART;VALUE=DATE:20260612
-DTEND;VALUE=DATE:20261130
-SUMMARY:Last week: Layers - Fotomuseum Den Haag
-LOCATION:Fotomuseum Den Haag\, Den Haag
-DESCRIPTION:Student exhibition inspired by Farren van Wyk's Mixedness is my
-  Mythology\; pupils of The Hague secondary schools explore colour\, backgr
- ound and identity. Free to visit.\\nhttps://www.fotomuseumdenhaag.nl/nl/te
- ntoonstellingen/layers
-URL:https://www.fotomuseumdenhaag.nl/nl/tentoonstellingen/layers
-CATEGORIES:Museum,Den Haag
-END:VEVENT
-BEGIN:VEVENT
-UID:museum-1f3dc90c4345-ld@hermes.museumtracker
-DTSTAMP:20261126T101055Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Last day: Layers - Fotomuseum Den Haag
-LOCATION:Fotomuseum Den Haag\, Den Haag
-DESCRIPTION:Student exhibition inspired by Farren van Wyk's Mixedness is my
-  Mythology\; pupils of The Hague secondary schools explore colour\, backgr
- ound and identity. Free to visit.\\nhttps://www.fotomuseumdenhaag.nl/nl/te
- ntoonstellingen/layers
-URL:https://www.fotomuseumdenhaag.nl/nl/tentoonstellingen/layers
-CATEGORIES:Museum,Den Haag
-END:VEVENT
-BEGIN:VEVENT
-UID:museum-89c8376e7a5f-ld@hermes.museumtracker
-DTSTAMP:20261126T101055Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Last day: In the Rijksmuseum print cabinets - Rijksmuseum
-LOCATION:Rijksmuseum\, Amsterdam
-DESCRIPTION:This presentation in the print cabinets focuses on Roman street
-  art\, social satire and Japanese fairy tales\, with a cabinet dedicated t
- o the recently gifted 17th-century Van Eeghen Drawing Book.\\nhttps://www.
- rijksmuseum.nl/en/whats-on/exhibitions/in-the-rijksmuseum-print-cabinets
-URL:https://www.rijksmuseum.nl/en/whats-on/exhibitions/in-the-rijksmuseum-p
- rint-cabinets
-CATEGORIES:Museum,Amsterdam
-END:VEVENT
-BEGIN:VEVENT
 UID:museum-3046a0e54b9e-ld@hermes.museumtracker
-DTSTAMP:20261126T101055Z
+DTSTAMP:20261203T101124Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Last day: Glazen urn uit Tripoli - Rijksmuseum van Oudheden
@@ -92,7 +25,7 @@ CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-3046a0e54b9e-lw@hermes.museumtracker
-DTSTAMP:20261126T101055Z
+DTSTAMP:20261203T101124Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Last week: Glazen urn uit Tripoli - Rijksmuseum van Oudheden
@@ -107,10 +40,10 @@ CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-0cdd581d280d@hermes.museumtracker
-DTSTAMP:20261126T101055Z
+DTSTAMP:20261203T101124Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261221
-SUMMARY:Last month: Al Nisa / النساء - Foam
+SUMMARY:Last 3 weeks: Al Nisa / النساء - Foam
 LOCATION:Foam\, Amsterdam
 DESCRIPTION:At MAQAM\, the group exhibition Al Nisa / النساء brings togethe
  r the work of multiple artists.\\nhttps://www.foam.org/events/middle-east-
@@ -120,7 +53,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-0cdd581d280d-ld@hermes.museumtracker
-DTSTAMP:20261126T101055Z
+DTSTAMP:20261203T101124Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Last day: Al Nisa / النساء - Foam
@@ -133,7 +66,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-554bbf38c26b-ld@hermes.museumtracker
-DTSTAMP:20261126T101055Z
+DTSTAMP:20261203T101124Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Last day: Foam x Middle East Archive - Foam
@@ -145,7 +78,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-554bbf38c26b-lw@hermes.museumtracker
-DTSTAMP:20261126T101055Z
+DTSTAMP:20261203T101124Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Last week: Foam x Middle East Archive - Foam
@@ -154,5 +87,85 @@ DESCRIPTION:Exhibition at Mercatorplein and MAQAM with work from the Middle
   East Archive.\\nhttps://www.foam.org/events/middle-east-archive
 URL:https://www.foam.org/events/middle-east-archive
 CATEGORIES:Museum,Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-477566ee0707-ld@hermes.museumtracker
+DTSTAMP:20261203T101124Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Last day: Blik op Bloemen - Centraal Museum
+LOCATION:Centraal Museum\, Utrecht
+DESCRIPTION:Stadscolumn marking 70 years of the Van Baaren Stichting.\\nhtt
+ ps://www.centraalmuseum.nl/nl/nu-te-zien/tentoonstellingen/blik-op-bloemen
+URL:https://www.centraalmuseum.nl/nl/nu-te-zien/tentoonstellingen/blik-op-b
+ loemen
+CATEGORIES:Museum,Utrecht
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-477566ee0707-lw@hermes.museumtracker
+DTSTAMP:20261203T101124Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Last week: Blik op Bloemen - Centraal Museum
+LOCATION:Centraal Museum\, Utrecht
+DESCRIPTION:Stadscolumn marking 70 years of the Van Baaren Stichting.\\nhtt
+ ps://www.centraalmuseum.nl/nl/nu-te-zien/tentoonstellingen/blik-op-bloemen
+URL:https://www.centraalmuseum.nl/nl/nu-te-zien/tentoonstellingen/blik-op-b
+ loemen
+CATEGORIES:Museum,Utrecht
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-4491a50c6546@hermes.museumtracker
+DTSTAMP:20261203T101124Z
+DTSTART;VALUE=DATE:20251018
+DTEND;VALUE=DATE:20270101
+SUMMARY:Last month: K-pop: A Snapshot - Museum Volkenkunde
+LOCATION:Museum Volkenkunde\, Leiden
+DESCRIPTION:De esthetiek\, storytelling en culturele impact van K-pop\, aan
+  de hand van albums\, fotokaarten en merchandise (verlengd).\\nhttps://lei
+ den.wereldmuseum.nl/nl/zien-en-doen/tentoonstellingen/k-pop-snapshot-tento
+ onstelling
+URL:https://leiden.wereldmuseum.nl/nl/zien-en-doen/tentoonstellingen/k-pop-
+ snapshot-tentoonstelling
+CATEGORIES:Museum,Leiden
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-4491a50c6546-ld@hermes.museumtracker
+DTSTAMP:20261203T101124Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Last day: K-pop: A Snapshot - Museum Volkenkunde
+LOCATION:Museum Volkenkunde\, Leiden
+DESCRIPTION:De esthetiek\, storytelling en culturele impact van K-pop\, aan
+  de hand van albums\, fotokaarten en merchandise (verlengd).\\nhttps://lei
+ den.wereldmuseum.nl/nl/zien-en-doen/tentoonstellingen/k-pop-snapshot-tento
+ onstelling
+URL:https://leiden.wereldmuseum.nl/nl/zien-en-doen/tentoonstellingen/k-pop-
+ snapshot-tentoonstelling
+CATEGORIES:Museum,Leiden
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-cea188238904-ld@hermes.museumtracker
+DTSTAMP:20261203T101124Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Last day: Museum Murals - Museum de Fundatie
+LOCATION:Museum de Fundatie\, Zwolle
+DESCRIPTION:Street art by Kenneth Letsoin & ONUR - giant murals at the Hess
+ enweg.\\nhttps://museumdefundatie.nl/nl/te-zien/museum-murals
+URL:https://museumdefundatie.nl/nl/te-zien/museum-murals
+CATEGORIES:Museum,Zwolle
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-cea188238904-lw@hermes.museumtracker
+DTSTAMP:20261203T101124Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Last week: Museum Murals - Museum de Fundatie
+LOCATION:Museum de Fundatie\, Zwolle
+DESCRIPTION:Street art by Kenneth Letsoin & ONUR - giant murals at the Hess
+ enweg.\\nhttps://museumdefundatie.nl/nl/te-zien/museum-murals
+URL:https://museumdefundatie.nl/nl/te-zien/museum-murals
+CATEGORIES:Museum,Zwolle
 END:VEVENT
 END:VCALENDAR

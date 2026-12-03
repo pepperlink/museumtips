@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//NL
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-shayan-sajadian@museumtips.pepperlink.nl
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20271001
+SUMMARY:Shayan Sajadian - Foam
+LOCATION:Foam\, Amsterdam
+DESCRIPTION:Photography exhibition at Foam.\nhttps://www.foam.org/events/sh
+ ayan-sajadian
+URL:https://www.foam.org/events/shayan-sajadian
+END:VEVENT
+END:VCALENDAR

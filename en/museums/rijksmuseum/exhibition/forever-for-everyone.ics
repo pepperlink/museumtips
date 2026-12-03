@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-forever-for-everyone@museumtips.pepperlink.nl
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20270302
+SUMMARY:Forever for everyone - Rijksmuseum
+LOCATION:Rijksmuseum\, Amsterdam
+DESCRIPTION:The Dutch-Argentine artist Aimée Zito Lema is the Rijksmuseum&#39;s
+  first Artist in Residence\; a year of research into the museum&#39;s historic
+ al restoration practices and the restorers at work behind the scenes culmi
+ nates in this presentation in Gallery 2.7.\nhttps://www.rijksmuseum.nl/en/
+ whats-on/exhibitions/forever-for-everyone
+URL:https://www.rijksmuseum.nl/en/whats-on/exhibitions/forever-for-everyone
+END:VEVENT
+END:VCALENDAR
