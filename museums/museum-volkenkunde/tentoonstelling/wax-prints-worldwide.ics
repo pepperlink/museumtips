@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//NL
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-wax-prints-worldwide@museumtips.pepperlink.nl
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270218
+SUMMARY:Wax Prints Worldwide - Museum Volkenkunde
+LOCATION:Museum Volkenkunde\, Leiden
+DESCRIPTION:Discover how patterns travel across the world and take on new m
+ eanings in Wax Prints Worldwide.\nhttps://leiden.wereldmuseum.nl/en/whats-
+ on/exhibitions/wax-prints-worldwide
+URL:https://leiden.wereldmuseum.nl/en/whats-on/exhibitions/wax-prints-world
+ wide
+END:VEVENT
+END:VCALENDAR

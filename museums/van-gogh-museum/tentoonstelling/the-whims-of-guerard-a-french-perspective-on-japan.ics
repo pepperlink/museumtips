@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//NL
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-the-whims-of-guerard-a-french-perspective-on-japan@museumtips.pepperlink.nl
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270628
+SUMMARY:The Whims of Guérard: A French Perspective on Japan - Van Gogh Muse
+ um
+LOCATION:Van Gogh Museum\, Amsterdam
+DESCRIPTION:Discover how Japanese art inspired French printmaker Henri Guér
+ ard to create original and whimsical prints.\nhttps://www.vangoghmuseum.nl
+ /en/visit/whats-on/exhibitions/henri-guerard
+URL:https://www.vangoghmuseum.nl/en/visit/whats-on/exhibitions/henri-guerar
+ d
+END:VEVENT
+END:VCALENDAR
