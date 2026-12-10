@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:museum-3046a0e54b9e-ld@hermes.museumtracker
-DTSTAMP:20261203T101124Z
+DTSTAMP:20261210T101014Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Last day: Glazen urn uit Tripoli - Rijksmuseum van Oudheden
@@ -24,26 +24,11 @@ URL:https://www.rmo.nl/tentoonstellingen/tijdelijke-tentoonstellingen/glaze
 CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
-UID:museum-3046a0e54b9e-lw@hermes.museumtracker
-DTSTAMP:20261203T101124Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Last week: Glazen urn uit Tripoli - Rijksmuseum van Oudheden
-LOCATION:Rijksmuseum van Oudheden\, Leiden
-DESCRIPTION:Mini-tentoonstelling: in 2026 is een glazen urn uit Tripoli opn
- ieuw gerestaureerd\, dankzij steun van het Nico en Riekie Bijnsdorp Glasfo
- nds.\\nhttps://www.rmo.nl/tentoonstellingen/tijdelijke-tentoonstellingen/g
- lazen-urn-uit-tripoli/
-URL:https://www.rmo.nl/tentoonstellingen/tijdelijke-tentoonstellingen/glaze
- n-urn-uit-tripoli/
-CATEGORIES:Museum,Leiden
-END:VEVENT
-BEGIN:VEVENT
 UID:museum-0cdd581d280d@hermes.museumtracker
-DTSTAMP:20261203T101124Z
+DTSTAMP:20261210T101014Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261221
-SUMMARY:Last 3 weeks: Al Nisa / النساء - Foam
+SUMMARY:Last 2 weeks: Al Nisa / النساء - Foam
 LOCATION:Foam\, Amsterdam
 DESCRIPTION:At MAQAM\, the group exhibition Al Nisa / النساء brings togethe
  r the work of multiple artists.\\nhttps://www.foam.org/events/middle-east-
@@ -53,7 +38,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-0cdd581d280d-ld@hermes.museumtracker
-DTSTAMP:20261203T101124Z
+DTSTAMP:20261210T101014Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Last day: Al Nisa / النساء - Foam
@@ -66,7 +51,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-554bbf38c26b-ld@hermes.museumtracker
-DTSTAMP:20261203T101124Z
+DTSTAMP:20261210T101014Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Last day: Foam x Middle East Archive - Foam
@@ -78,7 +63,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-554bbf38c26b-lw@hermes.museumtracker
-DTSTAMP:20261203T101124Z
+DTSTAMP:20261210T101014Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Last week: Foam x Middle East Archive - Foam
@@ -90,7 +75,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-477566ee0707-ld@hermes.museumtracker
-DTSTAMP:20261203T101124Z
+DTSTAMP:20261210T101014Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Last day: Blik op Bloemen - Centraal Museum
@@ -103,7 +88,7 @@ CATEGORIES:Museum,Utrecht
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-477566ee0707-lw@hermes.museumtracker
-DTSTAMP:20261203T101124Z
+DTSTAMP:20261210T101014Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Last week: Blik op Bloemen - Centraal Museum
@@ -116,10 +101,10 @@ CATEGORIES:Museum,Utrecht
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-4491a50c6546@hermes.museumtracker
-DTSTAMP:20261203T101124Z
+DTSTAMP:20261210T101014Z
 DTSTART;VALUE=DATE:20251018
 DTEND;VALUE=DATE:20270101
-SUMMARY:Last month: K-pop: A Snapshot - Museum Volkenkunde
+SUMMARY:Last 3 weeks: K-pop: A Snapshot - Museum Volkenkunde
 LOCATION:Museum Volkenkunde\, Leiden
 DESCRIPTION:De esthetiek\, storytelling en culturele impact van K-pop\, aan
   de hand van albums\, fotokaarten en merchandise (verlengd).\\nhttps://lei
@@ -131,7 +116,7 @@ CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-4491a50c6546-ld@hermes.museumtracker
-DTSTAMP:20261203T101124Z
+DTSTAMP:20261210T101014Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Last day: K-pop: A Snapshot - Museum Volkenkunde
@@ -146,7 +131,7 @@ CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-cea188238904-ld@hermes.museumtracker
-DTSTAMP:20261203T101124Z
+DTSTAMP:20261210T101014Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Last day: Museum Murals - Museum de Fundatie
@@ -158,7 +143,7 @@ CATEGORIES:Museum,Zwolle
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-cea188238904-lw@hermes.museumtracker
-DTSTAMP:20261203T101124Z
+DTSTAMP:20261210T101014Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Last week: Museum Murals - Museum de Fundatie
@@ -167,5 +152,140 @@ DESCRIPTION:Street art by Kenneth Letsoin & ONUR - giant murals at the Hess
  enweg.\\nhttps://museumdefundatie.nl/nl/te-zien/museum-murals
 URL:https://museumdefundatie.nl/nl/te-zien/museum-murals
 CATEGORIES:Museum,Zwolle
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-4d785de83764-ld@hermes.museumtracker
+DTSTAMP:20261210T101014Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Last day: Reflections on Fashion: 75 Years - Kunstmuseum Den Haag
+LOCATION:Kunstmuseum Den Haag\, Den Haag
+DESCRIPTION:Large fashion exhibition marking 75 years of the fashion collec
+ tion.\\nhttps://www.kunstmuseum.nl/en/exhibitions/reflections-fashion
+URL:https://www.kunstmuseum.nl/en/exhibitions/reflections-fashion
+CATEGORIES:Museum,Den Haag
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-4d785de83764-lw@hermes.museumtracker
+DTSTAMP:20261210T101014Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Last week: Reflections on Fashion: 75 Years - Kunstmuseum Den Haag
+LOCATION:Kunstmuseum Den Haag\, Den Haag
+DESCRIPTION:Large fashion exhibition marking 75 years of the fashion collec
+ tion.\\nhttps://www.kunstmuseum.nl/en/exhibitions/reflections-fashion
+URL:https://www.kunstmuseum.nl/en/exhibitions/reflections-fashion
+CATEGORIES:Museum,Den Haag
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-1981166df78d-ld@hermes.museumtracker
+DTSTAMP:20261210T101014Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Last day: Tijd voor Papoea - Museum Volkenkunde
+LOCATION:Museum Volkenkunde\, Leiden
+DESCRIPTION:Exhibition on Papua.\\nhttps://www.volkenkunde.nl/nl/zien-en-do
+ en/tentoonstellingen/tijd-voor-papoea
+URL:https://www.volkenkunde.nl/nl/zien-en-doen/tentoonstellingen/tijd-voor-
+ papoea
+CATEGORIES:Museum,Leiden
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-1981166df78d-lw@hermes.museumtracker
+DTSTAMP:20261210T101014Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Last week: Tijd voor Papoea - Museum Volkenkunde
+LOCATION:Museum Volkenkunde\, Leiden
+DESCRIPTION:Exhibition on Papua.\\nhttps://www.volkenkunde.nl/nl/zien-en-do
+ en/tentoonstellingen/tijd-voor-papoea
+URL:https://www.volkenkunde.nl/nl/zien-en-doen/tentoonstellingen/tijd-voor-
+ papoea
+CATEGORIES:Museum,Leiden
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-23413e2d53ec-ld@hermes.museumtracker
+DTSTAMP:20261210T101014Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Last day: Yuki Kihara: Darwin in Paradise Camp - Museum Volkenkunde
+LOCATION:Museum Volkenkunde\, Leiden
+DESCRIPTION:Nederlands solodebuut van de internationaal gevierde kunstenaar
+  Yuki Kihara.\\nhttps://leiden.wereldmuseum.nl/en/whats-on/exhibitions/yuk
+ i-kihara-darwin-paradise-camp
+URL:https://leiden.wereldmuseum.nl/en/whats-on/exhibitions/yuki-kihara-darw
+ in-paradise-camp
+CATEGORIES:Museum,Leiden
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-23413e2d53ec-lw@hermes.museumtracker
+DTSTAMP:20261210T101014Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Last week: Yuki Kihara: Darwin in Paradise Camp - Museum Volkenkund
+ e
+LOCATION:Museum Volkenkunde\, Leiden
+DESCRIPTION:Nederlands solodebuut van de internationaal gevierde kunstenaar
+  Yuki Kihara.\\nhttps://leiden.wereldmuseum.nl/en/whats-on/exhibitions/yuk
+ i-kihara-darwin-paradise-camp
+URL:https://leiden.wereldmuseum.nl/en/whats-on/exhibitions/yuki-kihara-darw
+ in-paradise-camp
+CATEGORIES:Museum,Leiden
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-9b65b92ed2f9@hermes.museumtracker
+DTSTAMP:20261210T101014Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20270104
+SUMMARY:Last month: Van Gogh\, al onze schilderijen - Kröller-Müller Museum
+LOCATION:Kröller-Müller Museum\, Otterlo
+DESCRIPTION:Voor het eerst sinds 1984 zie je alle 88 schilderijen van Vince
+ nt van Gogh (1853-1890) uit de Kröller-Müllercollectie.\\nhttps://www.krol
+ lermuller.nl/nl/nu-te-doen/tentoonstellingen/van-gogh-al-onze-schilderijen
+URL:https://www.krollermuller.nl/nl/nu-te-doen/tentoonstellingen/van-gogh-a
+ l-onze-schilderijen
+CATEGORIES:Museum,Otterlo
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-9b65b92ed2f9-ld@hermes.museumtracker
+DTSTAMP:20261210T101014Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Last day: Van Gogh\, al onze schilderijen - Kröller-Müller Museum
+LOCATION:Kröller-Müller Museum\, Otterlo
+DESCRIPTION:Voor het eerst sinds 1984 zie je alle 88 schilderijen van Vince
+ nt van Gogh (1853-1890) uit de Kröller-Müllercollectie.\\nhttps://www.krol
+ lermuller.nl/nl/nu-te-doen/tentoonstellingen/van-gogh-al-onze-schilderijen
+URL:https://www.krollermuller.nl/nl/nu-te-doen/tentoonstellingen/van-gogh-a
+ l-onze-schilderijen
+CATEGORIES:Museum,Otterlo
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-29f3c26b9a51@hermes.museumtracker
+DTSTAMP:20261210T101014Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20270105
+SUMMARY:Last month: Yoshitoshi. Master of the Moon - Van Gogh Museum
+LOCATION:Van Gogh Museum\, Amsterdam
+DESCRIPTION:One hundred prints\, one hundred stories\, and always the moon.
+ \\nhttps://www.vangoghmuseum.nl/en/visit/whats-on/exhibitions/yoshitoshi-m
+ aster-of-the-moon
+URL:https://www.vangoghmuseum.nl/en/visit/whats-on/exhibitions/yoshitoshi-m
+ aster-of-the-moon
+CATEGORIES:Museum,Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-29f3c26b9a51-ld@hermes.museumtracker
+DTSTAMP:20261210T101014Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Last day: Yoshitoshi. Master of the Moon - Van Gogh Museum
+LOCATION:Van Gogh Museum\, Amsterdam
+DESCRIPTION:One hundred prints\, one hundred stories\, and always the moon.
+ \\nhttps://www.vangoghmuseum.nl/en/visit/whats-on/exhibitions/yoshitoshi-m
+ aster-of-the-moon
+URL:https://www.vangoghmuseum.nl/en/visit/whats-on/exhibitions/yoshitoshi-m
+ aster-of-the-moon
+CATEGORIES:Museum,Amsterdam
 END:VEVENT
 END:VCALENDAR

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "compiled": "2026-12-03",
+ "compiled": "2026-12-10",
  "museums": [
   {
    "name": "Bonnefantenmuseum",
@@ -2533,6 +2533,26 @@
    "museum": "Foam",
    "city": "Amsterdam",
    "slug": "shayan-sajadian"
+  },
+  {
+   "title": "The Whims of Guérard: A French Perspective on Japan",
+   "start": "2027-01-22",
+   "end": "2027-06-27",
+   "description": "Discover how Japanese art inspired French printmaker Henri Guérard to create original and whimsical prints.",
+   "url": "https://www.vangoghmuseum.nl/en/visit/whats-on/exhibitions/henri-guerard",
+   "museum": "Van Gogh Museum",
+   "city": "Amsterdam",
+   "slug": "the-whims-of-guerard-a-french-perspective-on-japan"
+  },
+  {
+   "title": "Wax Prints Worldwide",
+   "start": "2027-02-18",
+   "end": null,
+   "description": "Discover how patterns travel across the world and take on new meanings in Wax Prints Worldwide.",
+   "url": "https://leiden.wereldmuseum.nl/en/whats-on/exhibitions/wax-prints-worldwide",
+   "museum": "Museum Volkenkunde",
+   "city": "Leiden",
+   "slug": "wax-prints-worldwide"
   }
  ]
 }
