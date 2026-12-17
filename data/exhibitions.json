@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "compiled": "2026-12-10",
+ "compiled": "2026-12-17",
  "museums": [
   {
    "name": "Bonnefantenmuseum",
@@ -1059,7 +1059,7 @@
    "museum": "Kröller-Müller Museum",
    "city": "Otterlo",
    "start": "2026-07-04",
-   "end": "2027-04-01",
+   "end": "2027-01-17",
    "description": "Gilbert & George: Drifters in de beeldentuin en het museum.",
    "url": "https://krollermuller.nl/nl/nu-te-doen/tentoonstellingen/gilbert-and-george-drifters",
    "slug": "gilbert-george-drifters"
@@ -1729,7 +1729,7 @@
    "museum": "Museum Arnhem",
    "city": "Arnhem",
    "start": "2026-10-10",
-   "end": "2027-04-04",
+   "end": "2027-03-29",
    "description": "In de tentoonstelling De wereld uitvergroot zijn installatiekunstwerken en andere grote, indrukwekkende kunstwerken uit de collectie van het museum te beleven.",
    "url": "https://www.museumarnhem.nl/nl/tentoonstellingen/de-wereld-uitvergroot",
    "slug": "de-wereld-uitvergroot-installatiekunst-van-museum-arnhem"
@@ -2457,7 +2457,7 @@
   {
    "title": "Foam 3h: Fatemeh Rezaei – Archive of Traces",
    "start": "2026-12-04",
-   "end": null,
+   "end": "2027-04-07",
    "description": "Foam 3h presentation by photographer Fatemeh Rezaei, opening 4 December (end date not yet published by Foam).",
    "url": "https://www.foam.org/events/fatemeh-rezaei",
    "museum": "Foam",
@@ -2553,6 +2553,36 @@
    "museum": "Museum Volkenkunde",
    "city": "Leiden",
    "slug": "wax-prints-worldwide"
+  },
+  {
+   "title": "On Thin Ice",
+   "start": "2026-11-27",
+   "end": "2027-04-25",
+   "description": "Group exhibition at the Depot on ice as a material and a metaphor — from a melting glacier to an ice cube in a wine glass (Moveo Art Collection, 3rd floor).",
+   "url": "https://www.boijmans.nl/en/see-and-do/exhibitions-at-the-depot/on-thin-ice",
+   "museum": "Museum Boijmans Van Beuningen (Depot)",
+   "city": "Rotterdam",
+   "slug": "on-thin-ice"
+  },
+  {
+   "title": "Rembrandt and Titus, Father and Son",
+   "start": "2027-06-18",
+   "end": "2027-09-12",
+   "description": "Rembrandt's depictions of his son Titus are among the most tender paintings he ever created; the Rijksmuseum and The Wallace Collection in London collaborate on this exhibition.",
+   "url": "https://www.rijksmuseum.nl/en/whats-on/exhibitions/rembrandt-and-titus-father-and-son",
+   "museum": "Rijksmuseum",
+   "city": "Amsterdam",
+   "slug": "rembrandt-and-titus-father-and-son"
+  },
+  {
+   "title": "Between You and Me",
+   "start": "2027-03-06",
+   "end": "2028-01-09",
+   "description": "Collection exhibition with work by Kader Attia, Louise Bourgeois, Damien Hirst and Herwig Illegems.",
+   "url": "https://www.voorlinden.nl/tentoonstelling/between-you-and-me/",
+   "museum": "Voorlinden",
+   "city": "Wassenaar",
+   "slug": "between-you-and-me"
   }
  ]
 }
