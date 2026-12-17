@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-on-thin-ice@museumtips.pepperlink.nl
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270426
+SUMMARY:On Thin Ice - Museum Boijmans Van Beuningen (Depot)
+LOCATION:Museum Boijmans Van Beuningen (Depot)\, Rotterdam
+DESCRIPTION:Group exhibition at the Depot on ice as a material and a metaph
+ or — from a melting glacier to an ice cube in a wine glass (Moveo Art Coll
+ ection\, 3rd floor).\nhttps://www.boijmans.nl/en/see-and-do/exhibitions-at
+ -the-depot/on-thin-ice
+URL:https://www.boijmans.nl/en/see-and-do/exhibitions-at-the-depot/on-thin-
+ ice
+END:VEVENT
+END:VCALENDAR

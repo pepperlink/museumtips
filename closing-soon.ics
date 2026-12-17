@@ -9,26 +9,11 @@ X-WR-CALDESC:Exhibitions closing within 30 days. Subscribe: https://museumt
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:museum-3046a0e54b9e-ld@hermes.museumtracker
-DTSTAMP:20261210T101014Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Last day: Glazen urn uit Tripoli - Rijksmuseum van Oudheden
-LOCATION:Rijksmuseum van Oudheden\, Leiden
-DESCRIPTION:Mini-tentoonstelling: in 2026 is een glazen urn uit Tripoli opn
- ieuw gerestaureerd\, dankzij steun van het Nico en Riekie Bijnsdorp Glasfo
- nds.\\nhttps://www.rmo.nl/tentoonstellingen/tijdelijke-tentoonstellingen/g
- lazen-urn-uit-tripoli/
-URL:https://www.rmo.nl/tentoonstellingen/tijdelijke-tentoonstellingen/glaze
- n-urn-uit-tripoli/
-CATEGORIES:Museum,Leiden
-END:VEVENT
-BEGIN:VEVENT
 UID:museum-0cdd581d280d@hermes.museumtracker
-DTSTAMP:20261210T101014Z
+DTSTAMP:20261217T101206Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261221
-SUMMARY:Last 2 weeks: Al Nisa / النساء - Foam
+SUMMARY:Last week: Al Nisa / النساء - Foam
 LOCATION:Foam\, Amsterdam
 DESCRIPTION:At MAQAM\, the group exhibition Al Nisa / النساء brings togethe
  r the work of multiple artists.\\nhttps://www.foam.org/events/middle-east-
@@ -38,7 +23,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-0cdd581d280d-ld@hermes.museumtracker
-DTSTAMP:20261210T101014Z
+DTSTAMP:20261217T101206Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Last day: Al Nisa / النساء - Foam
@@ -51,7 +36,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-554bbf38c26b-ld@hermes.museumtracker
-DTSTAMP:20261210T101014Z
+DTSTAMP:20261217T101206Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Last day: Foam x Middle East Archive - Foam
@@ -62,20 +47,8 @@ URL:https://www.foam.org/events/middle-east-archive
 CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
-UID:museum-554bbf38c26b-lw@hermes.museumtracker
-DTSTAMP:20261210T101014Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Last week: Foam x Middle East Archive - Foam
-LOCATION:Foam\, Amsterdam
-DESCRIPTION:Exhibition at Mercatorplein and MAQAM with work from the Middle
-  East Archive.\\nhttps://www.foam.org/events/middle-east-archive
-URL:https://www.foam.org/events/middle-east-archive
-CATEGORIES:Museum,Amsterdam
-END:VEVENT
-BEGIN:VEVENT
 UID:museum-477566ee0707-ld@hermes.museumtracker
-DTSTAMP:20261210T101014Z
+DTSTAMP:20261217T101206Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Last day: Blik op Bloemen - Centraal Museum
@@ -88,7 +61,7 @@ CATEGORIES:Museum,Utrecht
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-477566ee0707-lw@hermes.museumtracker
-DTSTAMP:20261210T101014Z
+DTSTAMP:20261217T101206Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Last week: Blik op Bloemen - Centraal Museum
@@ -101,10 +74,10 @@ CATEGORIES:Museum,Utrecht
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-4491a50c6546@hermes.museumtracker
-DTSTAMP:20261210T101014Z
+DTSTAMP:20261217T101206Z
 DTSTART;VALUE=DATE:20251018
 DTEND;VALUE=DATE:20270101
-SUMMARY:Last 3 weeks: K-pop: A Snapshot - Museum Volkenkunde
+SUMMARY:Last 2 weeks: K-pop: A Snapshot - Museum Volkenkunde
 LOCATION:Museum Volkenkunde\, Leiden
 DESCRIPTION:De esthetiek\, storytelling en culturele impact van K-pop\, aan
   de hand van albums\, fotokaarten en merchandise (verlengd).\\nhttps://lei
@@ -116,7 +89,7 @@ CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-4491a50c6546-ld@hermes.museumtracker
-DTSTAMP:20261210T101014Z
+DTSTAMP:20261217T101206Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Last day: K-pop: A Snapshot - Museum Volkenkunde
@@ -131,7 +104,7 @@ CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-cea188238904-ld@hermes.museumtracker
-DTSTAMP:20261210T101014Z
+DTSTAMP:20261217T101206Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Last day: Museum Murals - Museum de Fundatie
@@ -143,7 +116,7 @@ CATEGORIES:Museum,Zwolle
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-cea188238904-lw@hermes.museumtracker
-DTSTAMP:20261210T101014Z
+DTSTAMP:20261217T101206Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Last week: Museum Murals - Museum de Fundatie
@@ -155,7 +128,7 @@ CATEGORIES:Museum,Zwolle
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-4d785de83764-ld@hermes.museumtracker
-DTSTAMP:20261210T101014Z
+DTSTAMP:20261217T101206Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Last day: Reflections on Fashion: 75 Years - Kunstmuseum Den Haag
@@ -167,7 +140,7 @@ CATEGORIES:Museum,Den Haag
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-4d785de83764-lw@hermes.museumtracker
-DTSTAMP:20261210T101014Z
+DTSTAMP:20261217T101206Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Last week: Reflections on Fashion: 75 Years - Kunstmuseum Den Haag
@@ -179,7 +152,7 @@ CATEGORIES:Museum,Den Haag
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-1981166df78d-ld@hermes.museumtracker
-DTSTAMP:20261210T101014Z
+DTSTAMP:20261217T101206Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Last day: Tijd voor Papoea - Museum Volkenkunde
@@ -192,7 +165,7 @@ CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-1981166df78d-lw@hermes.museumtracker
-DTSTAMP:20261210T101014Z
+DTSTAMP:20261217T101206Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Last week: Tijd voor Papoea - Museum Volkenkunde
@@ -205,7 +178,7 @@ CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-23413e2d53ec-ld@hermes.museumtracker
-DTSTAMP:20261210T101014Z
+DTSTAMP:20261217T101206Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Last day: Yuki Kihara: Darwin in Paradise Camp - Museum Volkenkunde
@@ -219,7 +192,7 @@ CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-23413e2d53ec-lw@hermes.museumtracker
-DTSTAMP:20261210T101014Z
+DTSTAMP:20261217T101206Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Last week: Yuki Kihara: Darwin in Paradise Camp - Museum Volkenkund
@@ -234,10 +207,11 @@ CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-9b65b92ed2f9@hermes.museumtracker
-DTSTAMP:20261210T101014Z
+DTSTAMP:20261217T101206Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20270104
-SUMMARY:Last month: Van Gogh\, al onze schilderijen - Kröller-Müller Museum
+SUMMARY:Last 3 weeks: Van Gogh\, al onze schilderijen - Kröller-Müller Muse
+ um
 LOCATION:Kröller-Müller Museum\, Otterlo
 DESCRIPTION:Voor het eerst sinds 1984 zie je alle 88 schilderijen van Vince
  nt van Gogh (1853-1890) uit de Kröller-Müllercollectie.\\nhttps://www.krol
@@ -248,7 +222,7 @@ CATEGORIES:Museum,Otterlo
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-9b65b92ed2f9-ld@hermes.museumtracker
-DTSTAMP:20261210T101014Z
+DTSTAMP:20261217T101206Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Last day: Van Gogh\, al onze schilderijen - Kröller-Müller Museum
@@ -262,10 +236,10 @@ CATEGORIES:Museum,Otterlo
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-29f3c26b9a51@hermes.museumtracker
-DTSTAMP:20261210T101014Z
+DTSTAMP:20261217T101206Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20270105
-SUMMARY:Last month: Yoshitoshi. Master of the Moon - Van Gogh Museum
+SUMMARY:Last 3 weeks: Yoshitoshi. Master of the Moon - Van Gogh Museum
 LOCATION:Van Gogh Museum\, Amsterdam
 DESCRIPTION:One hundred prints\, one hundred stories\, and always the moon.
  \\nhttps://www.vangoghmuseum.nl/en/visit/whats-on/exhibitions/yoshitoshi-m
@@ -276,7 +250,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-29f3c26b9a51-ld@hermes.museumtracker
-DTSTAMP:20261210T101014Z
+DTSTAMP:20261217T101206Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Last day: Yoshitoshi. Master of the Moon - Van Gogh Museum
@@ -286,6 +260,178 @@ DESCRIPTION:One hundred prints\, one hundred stories\, and always the moon.
  aster-of-the-moon
 URL:https://www.vangoghmuseum.nl/en/visit/whats-on/exhibitions/yoshitoshi-m
  aster-of-the-moon
+CATEGORIES:Museum,Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-bf110307d514-ld@hermes.museumtracker
+DTSTAMP:20261217T101206Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Last day: Carlijn Kingma. De machinerie van de volkshuisvesting - S
+ inger Laren
+LOCATION:Singer Laren\, Laren
+DESCRIPTION:Kingma's monumental drawing on the Dutch housing market.\\nhttp
+ s://www.singerlaren.nl/nl/agenda/carlijn-kingma-de-machinerie-van-de-volks
+ huisvesting-mdyw
+URL:https://www.singerlaren.nl/nl/agenda/carlijn-kingma-de-machinerie-van-d
+ e-volkshuisvesting-mdyw
+CATEGORIES:Museum,Laren
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-bf110307d514-lw@hermes.museumtracker
+DTSTAMP:20261217T101206Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Last week: Carlijn Kingma. De machinerie van de volkshuisvesting - 
+ Singer Laren
+LOCATION:Singer Laren\, Laren
+DESCRIPTION:Kingma's monumental drawing on the Dutch housing market.\\nhttp
+ s://www.singerlaren.nl/nl/agenda/carlijn-kingma-de-machinerie-van-de-volks
+ huisvesting-mdyw
+URL:https://www.singerlaren.nl/nl/agenda/carlijn-kingma-de-machinerie-van-d
+ e-volkshuisvesting-mdyw
+CATEGORIES:Museum,Laren
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-8b8958f3cc2d@hermes.museumtracker
+DTSTAMP:20261217T101206Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20270111
+SUMMARY:Last month: Playing House - Groninger Museum
+LOCATION:Groninger Museum\, Groningen
+DESCRIPTION:'Playing House' gaat over de regels waarmee kinderen opgroeien 
+ en over de regels die het waard zijn om te breken.\\nhttps://www.groninger
+ museum.nl/playing-house
+URL:https://www.groningermuseum.nl/playing-house
+CATEGORIES:Museum,Groningen
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-8b8958f3cc2d-ld@hermes.museumtracker
+DTSTAMP:20261217T101206Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Last day: Playing House - Groninger Museum
+LOCATION:Groninger Museum\, Groningen
+DESCRIPTION:'Playing House' gaat over de regels waarmee kinderen opgroeien 
+ en over de regels die het waard zijn om te breken.\\nhttps://www.groninger
+ museum.nl/playing-house
+URL:https://www.groningermuseum.nl/playing-house
+CATEGORIES:Museum,Groningen
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-af55fc9b05a5@hermes.museumtracker
+DTSTAMP:20261217T101206Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20270111
+SUMMARY:Last month: Keramikos Carrier Bag - Groninger Museum
+LOCATION:Groninger Museum\, Groningen
+DESCRIPTION:Deze tentoonstelling viert de aankoop van 'Keramikos 2' door Gr
+ oninger Museum\, een gezamenlijk project van Matthew Lutz-Kinoy en Natsuko
+  Uchino\, bestaande uit meer dan 300 keramische serviesstukken en bijbehor
+ ende tafelkleden.\\nhttps://www.groningermuseum.nl/keramikos-carrier-bag
+URL:https://www.groningermuseum.nl/keramikos-carrier-bag
+CATEGORIES:Museum,Groningen
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-af55fc9b05a5-ld@hermes.museumtracker
+DTSTAMP:20261217T101206Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Last day: Keramikos Carrier Bag - Groninger Museum
+LOCATION:Groninger Museum\, Groningen
+DESCRIPTION:Deze tentoonstelling viert de aankoop van 'Keramikos 2' door Gr
+ oninger Museum\, een gezamenlijk project van Matthew Lutz-Kinoy en Natsuko
+  Uchino\, bestaande uit meer dan 300 keramische serviesstukken en bijbehor
+ ende tafelkleden.\\nhttps://www.groningermuseum.nl/keramikos-carrier-bag
+URL:https://www.groningermuseum.nl/keramikos-carrier-bag
+CATEGORIES:Museum,Groningen
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-bfdced20da63@hermes.museumtracker
+DTSTAMP:20261217T101206Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20270111
+SUMMARY:Last month: Whistler. Dandy and Disruptor - Van Gogh Museum
+LOCATION:Van Gogh Museum\, Amsterdam
+DESCRIPTION:The first retrospective in the Netherlands devoted to the remar
+ kable artist James McNeill Whistler.\\nhttps://www.vangoghmuseum.nl/en/vis
+ it/whats-on/exhibitions/whistler
+URL:https://www.vangoghmuseum.nl/en/visit/whats-on/exhibitions/whistler
+CATEGORIES:Museum,Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-bfdced20da63-ld@hermes.museumtracker
+DTSTAMP:20261217T101206Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Last day: Whistler. Dandy and Disruptor - Van Gogh Museum
+LOCATION:Van Gogh Museum\, Amsterdam
+DESCRIPTION:The first retrospective in the Netherlands devoted to the remar
+ kable artist James McNeill Whistler.\\nhttps://www.vangoghmuseum.nl/en/vis
+ it/whats-on/exhibitions/whistler
+URL:https://www.vangoghmuseum.nl/en/visit/whats-on/exhibitions/whistler
+CATEGORIES:Museum,Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-f230fbc36c60@hermes.museumtracker
+DTSTAMP:20261217T101206Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20270111
+SUMMARY:Last month: Merlijn Hooijsma in West-Australië - Singer Laren
+LOCATION:Singer Laren\, Laren
+DESCRIPTION:Fotograaf Merlijn Hooijsma (1999) is de winnaar van de John & M
+ arine van Vlissingen Art Foundation Prijs 2026\; over de reis en het werk 
+ wordt een boek en een tentoonstelling gemaakt (Van den Brink Galerij).\\nh
+ ttps://www.singerlaren.nl/nl/agenda/merlijn-hooijsma-in-west-australie-f1m
+ v
+URL:https://www.singerlaren.nl/nl/agenda/merlijn-hooijsma-in-west-australie
+ -f1mv
+CATEGORIES:Museum,Laren
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-f230fbc36c60-ld@hermes.museumtracker
+DTSTAMP:20261217T101206Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Last day: Merlijn Hooijsma in West-Australië - Singer Laren
+LOCATION:Singer Laren\, Laren
+DESCRIPTION:Fotograaf Merlijn Hooijsma (1999) is de winnaar van de John & M
+ arine van Vlissingen Art Foundation Prijs 2026\; over de reis en het werk 
+ wordt een boek en een tentoonstelling gemaakt (Van den Brink Galerij).\\nh
+ ttps://www.singerlaren.nl/nl/agenda/merlijn-hooijsma-in-west-australie-f1m
+ v
+URL:https://www.singerlaren.nl/nl/agenda/merlijn-hooijsma-in-west-australie
+ -f1mv
+CATEGORIES:Museum,Laren
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-089b9f377a5d@hermes.museumtracker
+DTSTAMP:20261217T101206Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20270111
+SUMMARY:Last month: The Best Dutch Book Designs 2025 - Stedelijk Museum
+LOCATION:Stedelijk Museum\, Amsterdam
+DESCRIPTION:The Stedelijk presents the Dutch Book Designs from the previous
+  year\, showcasing the full spectrum of disciplines and elements that make
+  up contemporary Dutch book design.\\nhttps://www.stedelijk.nl/en/exhibiti
+ ons/The-Best-Dutch-Book-Designs-2025
+URL:https://www.stedelijk.nl/en/exhibitions/The-Best-Dutch-Book-Designs-202
+ 5
+CATEGORIES:Museum,Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-089b9f377a5d-ld@hermes.museumtracker
+DTSTAMP:20261217T101206Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Last day: The Best Dutch Book Designs 2025 - Stedelijk Museum
+LOCATION:Stedelijk Museum\, Amsterdam
+DESCRIPTION:The Stedelijk presents the Dutch Book Designs from the previous
+  year\, showcasing the full spectrum of disciplines and elements that make
+  up contemporary Dutch book design.\\nhttps://www.stedelijk.nl/en/exhibiti
+ ons/The-Best-Dutch-Book-Designs-2025
+URL:https://www.stedelijk.nl/en/exhibitions/The-Best-Dutch-Book-Designs-202
+ 5
 CATEGORIES:Museum,Amsterdam
 END:VEVENT
 END:VCALENDAR

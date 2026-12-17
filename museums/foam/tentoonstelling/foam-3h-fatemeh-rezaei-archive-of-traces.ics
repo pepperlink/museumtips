@@ -4,8 +4,9 @@ PRODID:-//Museumtips//Exhibition//NL
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:museumtips-foam-3h-fatemeh-rezaei-archive-of-traces@museumtips.pepperlink.nl
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270408
 SUMMARY:Foam 3h: Fatemeh Rezaei – Archive of Traces - Foam
 LOCATION:Foam\, Amsterdam
 DESCRIPTION:Foam 3h presentation by photographer Fatemeh Rezaei\, opening 4

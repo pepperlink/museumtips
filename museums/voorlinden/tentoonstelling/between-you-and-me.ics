@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//NL
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-between-you-and-me@museumtips.pepperlink.nl
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20280110
+SUMMARY:Between You and Me - Voorlinden
+LOCATION:Voorlinden\, Wassenaar
+DESCRIPTION:Collection exhibition with work by Kader Attia\, Louise Bourgeo
+ is\, Damien Hirst and Herwig Illegems.\nhttps://www.voorlinden.nl/tentoons
+ telling/between-you-and-me/
+URL:https://www.voorlinden.nl/tentoonstelling/between-you-and-me/
+END:VEVENT
+END:VCALENDAR
