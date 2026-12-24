@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//NL
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-elise-van-der-linden@museumtips.pepperlink.nl
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270927
+SUMMARY:Elise van der Linden - Museum de Fundatie
+LOCATION:Museum de Fundatie\, Zwolle
+DESCRIPTION:https://museumdefundatie.nl/nl/te-zien/elise-van-der-linden
+URL:https://museumdefundatie.nl/nl/te-zien/elise-van-der-linden
+END:VEVENT
+END:VCALENDAR

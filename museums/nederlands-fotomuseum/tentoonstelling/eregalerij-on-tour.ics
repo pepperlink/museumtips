@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//NL
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-eregalerij-on-tour@museumtips.pepperlink.nl
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270208
+SUMMARY:Eregalerij on Tour - Nederlands Fotomuseum
+LOCATION:Nederlands Fotomuseum\, Rotterdam
+DESCRIPTION:Tot 7 februari zijn twaalf foto’s uit de Eregalerij van de Nede
+ rlandse fotografie in het land te zien\, op plekken als buurthuizen\, fest
+ ivals en sportverenigingen.\nhttps://nederlandsfotomuseum.nl/nu-te-zien/er
+ egalerij-on-tour/
+URL:https://nederlandsfotomuseum.nl/nu-te-zien/eregalerij-on-tour/
+END:VEVENT
+END:VCALENDAR

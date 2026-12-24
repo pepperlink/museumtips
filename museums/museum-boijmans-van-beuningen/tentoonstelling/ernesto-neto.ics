@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//NL
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-ernesto-neto@museumtips.pepperlink.nl
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270920
+SUMMARY:ERNESTO NETO - Museum Boijmans Van Beuningen (Depot)
+LOCATION:Museum Boijmans Van Beuningen (Depot)\, Rotterdam
+DESCRIPTION:https://www.boijmans.nl/en/see-and-do/exhibitions-at-the-depot/
+ ernesto-neto
+URL:https://www.boijmans.nl/en/see-and-do/exhibitions-at-the-depot/ernesto-
+ neto
+END:VEVENT
+END:VCALENDAR

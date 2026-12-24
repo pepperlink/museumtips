@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//NL
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-dans@museumtips.pepperlink.nl
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20280320
+SUMMARY:DANS! - Museum de Fundatie
+LOCATION:Museum de Fundatie\, Zwolle
+DESCRIPTION:https://museumdefundatie.nl/nl/te-zien/dans
+URL:https://museumdefundatie.nl/nl/te-zien/dans
+END:VEVENT
+END:VCALENDAR

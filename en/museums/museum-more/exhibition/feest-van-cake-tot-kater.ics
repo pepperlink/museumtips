@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-feest-van-cake-tot-kater@museumtips.pepperlink.nl
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270906
+SUMMARY:Feest! Van cake tot kater - Museum MORE
+LOCATION:Museum MORE\, Ruurlo
+DESCRIPTION:Jubileumtentoonstelling: in 2027 bestaat Museum MORE Ruurlo tie
+ n jaar.\nhttps://www.moreruurlo.nl/tentoonstellingen/feest-van-cake-tot-ka
+ ter
+URL:https://www.moreruurlo.nl/tentoonstellingen/feest-van-cake-tot-kater
+END:VEVENT
+END:VCALENDAR

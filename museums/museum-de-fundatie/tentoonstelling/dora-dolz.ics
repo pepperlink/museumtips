@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//NL
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-dora-dolz@museumtips.pepperlink.nl
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20280329
+SUMMARY:Dora Dolz - Museum de Fundatie
+LOCATION:Museum de Fundatie\, Heino
+DESCRIPTION:https://museumdefundatie.nl/nl/te-zien/dora-dolz
+URL:https://museumdefundatie.nl/nl/te-zien/dora-dolz
+END:VEVENT
+END:VCALENDAR

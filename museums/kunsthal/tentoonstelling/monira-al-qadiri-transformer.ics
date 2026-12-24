@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//NL
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-monira-al-qadiri-transformer@museumtips.pepperlink.nl
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270621
+SUMMARY:Monira Al Qadiri\, Transformer - Kunsthal
+LOCATION:Kunsthal\, Rotterdam
+DESCRIPTION:https://kunsthal.nl/en/exhibitions/monira-al-qadiri/
+URL:https://kunsthal.nl/en/exhibitions/monira-al-qadiri/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//NL
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-erika-giovanna-klien@museumtips.pepperlink.nl
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270927
+SUMMARY:Erika Giovanna Klien - Museum de Fundatie
+LOCATION:Museum de Fundatie\, Zwolle
+DESCRIPTION:https://museumdefundatie.nl/nl/te-zien/erika-giovanna-klien
+URL:https://museumdefundatie.nl/nl/te-zien/erika-giovanna-klien
+END:VEVENT
+END:VCALENDAR

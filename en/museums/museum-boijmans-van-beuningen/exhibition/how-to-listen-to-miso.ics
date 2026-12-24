@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-how-to-listen-to-miso@museumtips.pepperlink.nl
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20280101
+SUMMARY:How to Listen to Miso - Museum Boijmans Van Beuningen (Depot)
+LOCATION:Museum Boijmans Van Beuningen (Depot)\, Rotterdam
+DESCRIPTION:Exhibition with works from the Rabobank Art Collection on the D
+ epot&#39;s 4th floor.\nhttps://www.boijmans.nl/en/see-and-do/exhibitions-at-th
+ e-depot/how-to-listen-to-miso
+URL:https://www.boijmans.nl/en/see-and-do/exhibitions-at-the-depot/how-to-l
+ isten-to-miso
+END:VEVENT
+END:VCALENDAR
