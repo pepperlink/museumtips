@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "compiled": "2026-12-17",
+ "compiled": "2026-12-24",
  "museums": [
   {
    "name": "Bonnefantenmuseum",
@@ -2583,6 +2583,106 @@
    "museum": "Voorlinden",
    "city": "Wassenaar",
    "slug": "between-you-and-me"
+  },
+  {
+   "title": "How to Listen to Miso",
+   "start": null,
+   "end": "2027-12-31",
+   "description": "Exhibition with works from the Rabobank Art Collection on the Depot's 4th floor.",
+   "url": "https://www.boijmans.nl/en/see-and-do/exhibitions-at-the-depot/how-to-listen-to-miso",
+   "museum": "Museum Boijmans Van Beuningen (Depot)",
+   "city": "Rotterdam",
+   "slug": "how-to-listen-to-miso"
+  },
+  {
+   "title": "ERNESTO NETO",
+   "start": "2027-04-17",
+   "end": "2027-09-19",
+   "description": "",
+   "url": "https://www.boijmans.nl/en/see-and-do/exhibitions-at-the-depot/ernesto-neto",
+   "museum": "Museum Boijmans Van Beuningen (Depot)",
+   "city": "Rotterdam",
+   "slug": "ernesto-neto"
+  },
+  {
+   "title": "Research on the Rails - Persian Ceramics",
+   "start": "2027-02-13",
+   "end": null,
+   "description": "",
+   "url": "https://www.boijmans.nl/en/see-and-do/exhibitions-at-the-depot/research-on-the-rails-persian-ceramics",
+   "museum": "Museum Boijmans Van Beuningen (Depot)",
+   "city": "Rotterdam",
+   "slug": "research-on-the-rails-persian-ceramics"
+  },
+  {
+   "title": "Monira Al Qadiri, Transformer",
+   "start": "2027-02-26",
+   "end": "2027-06-20",
+   "description": "",
+   "url": "https://kunsthal.nl/en/exhibitions/monira-al-qadiri/",
+   "museum": "Kunsthal",
+   "city": "Rotterdam",
+   "slug": "monira-al-qadiri-transformer"
+  },
+  {
+   "title": "Eregalerij on Tour",
+   "start": null,
+   "end": "2027-02-07",
+   "description": "Tot 7 februari zijn twaalf foto’s uit de Eregalerij van de Nederlandse fotografie in het land te zien, op plekken als buurthuizen, festivals en sportverenigingen.",
+   "url": "https://nederlandsfotomuseum.nl/nu-te-zien/eregalerij-on-tour/",
+   "museum": "Nederlands Fotomuseum",
+   "city": "Rotterdam",
+   "slug": "eregalerij-on-tour"
+  },
+  {
+   "title": "Dora Dolz",
+   "start": "2027-04-17",
+   "end": "2028-03-28",
+   "description": "",
+   "url": "https://museumdefundatie.nl/nl/te-zien/dora-dolz",
+   "museum": "Museum de Fundatie",
+   "city": "Heino",
+   "slug": "dora-dolz"
+  },
+  {
+   "title": "Elise van der Linden",
+   "start": "2027-05-23",
+   "end": "2027-09-26",
+   "description": "",
+   "url": "https://museumdefundatie.nl/nl/te-zien/elise-van-der-linden",
+   "museum": "Museum de Fundatie",
+   "city": "Zwolle",
+   "slug": "elise-van-der-linden"
+  },
+  {
+   "title": "Erika Giovanna Klien",
+   "start": "2027-05-29",
+   "end": "2027-09-26",
+   "description": "",
+   "url": "https://museumdefundatie.nl/nl/te-zien/erika-giovanna-klien",
+   "museum": "Museum de Fundatie",
+   "city": "Zwolle",
+   "slug": "erika-giovanna-klien"
+  },
+  {
+   "title": "DANS!",
+   "start": "2027-10-09",
+   "end": "2028-03-19",
+   "description": "",
+   "url": "https://museumdefundatie.nl/nl/te-zien/dans",
+   "museum": "Museum de Fundatie",
+   "city": "Zwolle",
+   "slug": "dans"
+  },
+  {
+   "title": "Feest! Van cake tot kater",
+   "start": "2027-02-14",
+   "end": "2027-09-05",
+   "description": "Jubileumtentoonstelling: in 2027 bestaat Museum MORE Ruurlo tien jaar.",
+   "url": "https://www.moreruurlo.nl/tentoonstellingen/feest-van-cake-tot-kater",
+   "museum": "Museum MORE",
+   "city": "Ruurlo",
+   "slug": "feest-van-cake-tot-kater"
   }
  ]
 }

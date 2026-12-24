@@ -9,46 +9,8 @@ X-WR-CALDESC:Temporary exhibitions at Dutch museums, updated weekly. Subscr
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:museum-0cdd581d280d@hermes.museumtracker
-DTSTAMP:20261217T101206Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261221
-SUMMARY:Last week: Al Nisa / النساء - Foam
-LOCATION:Foam\, Amsterdam
-DESCRIPTION:At MAQAM\, the group exhibition Al Nisa / النساء brings togethe
- r the work of multiple artists.\\nhttps://www.foam.org/events/middle-east-
- archive
-URL:https://www.foam.org/events/middle-east-archive
-CATEGORIES:Museum,Amsterdam
-END:VEVENT
-BEGIN:VEVENT
-UID:museum-0cdd581d280d-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Last day: Al Nisa / النساء - Foam
-LOCATION:Foam\, Amsterdam
-DESCRIPTION:At MAQAM\, the group exhibition Al Nisa / النساء brings togethe
- r the work of multiple artists.\\nhttps://www.foam.org/events/middle-east-
- archive
-URL:https://www.foam.org/events/middle-east-archive
-CATEGORIES:Museum,Amsterdam
-END:VEVENT
-BEGIN:VEVENT
-UID:museum-554bbf38c26b-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Last day: Foam x Middle East Archive - Foam
-LOCATION:Foam\, Amsterdam
-DESCRIPTION:Exhibition at Mercatorplein and MAQAM with work from the Middle
-  East Archive.\\nhttps://www.foam.org/events/middle-east-archive
-URL:https://www.foam.org/events/middle-east-archive
-CATEGORIES:Museum,Amsterdam
-END:VEVENT
-BEGIN:VEVENT
 UID:museum-477566ee0707-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Last day: Blik op Bloemen - Centraal Museum
@@ -61,7 +23,7 @@ CATEGORIES:Museum,Utrecht
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-477566ee0707-lw@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Last week: Blik op Bloemen - Centraal Museum
@@ -74,10 +36,10 @@ CATEGORIES:Museum,Utrecht
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-4491a50c6546@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20251018
 DTEND;VALUE=DATE:20270101
-SUMMARY:Last 2 weeks: K-pop: A Snapshot - Museum Volkenkunde
+SUMMARY:Last week: K-pop: A Snapshot - Museum Volkenkunde
 LOCATION:Museum Volkenkunde\, Leiden
 DESCRIPTION:De esthetiek\, storytelling en culturele impact van K-pop\, aan
   de hand van albums\, fotokaarten en merchandise (verlengd).\\nhttps://lei
@@ -89,7 +51,7 @@ CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-4491a50c6546-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Last day: K-pop: A Snapshot - Museum Volkenkunde
@@ -104,7 +66,7 @@ CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-cea188238904-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Last day: Museum Murals - Museum de Fundatie
@@ -116,7 +78,7 @@ CATEGORIES:Museum,Zwolle
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-cea188238904-lw@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Last week: Museum Murals - Museum de Fundatie
@@ -128,7 +90,7 @@ CATEGORIES:Museum,Zwolle
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-4d785de83764-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Last day: Reflections on Fashion: 75 Years - Kunstmuseum Den Haag
@@ -140,7 +102,7 @@ CATEGORIES:Museum,Den Haag
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-4d785de83764-lw@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Last week: Reflections on Fashion: 75 Years - Kunstmuseum Den Haag
@@ -152,7 +114,7 @@ CATEGORIES:Museum,Den Haag
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-1981166df78d-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Last day: Tijd voor Papoea - Museum Volkenkunde
@@ -165,7 +127,7 @@ CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-1981166df78d-lw@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Last week: Tijd voor Papoea - Museum Volkenkunde
@@ -178,7 +140,7 @@ CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-23413e2d53ec-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Last day: Yuki Kihara: Darwin in Paradise Camp - Museum Volkenkunde
@@ -192,7 +154,7 @@ CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-23413e2d53ec-lw@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Last week: Yuki Kihara: Darwin in Paradise Camp - Museum Volkenkund
@@ -207,10 +169,10 @@ CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-9b65b92ed2f9@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20270104
-SUMMARY:Last 3 weeks: Van Gogh\, al onze schilderijen - Kröller-Müller Muse
+SUMMARY:Last 2 weeks: Van Gogh\, al onze schilderijen - Kröller-Müller Muse
  um
 LOCATION:Kröller-Müller Museum\, Otterlo
 DESCRIPTION:Voor het eerst sinds 1984 zie je alle 88 schilderijen van Vince
@@ -222,7 +184,7 @@ CATEGORIES:Museum,Otterlo
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-9b65b92ed2f9-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Last day: Van Gogh\, al onze schilderijen - Kröller-Müller Museum
@@ -236,10 +198,10 @@ CATEGORIES:Museum,Otterlo
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-29f3c26b9a51@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20270105
-SUMMARY:Last 3 weeks: Yoshitoshi. Master of the Moon - Van Gogh Museum
+SUMMARY:Last 2 weeks: Yoshitoshi. Master of the Moon - Van Gogh Museum
 LOCATION:Van Gogh Museum\, Amsterdam
 DESCRIPTION:One hundred prints\, one hundred stories\, and always the moon.
  \\nhttps://www.vangoghmuseum.nl/en/visit/whats-on/exhibitions/yoshitoshi-m
@@ -250,7 +212,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-29f3c26b9a51-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Last day: Yoshitoshi. Master of the Moon - Van Gogh Museum
@@ -264,7 +226,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-bf110307d514-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Last day: Carlijn Kingma. De machinerie van de volkshuisvesting - S
@@ -279,7 +241,7 @@ CATEGORIES:Museum,Laren
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-bf110307d514-lw@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Last week: Carlijn Kingma. De machinerie van de volkshuisvesting - 
@@ -294,10 +256,10 @@ CATEGORIES:Museum,Laren
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-8b8958f3cc2d@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20270111
-SUMMARY:Last month: Playing House - Groninger Museum
+SUMMARY:Last 3 weeks: Playing House - Groninger Museum
 LOCATION:Groninger Museum\, Groningen
 DESCRIPTION:'Playing House' gaat over de regels waarmee kinderen opgroeien 
  en over de regels die het waard zijn om te breken.\\nhttps://www.groninger
@@ -307,7 +269,7 @@ CATEGORIES:Museum,Groningen
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-8b8958f3cc2d-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Last day: Playing House - Groninger Museum
@@ -320,10 +282,10 @@ CATEGORIES:Museum,Groningen
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-af55fc9b05a5@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20270111
-SUMMARY:Last month: Keramikos Carrier Bag - Groninger Museum
+SUMMARY:Last 3 weeks: Keramikos Carrier Bag - Groninger Museum
 LOCATION:Groninger Museum\, Groningen
 DESCRIPTION:Deze tentoonstelling viert de aankoop van 'Keramikos 2' door Gr
  oninger Museum\, een gezamenlijk project van Matthew Lutz-Kinoy en Natsuko
@@ -334,7 +296,7 @@ CATEGORIES:Museum,Groningen
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-af55fc9b05a5-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Last day: Keramikos Carrier Bag - Groninger Museum
@@ -348,10 +310,10 @@ CATEGORIES:Museum,Groningen
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-bfdced20da63@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20270111
-SUMMARY:Last month: Whistler. Dandy and Disruptor - Van Gogh Museum
+SUMMARY:Last 3 weeks: Whistler. Dandy and Disruptor - Van Gogh Museum
 LOCATION:Van Gogh Museum\, Amsterdam
 DESCRIPTION:The first retrospective in the Netherlands devoted to the remar
  kable artist James McNeill Whistler.\\nhttps://www.vangoghmuseum.nl/en/vis
@@ -361,7 +323,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-bfdced20da63-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Last day: Whistler. Dandy and Disruptor - Van Gogh Museum
@@ -374,10 +336,10 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-f230fbc36c60@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20270111
-SUMMARY:Last month: Merlijn Hooijsma in West-Australië - Singer Laren
+SUMMARY:Last 3 weeks: Merlijn Hooijsma in West-Australië - Singer Laren
 LOCATION:Singer Laren\, Laren
 DESCRIPTION:Fotograaf Merlijn Hooijsma (1999) is de winnaar van de John & M
  arine van Vlissingen Art Foundation Prijs 2026\; over de reis en het werk 
@@ -390,7 +352,7 @@ CATEGORIES:Museum,Laren
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-f230fbc36c60-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Last day: Merlijn Hooijsma in West-Australië - Singer Laren
@@ -406,10 +368,10 @@ CATEGORIES:Museum,Laren
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-089b9f377a5d@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20270111
-SUMMARY:Last month: The Best Dutch Book Designs 2025 - Stedelijk Museum
+SUMMARY:Last 3 weeks: The Best Dutch Book Designs 2025 - Stedelijk Museum
 LOCATION:Stedelijk Museum\, Amsterdam
 DESCRIPTION:The Stedelijk presents the Dutch Book Designs from the previous
   year\, showcasing the full spectrum of disciplines and elements that make
@@ -421,7 +383,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-089b9f377a5d-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Last day: The Best Dutch Book Designs 2025 - Stedelijk Museum
@@ -436,10 +398,10 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-afba8cda19d6@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260704
 DTEND;VALUE=DATE:20270118
-SUMMARY:Gilbert & George. Drifters - Kröller-Müller Museum
+SUMMARY:Last month: Gilbert & George. Drifters - Kröller-Müller Museum
 LOCATION:Kröller-Müller Museum\, Otterlo
 DESCRIPTION:Gilbert & George: Drifters in de beeldentuin en het museum.\\nh
  ttps://krollermuller.nl/nl/nu-te-doen/tentoonstellingen/gilbert-and-george
@@ -450,7 +412,7 @@ CATEGORIES:Museum,Otterlo
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-afba8cda19d6-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Last day: Gilbert & George. Drifters - Kröller-Müller Museum
@@ -464,10 +426,10 @@ CATEGORIES:Museum,Otterlo
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-58c748d38be7@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20270118
-SUMMARY:Yayoi Kusama - Stedelijk Museum
+SUMMARY:Last month: Yayoi Kusama - Stedelijk Museum
 LOCATION:Stedelijk Museum\, Amsterdam
 DESCRIPTION:Starting from September 11\, a landmark retrospective of Yayoi 
  Kusama\, one of the most influential and pioneering artists of the 20th an
@@ -478,7 +440,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-58c748d38be7-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Last day: Yayoi Kusama - Stedelijk Museum
@@ -492,10 +454,10 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-037ea16d77aa@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20270118
-SUMMARY:Willem de Kooning at work - Rijksmuseum
+SUMMARY:Last month: Willem de Kooning at work - Rijksmuseum
 LOCATION:Rijksmuseum\, Amsterdam
 DESCRIPTION:One hundred years ago\, Willem de Kooning left the Netherlands 
  for a new life in New York\, where he became one of the most influential a
@@ -507,7 +469,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-037ea16d77aa-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Last day: Willem de Kooning at work - Rijksmuseum
@@ -522,10 +484,10 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-6915e89175ab@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20270118
-SUMMARY:Document Netherlands: New Energy - Rijksmuseum
+SUMMARY:Last month: Document Netherlands: New Energy - Rijksmuseum
 LOCATION:Rijksmuseum\, Amsterdam
 DESCRIPTION:Kadir van Lohuizen photographs the energy transition on and aro
  und the North Sea.\\nhttps://www.rijksmuseum.nl/en/whats-on/exhibitions/do
@@ -536,7 +498,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-6915e89175ab-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Last day: Document Netherlands: New Energy - Rijksmuseum
@@ -550,10 +512,11 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-4a2ac0e2a483@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20270118
-SUMMARY:Adam Pendleton — Some Wild Kind of Language - Stedelijk Museum
+SUMMARY:Last month: Adam Pendleton — Some Wild Kind of Language - Stedelijk
+  Museum
 LOCATION:Stedelijk Museum\, Amsterdam
 DESCRIPTION:Starting in October 2026\, Some Wild Kind of Language\, Adam Pe
  ndleton’s first museum exhibition in the Netherlands\, will be on view.\\n
@@ -563,7 +526,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-4a2ac0e2a483-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Last day: Adam Pendleton — Some Wild Kind of Language - Stedelijk M
@@ -577,10 +540,10 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-7b875328e11a@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20270118
-SUMMARY:Theater Rotterdam (Sur)render - Kunsthal
+SUMMARY:Last month: Theater Rotterdam (Sur)render - Kunsthal
 LOCATION:Kunsthal\, Rotterdam
 DESCRIPTION:Kunsthal Rotterdam and Theater Rotterdam translate Alida Dors's
   performance (Sur)render into an immersive exhibition in which you become 
@@ -592,7 +555,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-7b875328e11a-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Last day: Theater Rotterdam (Sur)render - Kunsthal
@@ -607,10 +570,10 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-503a9b401874@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20270121
-SUMMARY:Hailun Ma: Hometown - Foam
+SUMMARY:Last month: Hailun Ma: Hometown - Foam
 LOCATION:Foam\, Amsterdam
 DESCRIPTION:In September 2026\, Hailun Ma presents her first major solo exh
  ibition outside China\, inviting visitors into a world where fashion becom
@@ -620,7 +583,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-503a9b401874-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Last day: Hailun Ma: Hometown - Foam
@@ -633,10 +596,11 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-acbdd7162a19@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260217
 DTEND;VALUE=DATE:20270124
-SUMMARY:Kunsthal Inside/Out: Sabine Marcelis - Continuum - Kunsthal
+SUMMARY:Last month: Kunsthal Inside/Out: Sabine Marcelis - Continuum - Kuns
+ thal
 LOCATION:Kunsthal\, Rotterdam
 DESCRIPTION:Architectural intervention by Rotterdam designer Sabine Marceli
  s.\\nhttps://www.kunsthal.nl/en/plan-your-visit/exhibitions/kunsthal-insid
@@ -647,7 +611,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-acbdd7162a19-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Last day: Kunsthal Inside/Out: Sabine Marcelis - Continuum - Kunsth
@@ -662,7 +626,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-32208c3ad7f5@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20270201
 SUMMARY:Eva Besnyö: The Liberated Camera - Fotomuseum Den Haag
@@ -675,7 +639,7 @@ CATEGORIES:Museum,Den Haag
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-32208c3ad7f5-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Last day: Eva Besnyö: The Liberated Camera - Fotomuseum Den Haag
@@ -688,7 +652,7 @@ CATEGORIES:Museum,Den Haag
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-7b00f6d9794f@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20270201
 SUMMARY:Nadav Kander: The edge of things - Foam
@@ -701,7 +665,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-7b00f6d9794f-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Last day: Nadav Kander: The edge of things - Foam
@@ -714,7 +678,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-e53e23b746e7@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20270201
 SUMMARY:A Chair and You - Kunsthal
@@ -727,7 +691,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-e53e23b746e7-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Last day: A Chair and You - Kunsthal
@@ -740,7 +704,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-6298ce80da8a@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20270207
 SUMMARY:Kleur bekennen - Museum Arnhem
@@ -753,7 +717,7 @@ CATEGORIES:Museum,Arnhem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-6298ce80da8a-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Last day: Kleur bekennen - Museum Arnhem
@@ -766,7 +730,7 @@ CATEGORIES:Museum,Arnhem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-e715833af4a5-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Last day: Research on track - Van Gogh's Poplars near Nuenen - Muse
@@ -781,7 +745,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-e715833af4a5-lw@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Last week: Research on track - Van Gogh's Poplars near Nuenen - Mus
@@ -796,7 +760,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-1933d454bf73@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260705
 DTEND;VALUE=DATE:20270208
 SUMMARY:Sam Drukker: De ouder wordende mens - Museum MORE
@@ -810,7 +774,7 @@ CATEGORIES:Museum,Ruurlo
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-1933d454bf73-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Last day: Sam Drukker: De ouder wordende mens - Museum MORE
@@ -824,7 +788,7 @@ CATEGORIES:Museum,Ruurlo
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-350734f34bc7@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20270208
 SUMMARY:REDBAD: de legendarische koning - Fries Museum
@@ -837,7 +801,7 @@ CATEGORIES:Museum,Leeuwarden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-350734f34bc7-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Last day: REDBAD: de legendarische koning - Fries Museum
@@ -850,7 +814,7 @@ CATEGORIES:Museum,Leeuwarden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-30fb743257d1@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20270208
 SUMMARY:Drawn: Rotterdam! Night Work - Kunsthal
@@ -865,7 +829,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-30fb743257d1-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Last day: Drawn: Rotterdam! Night Work - Kunsthal
@@ -880,7 +844,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-6153fe07d554@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20270208
 SUMMARY:Maya Inès Touam: Belongings - Huis Marseille
@@ -894,7 +858,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-6153fe07d554-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Last day: Maya Inès Touam: Belongings - Huis Marseille
@@ -908,7 +872,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-074b959923ab@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20270208
 SUMMARY:Andrzej Steinbach: Hier - Huis Marseille
@@ -921,7 +885,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-074b959923ab-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Last day: Andrzej Steinbach: Hier - Huis Marseille
@@ -934,7 +898,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-51058791e2ab@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20270208
 SUMMARY:Adolphe de Meyer: The Substance of a Venetian Dream - Huis Marseill
@@ -948,7 +912,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-51058791e2ab-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Last day: Adolphe de Meyer: The Substance of a Venetian Dream - Hui
@@ -962,7 +926,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-c36f88749a1b@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20270208
 SUMMARY:Bezieling - Museum Arnhem
@@ -972,7 +936,7 @@ CATEGORIES:Museum,Arnhem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-c36f88749a1b-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Last day: Bezieling - Museum Arnhem
@@ -982,7 +946,7 @@ CATEGORIES:Museum,Arnhem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-9d0873bedcfe@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20270208
 SUMMARY:Manual Labour - Nederlands Fotomuseum
@@ -995,7 +959,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-9d0873bedcfe-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Last day: Manual Labour - Nederlands Fotomuseum
@@ -1007,8 +971,36 @@ URL:https://nederlandsfotomuseum.nl/nu-te-zien/manual-labour/
 CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
+UID:museum-11788e5c5fdc-ld@hermes.museumtracker
+DTSTAMP:20261224T101200Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Last day: Eregalerij on Tour - Nederlands Fotomuseum
+LOCATION:Nederlands Fotomuseum\, Rotterdam
+DESCRIPTION:Tot 7 februari zijn twaalf foto’s uit de Eregalerij van de Nede
+ rlandse fotografie in het land te zien\, op plekken als buurthuizen\, fest
+ ivals en sportverenigingen.\\nhttps://nederlandsfotomuseum.nl/nu-te-zien/e
+ regalerij-on-tour/
+URL:https://nederlandsfotomuseum.nl/nu-te-zien/eregalerij-on-tour/
+CATEGORIES:Museum,Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-11788e5c5fdc-lw@hermes.museumtracker
+DTSTAMP:20261224T101200Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Last week: Eregalerij on Tour - Nederlands Fotomuseum
+LOCATION:Nederlands Fotomuseum\, Rotterdam
+DESCRIPTION:Tot 7 februari zijn twaalf foto’s uit de Eregalerij van de Nede
+ rlandse fotografie in het land te zien\, op plekken als buurthuizen\, fest
+ ivals en sportverenigingen.\\nhttps://nederlandsfotomuseum.nl/nu-te-zien/e
+ regalerij-on-tour/
+URL:https://nederlandsfotomuseum.nl/nu-te-zien/eregalerij-on-tour/
+CATEGORIES:Museum,Rotterdam
+END:VEVENT
+BEGIN:VEVENT
 UID:museum-fede08c4e4bc-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Last day: Base Line: Music Meets Art - Kunstmuseum Den Haag
@@ -1020,7 +1012,7 @@ CATEGORIES:Museum,Den Haag
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-fede08c4e4bc-lw@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Last week: Base Line: Music Meets Art - Kunstmuseum Den Haag
@@ -1032,7 +1024,7 @@ CATEGORIES:Museum,Den Haag
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-1dd5a572a98f@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20270215
 SUMMARY:Herman Kruyder. Expressionist van de ziel - Singer Laren
@@ -1047,7 +1039,7 @@ CATEGORIES:Museum,Laren
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-1dd5a572a98f-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Last day: Herman Kruyder. Expressionist van de ziel - Singer Laren
@@ -1062,7 +1054,7 @@ CATEGORIES:Museum,Laren
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-161a2296bc2b@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20270215
 SUMMARY:Chez Matisse - Masterpieces from Centre Pompidou - H'ART Museum (ex
@@ -1076,7 +1068,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-161a2296bc2b-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Last day: Chez Matisse - Masterpieces from Centre Pompidou - H'ART 
@@ -1090,7 +1082,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-b6e62ab52ff2@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20270222
 SUMMARY:Museum als Zonnewijzer - Van Abbemuseum
@@ -1105,7 +1097,7 @@ CATEGORIES:Museum,Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-b6e62ab52ff2-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Last day: Museum als Zonnewijzer - Van Abbemuseum
@@ -1120,7 +1112,7 @@ CATEGORIES:Museum,Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-eb00c6a85b18@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20270301
 SUMMARY:Sigmar Polke – Het weten van de kleuren - De Pont Museum
@@ -1134,7 +1126,7 @@ CATEGORIES:Museum,Tilburg
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-eb00c6a85b18-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Last day: Sigmar Polke – Het weten van de kleuren - De Pont Museum
@@ -1148,7 +1140,7 @@ CATEGORIES:Museum,Tilburg
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-2932e230ca7c@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20270301
 SUMMARY:Matthew Monahan – Left Hand Path - De Pont Museum
@@ -1163,7 +1155,7 @@ CATEGORIES:Museum,Tilburg
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-2932e230ca7c-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Last day: Matthew Monahan – Left Hand Path - De Pont Museum
@@ -1178,7 +1170,7 @@ CATEGORIES:Museum,Tilburg
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-4065e0bfa821@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20270301
 SUMMARY:Bárbara Wagner & Benjamin de Burca – Future of Yesterday - De Pont 
@@ -1194,7 +1186,7 @@ CATEGORIES:Museum,Tilburg
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-4065e0bfa821-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Last day: Bárbara Wagner & Benjamin de Burca – Future of Yesterday 
@@ -1210,7 +1202,7 @@ CATEGORIES:Museum,Tilburg
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-002b290f6db3@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20270301
 SUMMARY:Signac - Symphony of Colours - Kunsthal
@@ -1225,7 +1217,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-002b290f6db3-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Last day: Signac - Symphony of Colours - Kunsthal
@@ -1240,7 +1232,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-7de29420b4f3@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20270301
 SUMMARY:Humus Blues - Singer Laren
@@ -1253,7 +1245,7 @@ CATEGORIES:Museum,Laren
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-7de29420b4f3-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Last day: Humus Blues - Singer Laren
@@ -1266,7 +1258,7 @@ CATEGORIES:Museum,Laren
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-ca04094d2844@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20270301
 SUMMARY:Hals-Rembrandt - Frans Hals Museum
@@ -1279,7 +1271,7 @@ CATEGORIES:Museum,Haarlem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-ca04094d2844-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Last day: Hals-Rembrandt - Frans Hals Museum
@@ -1292,7 +1284,7 @@ CATEGORIES:Museum,Haarlem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-73851f1a6b0e@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20270301
 SUMMARY:Junk Space - Museum MORE
@@ -1307,7 +1299,7 @@ CATEGORIES:Museum,Gorssel
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-73851f1a6b0e-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Last day: Junk Space - Museum MORE
@@ -1322,7 +1314,7 @@ CATEGORIES:Museum,Gorssel
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-df4641aa5184@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20270301
 SUMMARY:Violette Cornelius herontdekt - Nederlands Fotomuseum
@@ -1337,7 +1329,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-df4641aa5184-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Last day: Violette Cornelius herontdekt - Nederlands Fotomuseum
@@ -1352,7 +1344,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-bf52435690df@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270302
 SUMMARY:Hoşgeldin - Hier breken we samen brood - Van Abbemuseum
@@ -1366,7 +1358,7 @@ CATEGORIES:Museum,Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-bf52435690df-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Last day: Hoşgeldin - Hier breken we samen brood - Van Abbemuseum
@@ -1380,7 +1372,7 @@ CATEGORIES:Museum,Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-f3a43b15577d@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20270302
 SUMMARY:Forever for everyone - Rijksmuseum
@@ -1395,7 +1387,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-f3a43b15577d-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Last day: Forever for everyone - Rijksmuseum
@@ -1410,7 +1402,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-9d9c556b2449@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20270304
 SUMMARY:Myriam Boulos - Foam
@@ -1423,7 +1415,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-9d9c556b2449-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Last day: Myriam Boulos - Foam
@@ -1436,7 +1428,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-50b920a8d69d-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Last day: Mix & Match - Antonis Pittas - Kunstmuseum Den Haag
@@ -1449,7 +1441,7 @@ CATEGORIES:Museum,Den Haag
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-50b920a8d69d-lw@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Last week: Mix & Match - Antonis Pittas - Kunstmuseum Den Haag
@@ -1462,7 +1454,7 @@ CATEGORIES:Museum,Den Haag
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-2a7dc0e14297@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260329
 DTEND;VALUE=DATE:20270308
 SUMMARY:Vincent de Boer - Omgeven (Window of Opportunity) - Singer Laren
@@ -1474,7 +1466,7 @@ CATEGORIES:Museum,Laren
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-2a7dc0e14297-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Last day: Vincent de Boer - Omgeven (Window of Opportunity) - Singe
@@ -1487,7 +1479,7 @@ CATEGORIES:Museum,Laren
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-266c954aa3e8-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Last day: Schilder voor iedereen - Museum de Fundatie
@@ -1499,7 +1491,7 @@ CATEGORIES:Museum,Zwolle
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-266c954aa3e8-lw@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Last week: Schilder voor iedereen - Museum de Fundatie
@@ -1511,7 +1503,7 @@ CATEGORIES:Museum,Zwolle
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-36daed896f80@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20270308
 SUMMARY:Celebrating the Icons of Art - Voorlinden
@@ -1524,7 +1516,7 @@ CATEGORIES:Museum,Wassenaar
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-36daed896f80-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Last day: Celebrating the Icons of Art - Voorlinden
@@ -1537,7 +1529,7 @@ CATEGORIES:Museum,Wassenaar
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-f3cb68b35f30@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20270308
 SUMMARY:Henk Mual – Kunstenaar in drie werelden - Museum Arnhem
@@ -1551,7 +1543,7 @@ CATEGORIES:Museum,Arnhem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-f3cb68b35f30-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Last day: Henk Mual – Kunstenaar in drie werelden - Museum Arnhem
@@ -1565,7 +1557,7 @@ CATEGORIES:Museum,Arnhem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-8f545f714326@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20270308
 SUMMARY:Plastic Sea\, Perfect Storm - Kunsthal
@@ -1580,7 +1572,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-8f545f714326-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Last day: Plastic Sea\, Perfect Storm - Kunsthal
@@ -1595,7 +1587,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-fe9c9d8fda00@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20270308
 SUMMARY:Geen weg terug – Bé Thoden van Velzen - Museum de Fundatie
@@ -1608,7 +1600,7 @@ CATEGORIES:Museum,Zwolle
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-fe9c9d8fda00-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Last day: Geen weg terug – Bé Thoden van Velzen - Museum de Fundati
@@ -1622,7 +1614,7 @@ CATEGORIES:Museum,Zwolle
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-001cafc863e6@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20270315
 SUMMARY:Born to play: do & dare like an artist - Bonnefantenmuseum
@@ -1636,7 +1628,7 @@ CATEGORIES:Museum,Maastricht
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-001cafc863e6-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Last day: Born to play: do & dare like an artist - Bonnefantenmuseu
@@ -1651,7 +1643,7 @@ CATEGORIES:Museum,Maastricht
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-4a2b0448b213@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20270315
 SUMMARY:Dora Hitz - Een stem voor vrouwen in de kunst - De Buitenplaats
@@ -1663,7 +1655,7 @@ CATEGORIES:Museum,Eelde
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-4a2b0448b213-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Last day: Dora Hitz - Een stem voor vrouwen in de kunst - De Buiten
@@ -1676,7 +1668,7 @@ CATEGORIES:Museum,Eelde
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-695eb45973d6@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270318
 SUMMARY:Het tapijt van Vlaardingen - Rijksmuseum van Oudheden
@@ -1691,7 +1683,7 @@ CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-695eb45973d6-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Last day: Het tapijt van Vlaardingen - Rijksmuseum van Oudheden
@@ -1706,7 +1698,7 @@ CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-748f21fe8800@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260327
 DTEND;VALUE=DATE:20270322
 SUMMARY:WORN - Rijksmuseum
@@ -1718,7 +1710,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-748f21fe8800-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Last day: WORN - Rijksmuseum
@@ -1730,7 +1722,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-b54e60de4ec9@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20270322
 SUMMARY:Robert Zandvliet: Aan de oevers van de tijd - Fries Museum
@@ -1744,7 +1736,7 @@ CATEGORIES:Museum,Leeuwarden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-b54e60de4ec9-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Last day: Robert Zandvliet: Aan de oevers van de tijd - Fries Museu
@@ -1759,7 +1751,7 @@ CATEGORIES:Museum,Leeuwarden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-9c0b732ca814@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20250524
 DTEND;VALUE=DATE:20270322
 SUMMARY:Tina Farifteh: Toen ik de zon en de maan tegelijk zag - Fries Museu
@@ -1773,7 +1765,7 @@ CATEGORIES:Museum,Leeuwarden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-9c0b732ca814-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Last day: Tina Farifteh: Toen ik de zon en de maan tegelijk zag - F
@@ -1787,7 +1779,7 @@ CATEGORIES:Museum,Leeuwarden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-b37b1f142cd3@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20250524
 DTEND;VALUE=DATE:20270322
 SUMMARY:Voorbij de horizon - Fries Museum
@@ -1800,7 +1792,7 @@ CATEGORIES:Museum,Leeuwarden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-b37b1f142cd3-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Last day: Voorbij de horizon - Fries Museum
@@ -1813,7 +1805,7 @@ CATEGORIES:Museum,Leeuwarden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-20c163fcf7df@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20270322
 SUMMARY:Into the Woods - Museum MORE
@@ -1827,7 +1819,7 @@ CATEGORIES:Museum,Gorssel
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-20c163fcf7df-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Last day: Into the Woods - Museum MORE
@@ -1841,7 +1833,7 @@ CATEGORIES:Museum,Gorssel
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-fe39aa6584fb@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20270330
 SUMMARY:Marisol - Museum Boijmans Van Beuningen (Depot)
@@ -1854,7 +1846,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-fe39aa6584fb-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:Last day: Marisol - Museum Boijmans Van Beuningen (Depot)
@@ -1867,7 +1859,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-26521cd9e1a8@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20270330
 SUMMARY:Graffiti - Centraal Museum
@@ -1881,7 +1873,7 @@ CATEGORIES:Museum,Utrecht
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-26521cd9e1a8-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:Last day: Graffiti - Centraal Museum
@@ -1895,7 +1887,7 @@ CATEGORIES:Museum,Utrecht
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-b907f3e75966@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20270330
 SUMMARY:De wereld uitvergroot – Installatiekunst van Museum Arnhem - Museum
@@ -1910,7 +1902,7 @@ CATEGORIES:Museum,Arnhem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-b907f3e75966-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:Last day: De wereld uitvergroot – Installatiekunst van Museum Arnhe
@@ -1925,7 +1917,7 @@ CATEGORIES:Museum,Arnhem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-1fb32360273b@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260606
 DTEND;VALUE=DATE:20270402
 SUMMARY:Ayoung Kim (Dommelplein) - Van Abbemuseum
@@ -1937,7 +1929,7 @@ CATEGORIES:Museum,Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-1fb32360273b-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Last day: Ayoung Kim (Dommelplein) - Van Abbemuseum
@@ -1949,7 +1941,7 @@ CATEGORIES:Museum,Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-aebb66b5c85f@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260606
 DTEND;VALUE=DATE:20270402
 SUMMARY:Tentoonstelling Design Academy - Van Abbemuseum
@@ -1963,7 +1955,7 @@ CATEGORIES:Museum,Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-aebb66b5c85f-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Last day: Tentoonstelling Design Academy - Van Abbemuseum
@@ -1977,7 +1969,7 @@ CATEGORIES:Museum,Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-1dcd8488e66f@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20270405
 SUMMARY:kijk om je heen! (de Fundatie Collectie) - Museum de Fundatie
@@ -1989,7 +1981,7 @@ CATEGORIES:Museum,Zwolle
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-1dcd8488e66f-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Last day: kijk om je heen! (de Fundatie Collectie) - Museum de Fund
@@ -2002,7 +1994,7 @@ CATEGORIES:Museum,Zwolle
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-56a3ff28b4e2@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20250509
 DTEND;VALUE=DATE:20270405
 SUMMARY:De Weerd: mini Maas island on the forecourt - Bonnefantenmuseum
@@ -2016,7 +2008,7 @@ CATEGORIES:Museum,Maastricht
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-56a3ff28b4e2-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Last day: De Weerd: mini Maas island on the forecourt - Bonnefanten
@@ -2031,7 +2023,7 @@ CATEGORIES:Museum,Maastricht
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-140a5947f122@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20270405
 SUMMARY:Sarah Maple – Dubbelleven - Museum Arnhem
@@ -2045,7 +2037,7 @@ CATEGORIES:Museum,Arnhem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-140a5947f122-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Last day: Sarah Maple – Dubbelleven - Museum Arnhem
@@ -2059,7 +2051,7 @@ CATEGORIES:Museum,Arnhem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-e93df3749905@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20270405
 SUMMARY:Digital by Nature – de kunst van Miguel Chevalier - Museum de Funda
@@ -2074,7 +2066,7 @@ CATEGORIES:Museum,Zwolle
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-e93df3749905-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Last day: Digital by Nature – de kunst van Miguel Chevalier - Museu
@@ -2089,7 +2081,7 @@ CATEGORIES:Museum,Zwolle
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-261447e0a180@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20270405
 SUMMARY:DEEP DIVE – Natalia Domínguez Rangel - Museum de Fundatie
@@ -2102,7 +2094,7 @@ CATEGORIES:Museum,Zwolle
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-261447e0a180-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Last day: DEEP DIVE – Natalia Domínguez Rangel - Museum de Fundatie
@@ -2115,7 +2107,7 @@ CATEGORIES:Museum,Zwolle
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-250ca0cdf025@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20270405
 SUMMARY:Collaborative Artistic Practices - Proposals for the Museum Collect
@@ -2131,7 +2123,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-250ca0cdf025-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Last day: Collaborative Artistic Practices - Proposals for the Muse
@@ -2147,7 +2139,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-5a8de4272980@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20270405
 SUMMARY:Jan van der Kooi – Morgen maak ik mijn beste werk - Drents Museum
@@ -2161,7 +2153,7 @@ CATEGORIES:Museum,Assen
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-5a8de4272980-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Last day: Jan van der Kooi – Morgen maak ik mijn beste werk - Drent
@@ -2176,7 +2168,7 @@ CATEGORIES:Museum,Assen
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-a703f65c0ffd@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20270405
 SUMMARY:Shivangi Kalra – Met mijn ogen dicht - Drents Museum
@@ -2190,7 +2182,7 @@ CATEGORIES:Museum,Assen
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-a703f65c0ffd-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Last day: Shivangi Kalra – Met mijn ogen dicht - Drents Museum
@@ -2204,7 +2196,7 @@ CATEGORIES:Museum,Assen
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-ecd94fb9d0fb@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20270408
 SUMMARY:Foam 3h: Fatemeh Rezaei – Archive of Traces - Foam
@@ -2217,7 +2209,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-ecd94fb9d0fb-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Last day: Foam 3h: Fatemeh Rezaei – Archive of Traces - Foam
@@ -2230,7 +2222,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-8e9b6789b24e@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270412
 SUMMARY:Dag Nederland — Marwan Magroun - Nederlands Fotomuseum
@@ -2244,7 +2236,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-8e9b6789b24e-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Last day: Dag Nederland — Marwan Magroun - Nederlands Fotomuseum
@@ -2258,7 +2250,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-7eafb4eaa7b2@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20270412
 SUMMARY:Jip van den Toorn. Now That You're Here - Kunsthal
@@ -2273,7 +2265,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-7eafb4eaa7b2-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Last day: Jip van den Toorn. Now That You're Here - Kunsthal
@@ -2288,7 +2280,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-6b529b964f17@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270412
 SUMMARY:Li Yi-Fan. Screen Melancholy - Nederlands Fotomuseum
@@ -2301,7 +2293,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-6b529b964f17-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Last day: Li Yi-Fan. Screen Melancholy - Nederlands Fotomuseum
@@ -2314,7 +2306,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-30592cc0de2c@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20270426
 SUMMARY:On Thin Ice - Museum Boijmans Van Beuningen (Depot)
@@ -2329,7 +2321,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-30592cc0de2c-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Last day: On Thin Ice - Museum Boijmans Van Beuningen (Depot)
@@ -2344,7 +2336,7 @@ CATEGORIES:Museum,Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-585b5471edea@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260820
 DTEND;VALUE=DATE:20270501
 SUMMARY:Post/No/Bills #7: Kexin Hao - Anatomy of Obstruction - Stedelijk Mu
@@ -2358,7 +2350,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-585b5471edea-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Last day: Post/No/Bills #7: Kexin Hao - Anatomy of Obstruction - St
@@ -2372,7 +2364,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-8e7e81227c86@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20270510
 SUMMARY:The Architect & the Housewife - Groninger Museum
@@ -2386,7 +2378,7 @@ CATEGORIES:Museum,Groningen
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-8e7e81227c86-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Last day: The Architect & the Housewife - Groninger Museum
@@ -2400,7 +2392,7 @@ CATEGORIES:Museum,Groningen
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-7b0a54503c29@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20270510
 SUMMARY:The Convent of Pleasure - Groninger Museum
@@ -2414,7 +2406,7 @@ CATEGORIES:Museum,Groningen
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-7b0a54503c29-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Last day: The Convent of Pleasure - Groninger Museum
@@ -2428,7 +2420,7 @@ CATEGORIES:Museum,Groningen
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-b9b218096e63@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20270510
 SUMMARY:Angkor – Het mysterie van Cambodja - Drents Museum
@@ -2442,7 +2434,7 @@ CATEGORIES:Museum,Assen
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-b9b218096e63-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Last day: Angkor – Het mysterie van Cambodja - Drents Museum
@@ -2456,7 +2448,7 @@ CATEGORIES:Museum,Assen
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-a323cc22d753@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20270510
 SUMMARY:Kunst gemaakt met\, door en tegen AI - Museum Kranenburgh
@@ -2469,7 +2461,7 @@ CATEGORIES:Museum,Bergen NH
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-a323cc22d753-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Last day: Kunst gemaakt met\, door en tegen AI - Museum Kranenburgh
@@ -2482,7 +2474,7 @@ CATEGORIES:Museum,Bergen NH
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-e3ee847607a4@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20270510
 SUMMARY:Loes Riphagen: Van Coco tot snuitkever - Museum Kranenburgh
@@ -2495,7 +2487,7 @@ CATEGORIES:Museum,Bergen NH
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-e3ee847607a4-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Last day: Loes Riphagen: Van Coco tot snuitkever - Museum Kranenbur
@@ -2509,7 +2501,7 @@ CATEGORIES:Museum,Bergen NH
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-87a4a93375a4@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20270510
 SUMMARY:Adriaan van Dis en Harald Vlugt: Mijn kust - Museum Kranenburgh
@@ -2521,7 +2513,7 @@ CATEGORIES:Museum,Bergen NH
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-87a4a93375a4-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Last day: Adriaan van Dis en Harald Vlugt: Mijn kust - Museum Krane
@@ -2534,7 +2526,7 @@ CATEGORIES:Museum,Bergen NH
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-4a7684236c3e@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270518
 SUMMARY:Tess van Zalinge - keurslijf - Centraal Museum
@@ -2548,7 +2540,7 @@ CATEGORIES:Museum,Utrecht
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-4a7684236c3e-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
 SUMMARY:Last day: Tess van Zalinge - keurslijf - Centraal Museum
@@ -2562,7 +2554,7 @@ CATEGORIES:Museum,Utrecht
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-1bad7bae1325@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20270518
 SUMMARY:Kabinet | Jeanne Oosting Prijs 2026 - Museum MORE
@@ -2577,7 +2569,7 @@ CATEGORIES:Museum,Gorssel
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-1bad7bae1325-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
 SUMMARY:Last day: Kabinet | Jeanne Oosting Prijs 2026 - Museum MORE
@@ -2592,7 +2584,7 @@ CATEGORIES:Museum,Gorssel
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-9d0deb55b844@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20270518
 SUMMARY:Liefde en lust - Museum MORE
@@ -2606,7 +2598,7 @@ CATEGORIES:Museum,Gorssel
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-9d0deb55b844-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
 SUMMARY:Last day: Liefde en lust - Museum MORE
@@ -2620,7 +2612,7 @@ CATEGORIES:Museum,Gorssel
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-429e2f60aae8@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20270524
 SUMMARY:Ex Hibited - Kunstmuseum Den Haag
@@ -2633,7 +2625,7 @@ CATEGORIES:Museum,Den Haag
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-429e2f60aae8-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Last day: Ex Hibited - Kunstmuseum Den Haag
@@ -2646,7 +2638,7 @@ CATEGORIES:Museum,Den Haag
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-72b497e634ad@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270524
 SUMMARY:Drawing! - Rijksmuseum
@@ -2659,7 +2651,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-72b497e634ad-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Last day: Drawing! - Rijksmuseum
@@ -2672,7 +2664,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-ae529180e4f5@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20270528
 SUMMARY:Bibliotheektentoonstelling Constellaties van collectiviteit - Van A
@@ -2687,7 +2679,7 @@ CATEGORIES:Museum,Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-ae529180e4f5-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:Last day: Bibliotheektentoonstelling Constellaties van collectivite
@@ -2702,7 +2694,7 @@ CATEGORIES:Museum,Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-7e162bc8ef3d@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20270531
 SUMMARY:De Poptaschat: Fries zilver op wereldschaal - Fries Museum
@@ -2716,7 +2708,7 @@ CATEGORIES:Museum,Leeuwarden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-7e162bc8ef3d-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:Last day: De Poptaschat: Fries zilver op wereldschaal - Fries Museu
@@ -2731,7 +2723,7 @@ CATEGORIES:Museum,Leeuwarden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-fe4ae4b3f6af@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270531
 SUMMARY:Bram van Velde – Kleur als bevrijding - Singer Laren
@@ -2744,7 +2736,7 @@ CATEGORIES:Museum,Laren
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-fe4ae4b3f6af-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:Last day: Bram van Velde – Kleur als bevrijding - Singer Laren
@@ -2757,7 +2749,7 @@ CATEGORIES:Museum,Laren
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-92539e2ff186@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270607
 SUMMARY:Modernités! Matisse tot Bacon - Singer Laren
@@ -2770,7 +2762,7 @@ CATEGORIES:Museum,Laren
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-92539e2ff186-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:Last day: Modernités! Matisse tot Bacon - Singer Laren
@@ -2783,7 +2775,7 @@ CATEGORIES:Museum,Laren
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-8693c28e002d@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270607
 SUMMARY:Yorgos Lanthimos: Photographs - Foam
@@ -2796,7 +2788,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-8693c28e002d-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:Last day: Yorgos Lanthimos: Photographs - Foam
@@ -2809,7 +2801,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-61539a15c720@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270621
 SUMMARY:Eva Gonzalès. A New Perspective - Van Gogh Museum
@@ -2823,7 +2815,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-61539a15c720-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:Last day: Eva Gonzalès. A New Perspective - Van Gogh Museum
@@ -2837,7 +2829,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-ca1ac44a0c89@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270621
 SUMMARY:ABN AMRO Art Award 2026 — Hend Samir - Stedelijk Museum
@@ -2850,7 +2842,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-ca1ac44a0c89-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:Last day: ABN AMRO Art Award 2026 — Hend Samir - Stedelijk Museum
@@ -2863,7 +2855,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-40b9fae887d8@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270621
 SUMMARY:August Sander - Huis Marseille
@@ -2876,7 +2868,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-40b9fae887d8-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:Last day: August Sander - Huis Marseille
@@ -2888,8 +2880,28 @@ URL:https://huismarseille.nl/en/exhibitions/august-sander/
 CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
+UID:museum-cca52a369574@hermes.museumtracker
+DTSTAMP:20261224T101200Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270621
+SUMMARY:Monira Al Qadiri\, Transformer - Kunsthal
+LOCATION:Kunsthal\, Rotterdam
+URL:https://kunsthal.nl/en/exhibitions/monira-al-qadiri/
+CATEGORIES:Museum,Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-cca52a369574-ld@hermes.museumtracker
+DTSTAMP:20261224T101200Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Last day: Monira Al Qadiri\, Transformer - Kunsthal
+LOCATION:Kunsthal\, Rotterdam
+URL:https://kunsthal.nl/en/exhibitions/monira-al-qadiri/
+CATEGORIES:Museum,Rotterdam
+END:VEVENT
+BEGIN:VEVENT
 UID:museum-04ef865e7032-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 SUMMARY:Last day: Monsters en mythische wezens - Rijksmuseum van Oudheden
@@ -2903,7 +2915,7 @@ CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-04ef865e7032-lw@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:Last week: Monsters en mythische wezens - Rijksmuseum van Oudheden
@@ -2917,7 +2929,7 @@ CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-99b79707ba5a@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270628
 SUMMARY:Echo’s van oud Egypte - Rijksmuseum van Oudheden
@@ -2932,7 +2944,7 @@ CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-99b79707ba5a-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 SUMMARY:Last day: Echo’s van oud Egypte - Rijksmuseum van Oudheden
@@ -2947,7 +2959,7 @@ CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-b00eaafef362@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270628
 SUMMARY:The Whims of Guérard: A French Perspective on Japan - Van Gogh Muse
@@ -2962,7 +2974,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-b00eaafef362-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 SUMMARY:Last day: The Whims of Guérard: A French Perspective on Japan - Van
@@ -2977,7 +2989,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-81cbd301e3b5@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270712
 SUMMARY:Luc Tuymans — Silent Music - Stedelijk Museum
@@ -2990,7 +3002,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-81cbd301e3b5-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270711
 DTEND;VALUE=DATE:20270712
 SUMMARY:Last day: Luc Tuymans — Silent Music - Stedelijk Museum
@@ -3003,7 +3015,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-56dfc3dd6af7@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270802
 SUMMARY:Ibrahim Mahama — ZILIJAFA - Stedelijk Museum
@@ -3016,7 +3028,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-56dfc3dd6af7-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:Last day: Ibrahim Mahama — ZILIJAFA - Stedelijk Museum
@@ -3029,7 +3041,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-c703d9f8525c@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270816
 SUMMARY:Future Fashion - Kunstmuseum Den Haag
@@ -3042,7 +3054,7 @@ CATEGORIES:Museum,Den Haag
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-c703d9f8525c-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270816
 SUMMARY:Last day: Future Fashion - Kunstmuseum Den Haag
@@ -3055,7 +3067,7 @@ CATEGORIES:Museum,Den Haag
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-a35abf2f5bc9@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270823
 SUMMARY:Marc Chagall - Stedelijk Museum
@@ -3068,7 +3080,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-a35abf2f5bc9-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270823
 SUMMARY:Last day: Marc Chagall - Stedelijk Museum
@@ -3081,7 +3093,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-9d89b0862a23@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261002
 DTEND;VALUE=DATE:20270830
 SUMMARY:Zeker weten? - Teylers Museum
@@ -3094,7 +3106,7 @@ CATEGORIES:Museum,Haarlem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-9d89b0862a23-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270830
 SUMMARY:Last day: Zeker weten? - Teylers Museum
@@ -3107,7 +3119,7 @@ CATEGORIES:Museum,Haarlem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-0567322f9168@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270830
 SUMMARY:Oesters & citroenen - Frans Hals Museum
@@ -3121,7 +3133,7 @@ CATEGORIES:Museum,Haarlem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-0567322f9168-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270830
 SUMMARY:Last day: Oesters & citroenen - Frans Hals Museum
@@ -3135,7 +3147,7 @@ CATEGORIES:Museum,Haarlem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-abd99f1470d3@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20270902
 SUMMARY:Kunst op het plein: Ricardo van Eyk - Centraal Museum
@@ -3149,7 +3161,7 @@ CATEGORIES:Museum,Utrecht
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-abd99f1470d3-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Last day: Kunst op het plein: Ricardo van Eyk - Centraal Museum
@@ -3163,7 +3175,7 @@ CATEGORIES:Museum,Utrecht
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-b5be55353ca2@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20270902
 SUMMARY:Bart van der Leck / Charley Toorop - Kröller-Müller Museum
@@ -3179,7 +3191,7 @@ CATEGORIES:Museum,Otterlo
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-b5be55353ca2-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Last day: Bart van der Leck / Charley Toorop - Kröller-Müller Museu
@@ -3196,7 +3208,7 @@ CATEGORIES:Museum,Otterlo
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-1dfd33817e99@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20270906
 SUMMARY:Sami Art\, Land\, Power - Museum Volkenkunde
@@ -3209,7 +3221,7 @@ CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-1dfd33817e99-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
 SUMMARY:Last day: Sami Art\, Land\, Power - Museum Volkenkunde
@@ -3222,7 +3234,7 @@ CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-480f98505603@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20270906
 SUMMARY:Cooking from the Fridge - Bonnefantenmuseum
@@ -3236,7 +3248,7 @@ CATEGORIES:Museum,Maastricht
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-480f98505603-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
 SUMMARY:Last day: Cooking from the Fridge - Bonnefantenmuseum
@@ -3250,7 +3262,7 @@ CATEGORIES:Museum,Maastricht
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-d1618c8c1ea3@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270906
 SUMMARY:Sophie Calle – Something Missing? - De Pont Museum
@@ -3263,7 +3275,7 @@ CATEGORIES:Museum,Tilburg
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-d1618c8c1ea3-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
 SUMMARY:Last day: Sophie Calle – Something Missing? - De Pont Museum
@@ -3276,7 +3288,7 @@ CATEGORIES:Museum,Tilburg
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-c2d4ea2c6f92@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270906
 SUMMARY:Silvia Martes – ... has other plans for us - De Pont Museum
@@ -3289,7 +3301,7 @@ CATEGORIES:Museum,Tilburg
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-c2d4ea2c6f92-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
 SUMMARY:Last day: Silvia Martes – ... has other plans for us - De Pont Muse
@@ -3303,7 +3315,7 @@ CATEGORIES:Museum,Tilburg
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-bedf291ef5e0@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270906
 SUMMARY:Birds of a Feather | naoorlogse kunst uit de collectie - Kröller-Mü
@@ -3319,7 +3331,7 @@ CATEGORIES:Museum,Otterlo
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-bedf291ef5e0-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
 SUMMARY:Last day: Birds of a Feather | naoorlogse kunst uit de collectie - 
@@ -3335,7 +3347,7 @@ CATEGORIES:Museum,Otterlo
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-6732f1e1fa15@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270906
 SUMMARY:Olafur Eliasson - Voorlinden
@@ -3348,7 +3360,7 @@ CATEGORIES:Museum,Wassenaar
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-6732f1e1fa15-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
 SUMMARY:Last day: Olafur Eliasson - Voorlinden
@@ -3360,8 +3372,34 @@ URL:https://www.voorlinden.nl/tentoonstelling/olafur-eliasson/
 CATEGORIES:Museum,Wassenaar
 END:VEVENT
 BEGIN:VEVENT
+UID:museum-59e8e298f531@hermes.museumtracker
+DTSTAMP:20261224T101200Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270906
+SUMMARY:Feest! Van cake tot kater - Museum MORE
+LOCATION:Museum MORE\, Ruurlo
+DESCRIPTION:Jubileumtentoonstelling: in 2027 bestaat Museum MORE Ruurlo tie
+ n jaar.\\nhttps://www.moreruurlo.nl/tentoonstellingen/feest-van-cake-tot-k
+ ater
+URL:https://www.moreruurlo.nl/tentoonstellingen/feest-van-cake-tot-kater
+CATEGORIES:Museum,Ruurlo
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-59e8e298f531-ld@hermes.museumtracker
+DTSTAMP:20261224T101200Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Last day: Feest! Van cake tot kater - Museum MORE
+LOCATION:Museum MORE\, Ruurlo
+DESCRIPTION:Jubileumtentoonstelling: in 2027 bestaat Museum MORE Ruurlo tie
+ n jaar.\\nhttps://www.moreruurlo.nl/tentoonstellingen/feest-van-cake-tot-k
+ ater
+URL:https://www.moreruurlo.nl/tentoonstellingen/feest-van-cake-tot-kater
+CATEGORIES:Museum,Ruurlo
+END:VEVENT
+BEGIN:VEVENT
 UID:museum-cc9c59eeca07@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270913
 SUMMARY:Rembrandt and Titus\, Father and Son - Rijksmuseum
@@ -3376,7 +3414,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-cc9c59eeca07-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270913
 SUMMARY:Last day: Rembrandt and Titus\, Father and Son - Rijksmuseum
@@ -3391,7 +3429,7 @@ CATEGORIES:Museum,Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-7ce12a92b25f@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20270920
 SUMMARY:Hier & Nu - Museum Kranenburgh
@@ -3404,7 +3442,7 @@ CATEGORIES:Museum,Bergen
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-7ce12a92b25f-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270920
 SUMMARY:Last day: Hier & Nu - Museum Kranenburgh
@@ -3416,8 +3454,30 @@ URL:https://kranenburgh.nl/tentoonstelling/hier-nu/
 CATEGORIES:Museum,Bergen
 END:VEVENT
 BEGIN:VEVENT
+UID:museum-79e50a7a6325@hermes.museumtracker
+DTSTAMP:20261224T101200Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270920
+SUMMARY:ERNESTO NETO - Museum Boijmans Van Beuningen (Depot)
+LOCATION:Museum Boijmans Van Beuningen (Depot)\, Rotterdam
+URL:https://www.boijmans.nl/en/see-and-do/exhibitions-at-the-depot/ernesto-
+ neto
+CATEGORIES:Museum,Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-79e50a7a6325-ld@hermes.museumtracker
+DTSTAMP:20261224T101200Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Last day: ERNESTO NETO - Museum Boijmans Van Beuningen (Depot)
+LOCATION:Museum Boijmans Van Beuningen (Depot)\, Rotterdam
+URL:https://www.boijmans.nl/en/see-and-do/exhibitions-at-the-depot/ernesto-
+ neto
+CATEGORIES:Museum,Rotterdam
+END:VEVENT
+BEGIN:VEVENT
 UID:museum-fc930c5551ae@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270927
 SUMMARY:No Future – Linder - Museum de Fundatie
@@ -3429,7 +3489,7 @@ CATEGORIES:Museum,Zwolle
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-fc930c5551ae-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
 SUMMARY:Last day: No Future – Linder - Museum de Fundatie
@@ -3441,7 +3501,7 @@ CATEGORIES:Museum,Zwolle
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-a24303e79254@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270927
 SUMMARY:Jan Hendrik Weissenbruch. Hollands licht - Singer Laren
@@ -3456,7 +3516,7 @@ CATEGORIES:Museum,Laren
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-a24303e79254-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
 SUMMARY:Last day: Jan Hendrik Weissenbruch. Hollands licht - Singer Laren
@@ -3470,8 +3530,48 @@ URL:https://www.singerlaren.nl/nl/agenda/jan-hendrik-weissenbruch-hollands-
 CATEGORIES:Museum,Laren
 END:VEVENT
 BEGIN:VEVENT
+UID:museum-4e76449e7d0b@hermes.museumtracker
+DTSTAMP:20261224T101200Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270927
+SUMMARY:Elise van der Linden - Museum de Fundatie
+LOCATION:Museum de Fundatie\, Zwolle
+URL:https://museumdefundatie.nl/nl/te-zien/elise-van-der-linden
+CATEGORIES:Museum,Zwolle
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-4e76449e7d0b-ld@hermes.museumtracker
+DTSTAMP:20261224T101200Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Last day: Elise van der Linden - Museum de Fundatie
+LOCATION:Museum de Fundatie\, Zwolle
+URL:https://museumdefundatie.nl/nl/te-zien/elise-van-der-linden
+CATEGORIES:Museum,Zwolle
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-4f9025a0cf07@hermes.museumtracker
+DTSTAMP:20261224T101200Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270927
+SUMMARY:Erika Giovanna Klien - Museum de Fundatie
+LOCATION:Museum de Fundatie\, Zwolle
+URL:https://museumdefundatie.nl/nl/te-zien/erika-giovanna-klien
+CATEGORIES:Museum,Zwolle
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-4f9025a0cf07-ld@hermes.museumtracker
+DTSTAMP:20261224T101200Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Last day: Erika Giovanna Klien - Museum de Fundatie
+LOCATION:Museum de Fundatie\, Zwolle
+URL:https://museumdefundatie.nl/nl/te-zien/erika-giovanna-klien
+CATEGORIES:Museum,Zwolle
+END:VEVENT
+BEGIN:VEVENT
 UID:museum-c50bc3b58cec@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20271003
 SUMMARY:Hoe hoort het eigenlijk (niet)? - Museum Arnhem
@@ -3487,7 +3587,7 @@ CATEGORIES:Museum,Arnhem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-c50bc3b58cec-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20271002
 DTEND;VALUE=DATE:20271003
 SUMMARY:Last day: Hoe hoort het eigenlijk (niet)? - Museum Arnhem
@@ -3503,7 +3603,7 @@ CATEGORIES:Museum,Arnhem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-f3ab20fc98f4@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20271004
 SUMMARY:Symbio – Diana Scherer - Museum de Fundatie
@@ -3515,7 +3615,7 @@ CATEGORIES:Museum,Zwolle
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-f3ab20fc98f4-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20271003
 DTEND;VALUE=DATE:20271004
 SUMMARY:Last day: Symbio – Diana Scherer - Museum de Fundatie
@@ -3527,7 +3627,7 @@ CATEGORIES:Museum,Zwolle
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-85da0c03cec0-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
 SUMMARY:Last day: Tin - Rijksmuseum van Oudheden
@@ -3539,7 +3639,7 @@ CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-85da0c03cec0-lw@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20271224
 DTEND;VALUE=DATE:20271225
 SUMMARY:Last week: Tin - Rijksmuseum van Oudheden
@@ -3550,8 +3650,38 @@ URL:https://www.rmo.nl/tentoonstellingen/tijdelijke-tentoonstellingen/tin/
 CATEGORIES:Museum,Leiden
 END:VEVENT
 BEGIN:VEVENT
+UID:museum-11b5785dae4f-ld@hermes.museumtracker
+DTSTAMP:20261224T101200Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Last day: How to Listen to Miso - Museum Boijmans Van Beuningen (De
+ pot)
+LOCATION:Museum Boijmans Van Beuningen (Depot)\, Rotterdam
+DESCRIPTION:Exhibition with works from the Rabobank Art Collection on the D
+ epot's 4th floor.\\nhttps://www.boijmans.nl/en/see-and-do/exhibitions-at-t
+ he-depot/how-to-listen-to-miso
+URL:https://www.boijmans.nl/en/see-and-do/exhibitions-at-the-depot/how-to-l
+ isten-to-miso
+CATEGORIES:Museum,Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-11b5785dae4f-lw@hermes.museumtracker
+DTSTAMP:20261224T101200Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Last week: How to Listen to Miso - Museum Boijmans Van Beuningen (D
+ epot)
+LOCATION:Museum Boijmans Van Beuningen (Depot)\, Rotterdam
+DESCRIPTION:Exhibition with works from the Rabobank Art Collection on the D
+ epot's 4th floor.\\nhttps://www.boijmans.nl/en/see-and-do/exhibitions-at-t
+ he-depot/how-to-listen-to-miso
+URL:https://www.boijmans.nl/en/see-and-do/exhibitions-at-the-depot/how-to-l
+ isten-to-miso
+CATEGORIES:Museum,Rotterdam
+END:VEVENT
+BEGIN:VEVENT
 UID:museum-7c8adb113556@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20280110
 SUMMARY:Between You and Me - Voorlinden
@@ -3564,7 +3694,7 @@ CATEGORIES:Museum,Wassenaar
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-7c8adb113556-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20280109
 DTEND;VALUE=DATE:20280110
 SUMMARY:Last day: Between You and Me - Voorlinden
@@ -3577,7 +3707,7 @@ CATEGORIES:Museum,Wassenaar
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-0704376f7bbe@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20280131
 SUMMARY:Mondrian's final masterpieces to be reunited - Kunstmuseum Den Haag
@@ -3592,7 +3722,7 @@ CATEGORIES:Museum,Den Haag
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-0704376f7bbe-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20280130
 DTEND;VALUE=DATE:20280131
 SUMMARY:Last day: Mondrian's final masterpieces to be reunited - Kunstmuseu
@@ -3608,7 +3738,7 @@ CATEGORIES:Museum,Den Haag
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-bc94d492de13@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20280207
 SUMMARY:Een gevoel van ongeveer - Frans Hals Museum
@@ -3622,7 +3752,7 @@ CATEGORIES:Museum,Haarlem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-bc94d492de13-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20280206
 DTEND;VALUE=DATE:20280207
 SUMMARY:Last day: Een gevoel van ongeveer - Frans Hals Museum
@@ -3636,7 +3766,7 @@ CATEGORIES:Museum,Haarlem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-1648125cb592@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20280313
 SUMMARY:Nicolas Party - Voorlinden
@@ -3650,7 +3780,7 @@ CATEGORIES:Museum,Wassenaar
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-1648125cb592-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20280312
 DTEND;VALUE=DATE:20280313
 SUMMARY:Last day: Nicolas Party - Voorlinden
@@ -3663,8 +3793,48 @@ URL:https://www.voorlinden.nl/tentoonstelling/nicolas-party/
 CATEGORIES:Museum,Wassenaar
 END:VEVENT
 BEGIN:VEVENT
+UID:museum-4ecc29f5765b@hermes.museumtracker
+DTSTAMP:20261224T101200Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20280320
+SUMMARY:DANS! - Museum de Fundatie
+LOCATION:Museum de Fundatie\, Zwolle
+URL:https://museumdefundatie.nl/nl/te-zien/dans
+CATEGORIES:Museum,Zwolle
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-4ecc29f5765b-ld@hermes.museumtracker
+DTSTAMP:20261224T101200Z
+DTSTART;VALUE=DATE:20280319
+DTEND;VALUE=DATE:20280320
+SUMMARY:Last day: DANS! - Museum de Fundatie
+LOCATION:Museum de Fundatie\, Zwolle
+URL:https://museumdefundatie.nl/nl/te-zien/dans
+CATEGORIES:Museum,Zwolle
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-afb025a991bc@hermes.museumtracker
+DTSTAMP:20261224T101200Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20280329
+SUMMARY:Dora Dolz - Museum de Fundatie
+LOCATION:Museum de Fundatie\, Heino
+URL:https://museumdefundatie.nl/nl/te-zien/dora-dolz
+CATEGORIES:Museum,Heino
+END:VEVENT
+BEGIN:VEVENT
+UID:museum-afb025a991bc-ld@hermes.museumtracker
+DTSTAMP:20261224T101200Z
+DTSTART;VALUE=DATE:20280328
+DTEND;VALUE=DATE:20280329
+SUMMARY:Last day: Dora Dolz - Museum de Fundatie
+LOCATION:Museum de Fundatie\, Heino
+URL:https://museumdefundatie.nl/nl/te-zien/dora-dolz
+CATEGORIES:Museum,Heino
+END:VEVENT
+BEGIN:VEVENT
 UID:museum-4334e55c0a55-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20280604
 DTEND;VALUE=DATE:20280605
 SUMMARY:Last day: Context: Verborgen Verbanden - Van Abbemuseum
@@ -3677,7 +3847,7 @@ CATEGORIES:Museum,Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-4334e55c0a55-lw@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20280528
 DTEND;VALUE=DATE:20280529
 SUMMARY:Last week: Context: Verborgen Verbanden - Van Abbemuseum
@@ -3690,7 +3860,7 @@ CATEGORIES:Museum,Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-f54a6a1b6cde@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20250125
 DTEND;VALUE=DATE:20280731
 SUMMARY:Ont-moeten - Museum Arnhem
@@ -3702,7 +3872,7 @@ CATEGORIES:Museum,Arnhem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-f54a6a1b6cde-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20280730
 DTEND;VALUE=DATE:20280731
 SUMMARY:Last day: Ont-moeten - Museum Arnhem
@@ -3714,7 +3884,7 @@ CATEGORIES:Museum,Arnhem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-d3110adc765f@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20251025
 DTEND;VALUE=DATE:20290101
 SUMMARY:Nieuw licht - De Ploeg - Groninger Museum
@@ -3726,7 +3896,7 @@ CATEGORIES:Museum,Groningen
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-d3110adc765f-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20281231
 DTEND;VALUE=DATE:20290101
 SUMMARY:Last day: Nieuw licht - De Ploeg - Groninger Museum
@@ -3738,7 +3908,7 @@ CATEGORIES:Museum,Groningen
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-a8fcbe5bbaff@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20240911
 DTEND;VALUE=DATE:20290101
 SUMMARY:Beeldentuin - Museum Arnhem
@@ -3750,7 +3920,7 @@ CATEGORIES:Museum,Arnhem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-a8fcbe5bbaff-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20281231
 DTEND;VALUE=DATE:20290101
 SUMMARY:Last day: Beeldentuin - Museum Arnhem
@@ -3762,7 +3932,7 @@ CATEGORIES:Museum,Arnhem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-3c09cecf71a8@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20281006
 DTEND;VALUE=DATE:20290226
 SUMMARY:Else Berg - Frans Hals Museum
@@ -3774,7 +3944,7 @@ CATEGORIES:Museum,Haarlem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-3c09cecf71a8-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20290225
 DTEND;VALUE=DATE:20290226
 SUMMARY:Last day: Else Berg - Frans Hals Museum
@@ -3786,7 +3956,7 @@ CATEGORIES:Museum,Haarlem
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-e016d38f31fe@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260606
 DTEND;VALUE=DATE:20300503
 SUMMARY:Plug & Play: Studio Woensel West - Van Abbemuseum
@@ -3800,7 +3970,7 @@ CATEGORIES:Museum,Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-e016d38f31fe-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20300502
 DTEND;VALUE=DATE:20300503
 SUMMARY:Last day: Plug & Play: Studio Woensel West - Van Abbemuseum
@@ -3814,7 +3984,7 @@ CATEGORIES:Museum,Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-203f3f6b0c53@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260606
 DTEND;VALUE=DATE:20300503
 SUMMARY:Collectie als kosmos - Van Abbemuseum
@@ -3827,7 +3997,7 @@ CATEGORIES:Museum,Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-203f3f6b0c53-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20300502
 DTEND;VALUE=DATE:20300503
 SUMMARY:Last day: Collectie als kosmos - Van Abbemuseum
@@ -3840,7 +4010,7 @@ CATEGORIES:Museum,Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-b8e582a35c63@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260606
 DTEND;VALUE=DATE:20300503
 SUMMARY:Ad Minoliti - Feminist School of Painting (Dommelplein) - Van Abbem
@@ -3854,7 +4024,7 @@ CATEGORIES:Museum,Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-b8e582a35c63-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20300502
 DTEND;VALUE=DATE:20300503
 SUMMARY:Last day: Ad Minoliti - Feminist School of Painting (Dommelplein) -
@@ -3868,7 +4038,7 @@ CATEGORIES:Museum,Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-a996d73e0a49@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260606
 DTEND;VALUE=DATE:20300503
 SUMMARY:Forever Summer - Van Abbemuseum
@@ -3883,7 +4053,7 @@ CATEGORIES:Museum,Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-a996d73e0a49-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20300502
 DTEND;VALUE=DATE:20300503
 SUMMARY:Last day: Forever Summer - Van Abbemuseum
@@ -3898,7 +4068,7 @@ CATEGORIES:Museum,Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-f2374e7666e8@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260606
 DTEND;VALUE=DATE:20300503
 SUMMARY:Dommelplein - Van Abbemuseum
@@ -3910,7 +4080,7 @@ CATEGORIES:Museum,Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-f2374e7666e8-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20300502
 DTEND;VALUE=DATE:20300503
 SUMMARY:Last day: Dommelplein - Van Abbemuseum
@@ -3922,7 +4092,7 @@ CATEGORIES:Museum,Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-dc993d7d9d08@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20260606
 DTEND;VALUE=DATE:20300607
 SUMMARY:john gerrard - Ghost Feed (Dommelplein) - Van Abbemuseum
@@ -3935,7 +4105,7 @@ CATEGORIES:Museum,Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-dc993d7d9d08-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20300606
 DTEND;VALUE=DATE:20300607
 SUMMARY:Last day: john gerrard - Ghost Feed (Dommelplein) - Van Abbemuseum
@@ -3948,7 +4118,7 @@ CATEGORIES:Museum,Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-cb452d2dba68@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20231209
 DTEND;VALUE=DATE:20320101
 SUMMARY:De levens van Mata Hari - Fries Museum
@@ -3961,7 +4131,7 @@ CATEGORIES:Museum,Leeuwarden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-cb452d2dba68-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20311231
 DTEND;VALUE=DATE:20320101
 SUMMARY:Last day: De levens van Mata Hari - Fries Museum
@@ -3974,7 +4144,7 @@ CATEGORIES:Museum,Leeuwarden
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-fca2738e6094@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20241221
 DTEND;VALUE=DATE:20340106
 SUMMARY:Labyrinthia - Drents Museum
@@ -3986,7 +4156,7 @@ CATEGORIES:Museum,Assen
 END:VEVENT
 BEGIN:VEVENT
 UID:museum-fca2738e6094-ld@hermes.museumtracker
-DTSTAMP:20261217T101206Z
+DTSTAMP:20261224T101200Z
 DTSTART;VALUE=DATE:20340105
 DTEND;VALUE=DATE:20340106
 SUMMARY:Last day: Labyrinthia - Drents Museum
