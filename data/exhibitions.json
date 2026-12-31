@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "compiled": "2026-12-24",
+ "compiled": "2026-12-31",
  "museums": [
   {
    "name": "Bonnefantenmuseum",
@@ -2683,6 +2683,116 @@
    "museum": "Museum MORE",
    "city": "Ruurlo",
    "slug": "feest-van-cake-tot-kater"
+  },
+  {
+   "title": "The Apple of My Eye: Six Centuries of Children in Art",
+   "start": "2027-03-19",
+   "end": "2027-09-12",
+   "description": "Across six thematic chapters, the exhibition shows how children have been depicted in European art from the sixteenth century onwards.",
+   "url": "https://www.kunsthal.nl/en/exhibitions/apple-of-my-eye/",
+   "museum": "Kunsthal",
+   "city": "Rotterdam",
+   "slug": "the-apple-of-my-eye-six-centuries-of-children-in-art"
+  },
+  {
+   "title": "She Made It! Women in the National Art Collection",
+   "start": "2027-01-30",
+   "end": "2027-05-17",
+   "description": "Women make up only ten percent of the artists in the Cultural Heritage Agency of the Netherlands (RCE) collection; this show brings their work to the fore.",
+   "url": "https://www.kunsthal.nl/en/exhibitions/she-made-it/",
+   "museum": "Kunsthal",
+   "city": "Rotterdam",
+   "slug": "she-made-it-women-in-the-national-art-collection"
+  },
+  {
+   "title": "Van Dyck & Jordaens",
+   "start": "2026-10-16",
+   "end": "2028-03-26",
+   "description": "How Anthony van Dyck and Jacques Jordaens made a name for themselves alongside Peter Paul Rubens in Antwerp.",
+   "url": "https://www.boijmans.nl/en/see-and-do/exhibitions-at-the-depot/van-dyck-and-jordaens",
+   "museum": "Museum Boijmans Van Beuningen (Depot)",
+   "city": "Rotterdam",
+   "slug": "van-dyck-jordaens"
+  },
+  {
+   "title": "Souvenir Roses",
+   "start": "2027-04-10",
+   "end": "2027-09-12",
+   "description": "Paper souvenir flowers brought home by nineteenth-century travellers: beautiful on the outside, but hiding messages and images.",
+   "url": "https://www.boijmans.nl/en/see-and-do/exhibitions-at-the-depot/souvenir-roses",
+   "museum": "Museum Boijmans Van Beuningen (Depot)",
+   "city": "Rotterdam",
+   "slug": "souvenir-roses"
+  },
+  {
+   "title": "Women Donors",
+   "start": "2027-09-25",
+   "end": "2028-04-09",
+   "description": "The museum temporarily takes the name Museum Bachiene Van Beek, a tribute to three important women donors.",
+   "url": "https://www.boijmans.nl/en/see-and-do/exhibitions-at-the-depot/women-donors",
+   "museum": "Museum Boijmans Van Beuningen (Depot)",
+   "city": "Rotterdam",
+   "slug": "women-donors"
+  },
+  {
+   "title": "Depot Solo 2 - Tomo Campbell",
+   "start": "2027-10-16",
+   "end": "2028-03-26",
+   "description": "British artist Tomo Campbell's first solo exhibition in the Netherlands, taking old masters and tapestries as the starting point for around forty new paintings.",
+   "url": "https://www.boijmans.nl/en/see-and-do/exhibitions-at-the-depot/depot-solo-2-tomo-campbell",
+   "museum": "Museum Boijmans Van Beuningen (Depot)",
+   "city": "Rotterdam",
+   "slug": "depot-solo-2-tomo-campbell"
+  },
+  {
+   "title": "Fiona Lütjenhuis",
+   "start": "2027-04-24",
+   "end": "2028-03-05",
+   "description": null,
+   "url": "https://www.friesmuseum.nl/te-zien-en-te-doen/tentoonstellingen/fiona-lutjenhuis-2",
+   "museum": "Fries Museum",
+   "city": "Leeuwarden",
+   "slug": "fiona-lutjenhuis"
+  },
+  {
+   "title": "Geplukt geluk",
+   "start": "2027-07-03",
+   "end": "2028-03-01",
+   "description": null,
+   "url": "https://www.friesmuseum.nl/te-zien-en-te-doen/tentoonstellingen/geplukt-geluk",
+   "museum": "Fries Museum",
+   "city": "Leeuwarden",
+   "slug": "geplukt-geluk"
+  },
+  {
+   "title": "Koninklijk Fries Genootschap",
+   "start": "2027-05-29",
+   "end": "2028-05-21",
+   "description": null,
+   "url": "https://www.friesmuseum.nl/kfg",
+   "museum": "Fries Museum",
+   "city": "Leeuwarden",
+   "slug": "koninklijk-fries-genootschap"
+  },
+  {
+   "title": "Vasantha Yogananthan",
+   "start": "2027-06-04",
+   "end": "2027-08-25",
+   "description": "First survey exhibition of French artist Vasantha Yogananthan, premiering his new series Silver Hands, Summer's End alongside earlier series.",
+   "url": "https://www.foam.org/events/vasantha-yogananthan",
+   "museum": "Foam",
+   "city": "Amsterdam",
+   "slug": "vasantha-yogananthan"
+  },
+  {
+   "title": "Middle East Archive",
+   "start": "2027-06-18",
+   "end": "2027-08-25",
+   "description": "Foam and Middle East Archive present the rich visual narratives of the SWANA region in photography.",
+   "url": "https://www.foam.org/events/middle-east-archive-2027",
+   "museum": "Foam",
+   "city": "Amsterdam",
+   "slug": "middle-east-archive"
   }
  ]
 }
