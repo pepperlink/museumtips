@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-souvenir-roses@museumtips.pepperlink.nl
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270913
+SUMMARY:Souvenir Roses - Museum Boijmans Van Beuningen (Depot)
+LOCATION:Museum Boijmans Van Beuningen (Depot)\, Rotterdam
+DESCRIPTION:Paper souvenir flowers brought home by nineteenth-century trave
+ llers: beautiful on the outside\, but hiding messages and images.\nhttps:/
+ /www.boijmans.nl/en/see-and-do/exhibitions-at-the-depot/souvenir-roses
+URL:https://www.boijmans.nl/en/see-and-do/exhibitions-at-the-depot/souvenir
+ -roses
+END:VEVENT
+END:VCALENDAR

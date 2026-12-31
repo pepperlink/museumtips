@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//NL
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-middle-east-archive@museumtips.pepperlink.nl
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270826
+SUMMARY:Middle East Archive - Foam
+LOCATION:Foam\, Amsterdam
+DESCRIPTION:Foam and Middle East Archive present the rich visual narratives
+  of the SWANA region in photography.\nhttps://www.foam.org/events/middle-e
+ ast-archive-2027
+URL:https://www.foam.org/events/middle-east-archive-2027
+END:VEVENT
+END:VCALENDAR

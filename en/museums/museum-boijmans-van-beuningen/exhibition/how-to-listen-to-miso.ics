@@ -4,8 +4,8 @@ PRODID:-//Museumtips//Exhibition//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:museumtips-how-to-listen-to-miso@museumtips.pepperlink.nl
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20261224
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20280101
 SUMMARY:How to Listen to Miso - Museum Boijmans Van Beuningen (Depot)
 LOCATION:Museum Boijmans Van Beuningen (Depot)\, Rotterdam

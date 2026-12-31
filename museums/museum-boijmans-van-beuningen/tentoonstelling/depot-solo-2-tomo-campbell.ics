@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//NL
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-depot-solo-2-tomo-campbell@museumtips.pepperlink.nl
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20280327
+SUMMARY:Depot Solo 2 - Tomo Campbell - Museum Boijmans Van Beuningen (Depot
+ )
+LOCATION:Museum Boijmans Van Beuningen (Depot)\, Rotterdam
+DESCRIPTION:British artist Tomo Campbell&#39;s first solo exhibition in the Net
+ herlands\, taking old masters and tapestries as the starting point for aro
+ und forty new paintings.\nhttps://www.boijmans.nl/en/see-and-do/exhibition
+ s-at-the-depot/depot-solo-2-tomo-campbell
+URL:https://www.boijmans.nl/en/see-and-do/exhibitions-at-the-depot/depot-so
+ lo-2-tomo-campbell
+END:VEVENT
+END:VCALENDAR

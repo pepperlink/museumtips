@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//NL
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-geplukt-geluk@museumtips.pepperlink.nl
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20280302
+SUMMARY:Geplukt geluk - Fries Museum
+LOCATION:Fries Museum\, Leeuwarden
+DESCRIPTION:https://www.friesmuseum.nl/te-zien-en-te-doen/tentoonstellingen
+ /geplukt-geluk
+URL:https://www.friesmuseum.nl/te-zien-en-te-doen/tentoonstellingen/geplukt
+ -geluk
+END:VEVENT
+END:VCALENDAR

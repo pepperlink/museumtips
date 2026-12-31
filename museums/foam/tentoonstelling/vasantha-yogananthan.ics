@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//NL
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-vasantha-yogananthan@museumtips.pepperlink.nl
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270826
+SUMMARY:Vasantha Yogananthan - Foam
+LOCATION:Foam\, Amsterdam
+DESCRIPTION:First survey exhibition of French artist Vasantha Yogananthan\,
+  premiering his new series Silver Hands\, Summer&#39;s End alongside earlier s
+ eries.\nhttps://www.foam.org/events/vasantha-yogananthan
+URL:https://www.foam.org/events/vasantha-yogananthan
+END:VEVENT
+END:VCALENDAR

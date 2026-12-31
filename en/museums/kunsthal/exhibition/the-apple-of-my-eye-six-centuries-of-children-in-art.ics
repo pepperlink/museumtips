@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-the-apple-of-my-eye-six-centuries-of-children-in-art@museumtips.pepperlink.nl
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270913
+SUMMARY:The Apple of My Eye: Six Centuries of Children in Art - Kunsthal
+LOCATION:Kunsthal\, Rotterdam
+DESCRIPTION:Across six thematic chapters\, the exhibition shows how childre
+ n have been depicted in European art from the sixteenth century onwards.\n
+ https://www.kunsthal.nl/en/exhibitions/apple-of-my-eye/
+URL:https://www.kunsthal.nl/en/exhibitions/apple-of-my-eye/
+END:VEVENT
+END:VCALENDAR

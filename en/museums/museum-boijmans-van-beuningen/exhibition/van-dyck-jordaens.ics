@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-van-dyck-jordaens@museumtips.pepperlink.nl
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20280327
+SUMMARY:Van Dyck &amp; Jordaens - Museum Boijmans Van Beuningen (Depot)
+LOCATION:Museum Boijmans Van Beuningen (Depot)\, Rotterdam
+DESCRIPTION:How Anthony van Dyck and Jacques Jordaens made a name for thems
+ elves alongside Peter Paul Rubens in Antwerp.\nhttps://www.boijmans.nl/en/
+ see-and-do/exhibitions-at-the-depot/van-dyck-and-jordaens
+URL:https://www.boijmans.nl/en/see-and-do/exhibitions-at-the-depot/van-dyck
+ -and-jordaens
+END:VEVENT
+END:VCALENDAR

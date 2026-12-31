@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-fiona-lutjenhuis@museumtips.pepperlink.nl
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20280306
+SUMMARY:Fiona Lütjenhuis - Fries Museum
+LOCATION:Fries Museum\, Leeuwarden
+DESCRIPTION:https://www.friesmuseum.nl/te-zien-en-te-doen/tentoonstellingen
+ /fiona-lutjenhuis-2
+URL:https://www.friesmuseum.nl/te-zien-en-te-doen/tentoonstellingen/fiona-l
+ utjenhuis-2
+END:VEVENT
+END:VCALENDAR

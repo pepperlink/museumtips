@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//NL
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-she-made-it-women-in-the-national-art-collection@museumtips.pepperlink.nl
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270518
+SUMMARY:She Made It! Women in the National Art Collection - Kunsthal
+LOCATION:Kunsthal\, Rotterdam
+DESCRIPTION:Women make up only ten percent of the artists in the Cultural H
+ eritage Agency of the Netherlands (RCE) collection\; this show brings thei
+ r work to the fore.\nhttps://www.kunsthal.nl/en/exhibitions/she-made-it/
+URL:https://www.kunsthal.nl/en/exhibitions/she-made-it/
+END:VEVENT
+END:VCALENDAR

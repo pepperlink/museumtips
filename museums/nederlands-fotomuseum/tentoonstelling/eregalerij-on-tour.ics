@@ -4,8 +4,8 @@ PRODID:-//Museumtips//Exhibition//NL
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:museumtips-eregalerij-on-tour@museumtips.pepperlink.nl
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20261224
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270208
 SUMMARY:Eregalerij on Tour - Nederlands Fotomuseum
 LOCATION:Nederlands Fotomuseum\, Rotterdam

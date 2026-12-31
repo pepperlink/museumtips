@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museumtips//Exhibition//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:museumtips-koninklijk-fries-genootschap@museumtips.pepperlink.nl
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20280522
+SUMMARY:Koninklijk Fries Genootschap - Fries Museum
+LOCATION:Fries Museum\, Leeuwarden
+DESCRIPTION:https://www.friesmuseum.nl/kfg
+URL:https://www.friesmuseum.nl/kfg
+END:VEVENT
+END:VCALENDAR
